@@ -1,0 +1,367 @@
+{
+  "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+  "validation_pass": true,
+  "scope": "Published 0.6 research subtree; generated rules compressed with pinned restoration; metadata paths normalized and private retrieval IDs removed",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 103,
+      "sha256": "f5ec2bd72ad4d39ff2b737358b41e856cc7d140e995a6bb1fa888f685a23d13a"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 2235,
+      "sha256": "2f0e44234ef26749b21b1862db96ca37797816ec20133d5839ca71ad15f6fc8a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4057,
+      "sha256": "db9626f79190cfaff384324c2d937fbf03e5dbbb6b32da9c5e3dc610940203e4"
+    },
+    {
+      "path": "examples/news/news-summary.json",
+      "bytes": 2139,
+      "sha256": "2bd9d44d29bbae2ec89de4d15d4ddc22203fce904761baba238331741dc4e9bb"
+    },
+    {
+      "path": "examples/news/render_news_page.py",
+      "bytes": 13036,
+      "sha256": "8c2d88d39c137f0141de380751f09d73372724fa92aed18479d4275b85071069"
+    },
+    {
+      "path": "handwriting_v05/FiliManuscript-Regular.connections.json",
+      "bytes": 13944,
+      "sha256": "72a51dae3b0ea9acfb0bbab65c5cbc4a043fe1fceb9d959dba51a87dbe55032b"
+    },
+    {
+      "path": "handwriting_v05/FiliManuscript-Regular.ttf",
+      "bytes": 9652688,
+      "sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e"
+    },
+    {
+      "path": "handwriting_v05/FiliManuscript-Regular.woff2",
+      "bytes": 1740880,
+      "sha256": "e380be7f49d2af6dc7bbfce276ac95a5844f9f23e5a6ed68670c5e6ca3fd72cc"
+    },
+    {
+      "path": "handwriting_v05/LICENSE-Noto.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "handwriting_v05/README.md",
+      "bytes": 632,
+      "sha256": "eae8c9baf2f03c66aaca293ed91e1f4a367335101ccf07fe6212cb23cbbdcbad"
+    },
+    {
+      "path": "handwriting_v05/source/data/connected-pairs.json",
+      "bytes": 8691,
+      "sha256": "e4853826226d8febd565fc3fcb1aa849f3c00ffd741fb7f31e40beb6e192abdd"
+    },
+    {
+      "path": "handwriting_v05/source/data/optical-kerning.json",
+      "bytes": 637377,
+      "sha256": "34f187374c3b03d1af8a30de88205134856868b1a8c59f5a4ae4a0e31fd94eb4"
+    },
+    {
+      "path": "handwriting_v05/source/data/smart-rules.json.gz",
+      "bytes": 2685652,
+      "sha256": "7350625c2e67c5d1d8b7032c79a54debe5284e097592c176afde6729b051875a"
+    },
+    {
+      "path": "handwriting_v05/source/editor/NOTICE.md",
+      "bytes": 1147,
+      "sha256": "41faf99b648e879fe572c5c2640e8fe0a059c9ccc33d6957f80c2d168304cb08"
+    },
+    {
+      "path": "handwriting_v05/source/editor/model.json.gz",
+      "bytes": 3870756,
+      "sha256": "b5bc75f72ed0d3ec232662f4aede8a649659449c06ede0273c4f92cbd1ac6080"
+    },
+    {
+      "path": "handwriting_v05/validation/baseline-metadata.json",
+      "bytes": 4296,
+      "sha256": "d332709e1e897a983d815cb2c812afaadd2dcdfcd78e020f01d7e9a97e19d535"
+    },
+    {
+      "path": "handwriting_v05/validation/release_checks.py",
+      "bytes": 3997,
+      "sha256": "be715b9087221e6fe67fbf9cdf7183c929d62634e478386f9d30a7398e524e2d"
+    },
+    {
+      "path": "output/akuru-luma-v06/Akuru-Luma-06-Comparison.html",
+      "bytes": 4089122,
+      "sha256": "f731d43233f6e6e1cc1838a96c72aba2c39c85ace93969b73a1bc36a15446b19"
+    },
+    {
+      "path": "output/akuru-luma-v06/Akuru-Luma-06-Font-Comparison.png",
+      "bytes": 180260,
+      "sha256": "963c83b6d7647c344df9fe5c094101ea3ec1fabea18823e48a5152ee5682aee2"
+    },
+    {
+      "path": "output/akuru-luma-v06/Akuru-Luma-06-Handwriting-Study.pdf",
+      "bytes": 346217,
+      "sha256": "d1b21fa6ab02509db972ce336021e6607e59b02e6ccb13b2b4ed6a50c935c903"
+    },
+    {
+      "path": "output/akuru-luma-v06/Akuru-Luma-06-Mihaaru-Page.json",
+      "bytes": 6243,
+      "sha256": "e47b11f1a79139221bb106071452cf0e3b93cc84f3f1a3757f297c12e7968193"
+    },
+    {
+      "path": "output/akuru-luma-v06/Akuru-Luma-06-Mihaaru-Page.png",
+      "bytes": 613379,
+      "sha256": "b8a9c6390e909b29561aa3439ab1bba9dd595189da7ff0cea719e78613da5f84"
+    },
+    {
+      "path": "output/akuru-luma-v06/Akuru-Luma-06-Optional-Joins.png",
+      "bytes": 122941,
+      "sha256": "479627aef6901a0e2113c531add56fd803265cfc87e6f9e1fdf8eb618c085e39"
+    },
+    {
+      "path": "output/akuru-luma-v06/Akuru-Luma-Handwriting-Evidence.png",
+      "bytes": 100516,
+      "sha256": "8f393567cecf70cc41031de59007ec5dc80967697600ee27f34c885dc4cf205e"
+    },
+    {
+      "path": "output/akuru-luma-v06/comparison-metadata.json",
+      "bytes": 27269,
+      "sha256": "522866e70cd3c75a543ac2d0f06b71ea1174651eeaff46b70468273b31a490ac"
+    },
+    {
+      "path": "output/akuru-luma-v06/handwriting-evidence.json",
+      "bytes": 1066,
+      "sha256": "7373f46497188c83d5ea8d033162752dcb1b1d96358c8741a7087ccf629364fa"
+    },
+    {
+      "path": "prepare_sources.py",
+      "bytes": 1957,
+      "sha256": "5160c1b1977a2b91af9a15812b2b57aa2e7bb0d3d18e89112dcec9a36711446d"
+    },
+    {
+      "path": "work/prototype_v06/CHANGELOG.md",
+      "bytes": 854,
+      "sha256": "c7f5e32b2c49a1f81ff17c46719da61ea259abb316f46264937880f5398af61c"
+    },
+    {
+      "path": "work/prototype_v06/FiliManuscriptResearch06-Regular.ttf",
+      "bytes": 9654440,
+      "sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9"
+    },
+    {
+      "path": "work/prototype_v06/FiliManuscriptResearch06-Regular.woff2",
+      "bytes": 1323620,
+      "sha256": "b19a028486850c06009554f045633d62c03f3bbff6cd730b5fa21d1e0ba0bbd8"
+    },
+    {
+      "path": "work/prototype_v06/LICENSE-Noto.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "path": "work/prototype_v06/NOTICE.md",
+      "bytes": 2241,
+      "sha256": "4d4edac615d3975f22c06ce96b811db489bd9c7ea523ab4ec8831abad1cea811"
+    },
+    {
+      "path": "work/prototype_v06/README.md",
+      "bytes": 5832,
+      "sha256": "709098f5d9f811746c74fa216b230afbb058140d1c5cac15ee7141105e1f36ce"
+    },
+    {
+      "path": "work/prototype_v06/SHA256SUMS.txt",
+      "bytes": 1214,
+      "sha256": "c9e23cf77ca74e25d2d628ed5dce0d4ff26bcfd7e9954affb25b2a4e019690c2"
+    },
+    {
+      "path": "work/prototype_v06/build-summary.json",
+      "bytes": 3400,
+      "sha256": "0560a52b0e2c35a5cdbdc8052781b25e271f4788439d30d50248c2fd9fa4a2c7"
+    },
+    {
+      "path": "work/prototype_v06/build_prototype.py",
+      "bytes": 10459,
+      "sha256": "4abc956b45e1bcb899510b2bfbd7191e15c1e877a75e63b9b8168c7b30a74d56"
+    },
+    {
+      "path": "work/prototype_v06/check_smart_regression.py",
+      "bytes": 794,
+      "sha256": "138be4a4bc58aec7230ecf723e9f1abeae03b1ff8e470c30f708fc8f23b89075"
+    },
+    {
+      "path": "work/prototype_v06/smart-validation.json",
+      "bytes": 1538,
+      "sha256": "fc52580d6158759ae09f07fe0e5b6cfb0a21304030298aa77e99937a27d1203d"
+    },
+    {
+      "path": "work/prototype_v06/source-fit.gpos.fea",
+      "bytes": 17826,
+      "sha256": "ca427668d7d2efb4e2870b8117f86b8a19afd349066dac32cb619b17d8d71849"
+    },
+    {
+      "path": "work/prototype_v06/source-fit.gsub.fea",
+      "bytes": 18175,
+      "sha256": "a076610db03e6eb2e2427e28d35466cb3acbf9fc3446f6f10fc4d86ab1eea394"
+    },
+    {
+      "path": "work/prototype_v06/validate_prototype.py",
+      "bytes": 12412,
+      "sha256": "7f20629315d51d093d6808bac8d1e320490502762646ebaaca62ad0fd8f29710"
+    },
+    {
+      "path": "work/prototype_v06/validation.json",
+      "bytes": 1952,
+      "sha256": "ecef40f3e71d4db494e309ee21e98bfec3cda4d743a4ea848a2aed533a0f6255"
+    },
+    {
+      "path": "work/research_v05/calligraphy/reference-contact-observations.json",
+      "bytes": 13544,
+      "sha256": "e81b8e4114edf038d5adb2f0c5608125e3f4c06c7e17b812b07fbb1bef4953f7"
+    },
+    {
+      "path": "work/research_v06/BUNDLE-README.md",
+      "bytes": 4057,
+      "sha256": "db9626f79190cfaff384324c2d937fbf03e5dbbb6b32da9c5e3dc610940203e4"
+    },
+    {
+      "path": "work/research_v06/ductus/ductus-evidence-v06.json",
+      "bytes": 8548,
+      "sha256": "e7bc7eb13be3b54cd33ef17d799ad4d8fc75db3eb2c3414e4a558d32f26a20fd"
+    },
+    {
+      "path": "work/research_v06/ductus/ductus-findings-v06.md",
+      "bytes": 6262,
+      "sha256": "5587b020ef989e2263c41b317c67d8f452b5e0860833081f06404602083cfa02"
+    },
+    {
+      "path": "work/research_v06/ductus/ductus-independent-contact-review.json",
+      "bytes": 4227,
+      "sha256": "cab9915cae85ea420f2c490e106e0adf0b8ba7ea31a2885a72ec875ca252a1f0"
+    },
+    {
+      "path": "work/research_v06/ductus/ductus-independent-contact-review.md",
+      "bytes": 5201,
+      "sha256": "619765c947ac09e3c2158f8052573c07b50c5605730ae1330d5e950f576ff797"
+    },
+    {
+      "path": "work/research_v06/engineering/candidate-geometric-measurements.json",
+      "bytes": 77182,
+      "sha256": "cf0058ccf533aef2f41881cb6c9cabfca108c15cac7f437c86bb60261736315d"
+    },
+    {
+      "path": "work/research_v06/engineering/engineering-audit.json",
+      "bytes": 7051,
+      "sha256": "4bcf4f646866587ae83f18e83426f0884ae777216dab90725a4f068eff017b60"
+    },
+    {
+      "path": "work/research_v06/engineering/engineering-audit.md",
+      "bytes": 9891,
+      "sha256": "ebb77bd5d20cb0f557eb334a8e11b29bcc426be7b1806e09e6a795961481cc9f"
+    },
+    {
+      "path": "work/research_v06/engineering/measure_connection_candidates.py",
+      "bytes": 14918,
+      "sha256": "75a7d73a3ea90eebc97a73e857dd3f753cf16f751d404d6a35dedac608ad7433"
+    },
+    {
+      "path": "work/research_v06/history/history-evidence.json",
+      "bytes": 8774,
+      "sha256": "d7edace8f7a7166983b5a764a5367dfe1eb8909609014c3de9be8bd1f84ac4a5"
+    },
+    {
+      "path": "work/research_v06/history/history-findings.md",
+      "bytes": 7997,
+      "sha256": "9fb6cac75f4c31c588018d58a8344b0863378513b9545510403bb33fe285764e"
+    },
+    {
+      "path": "work/research_v06/package_prototype.py",
+      "bytes": 4019,
+      "sha256": "47a68215b2833c1d2c93b6de71f03a9404e3f95d8315bf9627340e57bcc34e6b"
+    },
+    {
+      "path": "work/research_v06/prepare_figures.py",
+      "bytes": 3704,
+      "sha256": "41dcb52ba55ba0cd4e92779743300c6e0f7e5ee33e6da1363f33f70ecd2f7234"
+    },
+    {
+      "path": "work/research_v06/reference/wide-components.json",
+      "bytes": 1943,
+      "sha256": "545b71c312ce91631cc76c98ec060f5689d2559bb0d78ee52867a7d37b3b51aa"
+    },
+    {
+      "path": "work/research_v06/render_comparison.py",
+      "bytes": 9605,
+      "sha256": "f731762701875ff6bff389062b4ce72ef6a287f607518ff4aa9a4fbce669362e"
+    },
+    {
+      "path": "work/research_v06/render_evidence.py",
+      "bytes": 3149,
+      "sha256": "7ee18f2511799375fb8a1b9eeb9d920682f30190166cdd42b46ecdaaae3f96aa"
+    },
+    {
+      "path": "work/research_v06/report/Akuru-Luma-06-Handwriting-Study.md",
+      "bytes": 19463,
+      "sha256": "6ab4d61018df5054df3f7cd9f4d190ef529b18cd9c69a34b5547f40ffcad4a24"
+    },
+    {
+      "path": "work/research_v06/report/build_report.py",
+      "bytes": 11456,
+      "sha256": "36959baf02fce5de23b101392c52debb3660f33c943421e427d2a3c0f1c9da53"
+    },
+    {
+      "path": "work/research_v06/report/figure-provenance.json",
+      "bytes": 2984,
+      "sha256": "1dac677d00295a0f6014839d96b13bf2b82322f0ab2ca758bb3aaeb0bc164851"
+    },
+    {
+      "path": "work/research_v06/report/figures/avas-ukashath-detail.png",
+      "bytes": 26227,
+      "sha256": "0cfdb555a68b79b7d89e67df4e7b290295ac58d8de5b48a853b36c77490fa62e"
+    },
+    {
+      "path": "work/research_v06/report/figures/avas-zuhudha-detail.png",
+      "bytes": 14676,
+      "sha256": "ab50b827004c29d5c7d2aea73437795ee25570645fb320519ec1ca2cf597059b"
+    },
+    {
+      "path": "work/research_v06/report/figures/hameed-contact-candidate.png",
+      "bytes": 19333,
+      "sha256": "0595f2212db7d55f8e9de695fa79f1bb545189c8600e8567f36580bcf41b804f"
+    },
+    {
+      "path": "work/research_v06/report/figures/prototype-comparison-report.png",
+      "bytes": 63901,
+      "sha256": "fb14881841e568e9729dce27f67b969ca06da32a044332eb61d745527a22809f"
+    },
+    {
+      "path": "work/research_v06/report/figures/reference-passage.png",
+      "bytes": 32408,
+      "sha256": "a28f7dbdfa530089edb9d8965a4cd996a44297051f0c83522ef082a0a377e97d"
+    },
+    {
+      "path": "work/research_v06/report/figures/stencil-hand-detail.png",
+      "bytes": 62515,
+      "sha256": "fc075a14176c22b5268018134fdd08ee7cb82ac4d90786facf4a022654a268f7"
+    },
+    {
+      "path": "work/research_v06/report/final-facts.json",
+      "bytes": 5812,
+      "sha256": "0ef8e923c27b81126d5454d25e428b1b999e43ddbba979e353bfbcd23fa18d85"
+    },
+    {
+      "path": "work/research_v06/report/report-build.json",
+      "bytes": 1860,
+      "sha256": "fa69993f201f04d2f92b43657a6370eee5fac00b69abb37a1996420b8a048684"
+    },
+    {
+      "path": "work/research_v06/report/research-report-template.md",
+      "bytes": 17724,
+      "sha256": "f75ce3d3cbb4340e9e4e8d4fad012908574bdb910c469d85c4172d83cf21285a"
+    },
+    {
+      "path": "work/research_v06/requirements-research.txt",
+      "bytes": 124,
+      "sha256": "bfe589c0767fff551f8a15b4ab3a0c7a199e5e3885c55ed6a323308fab5fd6b2"
+    }
+  ]
+}

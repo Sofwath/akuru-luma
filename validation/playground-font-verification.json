@@ -1,0 +1,11 @@
+{
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "woff2_sha256": "e380be7f49d2af6dc7bbfce276ac95a5844f9f23e5a6ed68670c5e6ca3fd72cc",
+  "embedded_woff2_matches": [
+    0
+  ],
+  "embedded_fonts": 1,
+  "connected_control": "<input id=\"connected\" type=\"checkbox\">",
+  "connection_default_off": true,
+  "font_only_connection_toggle": true
+}

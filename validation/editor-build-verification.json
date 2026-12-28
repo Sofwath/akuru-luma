@@ -1,0 +1,32 @@
+{
+  "file": "FiliManuscript-Playground.html",
+  "bytes": 10658521,
+  "html_sha256": "781489c6cc28d9006a54bfd1cb8ea3af852910688ae6a649305716db05480bc2",
+  "embedded_ttf_matches": true,
+  "ttf_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "embedded_woff2_matches": true,
+  "woff2_sha256": "e380be7f49d2af6dc7bbfce276ac95a5844f9f23e5a6ed68670c5e6ca3fd72cc",
+  "features": [
+    "calt",
+    "kern",
+    "mark",
+    "mkmk",
+    "ss01",
+    "ss02",
+    "ss03",
+    "ss04"
+  ],
+  "unique_dom_ids": 32,
+  "duplicate_dom_ids": 0,
+  "missing_dom_references": [],
+  "unexpanded_placeholders": [],
+  "connected_default_off": true,
+  "connected_handler_only_changes_font": true,
+  "reference_example_resets_connections": true,
+  "reference_example_assistance_off": true,
+  "reference_example_label_present": true,
+  "masthead_version_correct": true,
+  "browser_ui_tested": false,
+  "scope": "Static bundle/control validation; no interactive browser or native-app claim.",
+  "pass": true
+}

@@ -1,0 +1,341 @@
+{
+  "schema": "Akuru Luma research evidence index v0.5",
+  "review_date": "2026-12-28",
+  "report_id_alignment": "S01–S24 and P01–P05 match the version 0.5 research report.",
+  "scope": "Compact evidence metadata and reproduction helpers; the synthesized report carries the narrative findings.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Academy: 2024 competition rules",
+      "url": "https://www.dba.gov.mv/wp-content/uploads/2024/04/athuliyumugemubaaraathugeqavaidhu.pdf",
+      "inspected_scope": "printed p.2, Avas rubric.",
+      "evidence_class": "official assessment rubric",
+      "limits": "Recognizes connection quality; gives no exact pair-permission inventory.",
+      "local_metadata": []
+    },
+    {
+      "id": "S02",
+      "title": "Academy: 2025 competition rules",
+      "url": "https://www.dba.gov.mv/wp-content/uploads/2025/04/athuliyun-mubaraai-2025-12.4.2025.pdf",
+      "inspected_scope": "printed p.3, Avas rubric.",
+      "evidence_class": "official assessment rubric",
+      "limits": "Recognizes connection quality and separates word spacing; gives no exact pair-permission inventory.",
+      "local_metadata": []
+    },
+    {
+      "id": "S03",
+      "title": "Academy: 2026 rules",
+      "url": "https://dba.gov.mv/wp-content/uploads/2026/09/Athuliyun-2026-gavaaidhu.pdf",
+      "inspected_scope": "category definitions and rubrics.",
+      "evidence_class": "official assessment rubric",
+      "limits": "Category and rubric evidence; do not present 2024 scoring as the current 2026 rubric.",
+      "local_metadata": []
+    },
+    {
+      "id": "S04",
+      "title": "Academy handwriting handbook",
+      "url": "https://dba.gov.mv/wp-content/uploads/2026/09/Reethikoh-liyan-dhaskohdhey-kulaahuge-aimathee-foi-Thaana-aai-Naskhuliyun-1.pdf",
+      "inspected_scope": "nine PDF pages; some prose too soft to transcribe fully.",
+      "evidence_class": "primary instructional scan",
+      "limits": "Some prose was too soft for a dependable full transcription; no confidently transcribed pair table was obtained.",
+      "local_metadata": []
+    },
+    {
+      "id": "S05",
+      "title": "Academy: Avas top-ten gallery",
+      "url": "https://dba.gov.mv/22249",
+      "inspected_scope": "Abdulsamad Shareef, Hussain Shameem and Ali Shameem submissions.",
+      "evidence_class": "primary handwriting specimens",
+      "limits": "Poster resolution does not establish exact base-plus-fili inputs for the four experimental joins.",
+      "local_metadata": []
+    },
+    {
+      "id": "S06",
+      "title": "Hassan Hameed: MV Vaadhoo",
+      "url": "https://hassanhameed.com/thaana-fonts/mv-vaadhoo-new-thaana-font/",
+      "inspected_scope": "first-person account of spacing and proportions.",
+      "evidence_class": "first-person designer account",
+      "limits": "Font-specific design observations are not a universal joining dictionary or reference-photo outline master.",
+      "local_metadata": [
+        "additional-source-check.json"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Guidance supplied by Mustafa Mohamed",
+      "url": "https://hassanhameed.com/wp-content/uploads/2024/07/Thaana-liyumuge-baeh-hamathah.pdf",
+      "inspected_scope": "one-page six-item sheet linked by S06.",
+      "evidence_class": "primary handwriting guidance sheet",
+      "limits": "Nuanced prose was not fully translated. Supplier provenance does not independently establish authorship.",
+      "local_metadata": [
+        "additional-source-check.json"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Hussain Waheed: Crafting Roanu",
+      "url": "https://kreatifbeats.com/2024/01/18/crafting-roanu-a-maldivian-script-typeface/",
+      "inspected_scope": "author's design account.",
+      "evidence_class": "first-person designer account",
+      "limits": "Designer-specific cursive interpretation; no universal traditional pair table.",
+      "local_metadata": []
+    },
+    {
+      "id": "S09",
+      "title": "Roanu specimen book",
+      "url": "https://online.fliphtml5.com/igbye/bdrp/#p=10",
+      "inspected_scope": "printed p.8; exact substitution inputs unavailable.",
+      "evidence_class": "author-published specimen",
+      "limits": "Thirteen listed output forms do not provide a complete Unicode input or activation map; not all are two-base joins.",
+      "local_metadata": []
+    },
+    {
+      "id": "S10",
+      "title": "Akuru Type: Dhi Naaz",
+      "url": "https://www.akurutype.com/fonts/dhinaaz",
+      "inspected_scope": "public interactive preview of known input; no binary inspection.",
+      "evidence_class": "first-party interactive software preview",
+      "limits": "One public preview observation, no binary or feature-source inspection; no traditional pair rule inferred.",
+      "local_metadata": [
+        "additional-source-check.json"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Thaana Type Foundry: Hawwa",
+      "url": "https://thaana.com/hawwa/",
+      "inspected_scope": "publisher description and OFL release.",
+      "evidence_class": "first-party font release and layout audit",
+      "limits": "Only the exact hashed release was audited. No GSUB Thaana reference does not rule out geometric touching.",
+      "local_metadata": [
+        "thaana-layout-summary.json"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Thaana Type Foundry: Haluvidhaa",
+      "url": "https://thaana.com/haluvidhaa/",
+      "inspected_scope": "publisher description and OFL release.",
+      "evidence_class": "first-party font release and layout audit",
+      "limits": "Only the exact hashed release was audited. No GSUB Thaana reference does not rule out geometric touching.",
+      "local_metadata": [
+        "thaana-layout-summary.json"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Thaana Type Foundry: Fiyuzu",
+      "url": "https://thaana.com/fiyuzu/",
+      "inspected_scope": "publisher description and OFL release.",
+      "evidence_class": "first-party font release and layout audit",
+      "limits": "Only the exact hashed release was audited. No GSUB Thaana reference does not rule out geometric touching.",
+      "local_metadata": [
+        "thaana-layout-summary.json"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "ULapps: Thaana Letters Writing Practice",
+      "url": "https://www.ulapps.com/thaana-letters-writing/",
+      "inspected_scope": "five animations, open paths and sequence logic.",
+      "evidence_class": "firsthand teaching animation",
+      "limits": "Open centerline order in one teaching implementation, not a demonstration of contextual pair connections.",
+      "local_metadata": [
+        "ulapps-ductus-metadata.json"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Garrett Field, Modern Asian Studies",
+      "url": "https://doi.org/10.1017/S0026749X21000603",
+      "inspected_scope": "2022 study of the 1890 manual and spacing terminology.",
+      "evidence_class": "scholarly documentary analysis",
+      "limits": "Continuous script describes missing word spaces; it is not evidence of continuous ink between bases.",
+      "local_metadata": []
+    },
+    {
+      "id": "S16",
+      "title": "Dhivehi Digest 48, Novelty",
+      "url": "https://books.novelty.com.mv/v2/downloads/dhivehidigest48.pdf",
+      "inspected_scope": "printed p.23 / PDF index 22.",
+      "evidence_class": "published historical specimen reproduction",
+      "limits": "Bounded page inspection; no exact Thaana base-and-fili sequence was accepted as an authenticated new join.",
+      "local_metadata": [
+        "historical-spot-check.json"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Unicode 17, chapter 13.1",
+      "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-13/",
+      "inspected_scope": "ordinary Thaana encoding.",
+      "evidence_class": "script encoding specification",
+      "limits": "Ordinary encoded model does not exhaust optional cursive handwriting practice.",
+      "local_metadata": []
+    },
+    {
+      "id": "S18",
+      "title": "Unicode 17, chapter 15",
+      "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-15/",
+      "inspected_scope": "distinct Dives Akuru model.",
+      "evidence_class": "script encoding specification",
+      "limits": "Dives Akuru is distinct; its virama and conjunct mechanisms cannot establish Thaana pair rules.",
+      "local_metadata": []
+    },
+    {
+      "id": "S19",
+      "title": "UAX #14, revision 55",
+      "url": "https://www.unicode.org/reports/tr14/tr14-55.html",
+      "inspected_scope": "stable Unicode 17 line-breaking specification.",
+      "evidence_class": "line-breaking specification",
+      "limits": "Line-break semantics are distinct from physical ink-joining permission.",
+      "local_metadata": []
+    },
+    {
+      "id": "S20",
+      "title": "Microsoft: OpenType Fonts for Thaana",
+      "url": "https://learn.microsoft.com/en-us/typography/script-development/thaana",
+      "inspected_scope": "shaping and fili attachment.",
+      "evidence_class": "platform shaping documentation",
+      "limits": "Explains layout mechanisms and designer decisions, not a historical pair inventory.",
+      "local_metadata": []
+    },
+    {
+      "id": "S21",
+      "title": "OpenType GPOS",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/gpos",
+      "inspected_scope": "component order and cursive attachment.",
+      "evidence_class": "font-format specification",
+      "limits": "Cursive attachment aligns anchors but does not draw connecting ink or decide permitted pairs.",
+      "local_metadata": []
+    },
+    {
+      "id": "S22",
+      "title": "OpenType GSUB",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/gsub",
+      "inspected_scope": "substitutions and lookups.",
+      "evidence_class": "font-format specification",
+      "limits": "Substitution architecture, not linguistic spelling correction or historical calligraphy evidence.",
+      "local_metadata": []
+    },
+    {
+      "id": "S23",
+      "title": "OpenType GDEF",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/gdef",
+      "inspected_scope": "glyph classes and caret data.",
+      "evidence_class": "font-format specification",
+      "limits": "Caret and glyph-class data; actual application cursor behavior varies.",
+      "local_metadata": []
+    },
+    {
+      "id": "S24",
+      "title": "OpenType stylistic sets",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt",
+      "inspected_scope": "optional ss01-ss20 behavior.",
+      "evidence_class": "font-format specification",
+      "limits": "Application feature exposure varies; optional feature tags do not guarantee UI controls.",
+      "local_metadata": []
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "id": "X01",
+      "title": "Requested Majlis archive document",
+      "url": "https://archive.majlis.gov.mv/bitstream/123456789/352/1/rb_10_%20nasir_27-02-1975.pdf.pdf",
+      "access": "Web open failed and direct download returned HTTP 403; not inspected.",
+      "evidence_class": "blocked lead",
+      "local_metadata": [
+        "historical-spot-check.json"
+      ],
+      "limits": "Requested page 8 and the date in the filename are unverified leads, not inspected document findings."
+    }
+  ],
+  "project_evidence": [
+    {
+      "id": "P01",
+      "kind": "direct measurement of user reference",
+      "files": [
+        "reference-contact-observations.json",
+        "reference-source-mapping.json",
+        "audit_reference_contacts.py"
+      ],
+      "source": "User-provided original photograph, excluded",
+      "limits": "Known mapped passage and four sampled Meemu contexts only; no universal pair rule or pen order."
+    },
+    {
+      "id": "P02",
+      "kind": "public-preview and supplementary source checks",
+      "files": [
+        "additional-source-check.json"
+      ],
+      "source_ids": [
+        "S06",
+        "S07",
+        "S10"
+      ],
+      "limits": "No external font binary inspected for Dhi Naaz; source prose translation is bounded."
+    },
+    {
+      "id": "P03",
+      "kind": "exact-release layout inventory",
+      "files": [
+        "thaana-layout-summary.json",
+        "audit_open_fonts.py"
+      ],
+      "source_ids": [
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "limits": "External archives must be separately supplied; font outlines and binaries excluded."
+    },
+    {
+      "id": "P04",
+      "kind": "implementation and validation evidence supplied elsewhere in the release",
+      "files": [],
+      "release_locations": [
+        "source/data/connected-pairs.json",
+        "source/",
+        "validation/"
+      ],
+      "related_metadata": [
+        "ulapps-ductus-metadata.json"
+      ],
+      "limits": "Use the final source and validation files for build-specific counts and hashes; this directory does not replace them."
+    },
+    {
+      "id": "P05",
+      "kind": "bounded historical specimen check",
+      "files": [
+        "historical-spot-check.json"
+      ],
+      "source_ids": [
+        "S16",
+        "X01"
+      ],
+      "limits": "No new pair permission; Majlis unavailable."
+    }
+  ],
+  "supplementary_metadata": [
+    {
+      "file": "ulapps-ductus-metadata.json",
+      "source_id": "S14",
+      "content": "Open-centerline stroke count, starts, ends and direction metadata for five taught letterforms; no full paths or artwork."
+    }
+  ],
+  "verified_traditional_pair_rules": [],
+  "interpretation_limits": [
+    "Official assessment, firsthand design accounts, observed software output, raster measurements and engineering inferences remain distinct evidence classes.",
+    "No universal traditional pair-permission table was verified in the inspected material; this is not proof that none exists.",
+    "The original user photograph is the visual style authority. External sources are behavior evidence, not outline masters."
+  ],
+  "excluded_assets": [
+    "Original full user photograph",
+    "Third-party fonts and font archives",
+    "External PDF documents",
+    "Specimen screenshots and source scans",
+    "Third-party SVG centerline artwork and full XML path data",
+    "Downloaded website pages and scripts",
+    "Long internal agent research notes"
+  ]
+}

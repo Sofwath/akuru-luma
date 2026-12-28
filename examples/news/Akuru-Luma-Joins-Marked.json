@@ -1,0 +1,316 @@
+{
+  "source": "work/news_page_v05/Akuru-Luma-Joining-On.png",
+  "source_sha256": "d01c6ff442d8497593e7cea39d3b14c9a6c59bbf26793970e04ce43eb9bd28ef",
+  "canvas": [
+    2480,
+    3508
+  ],
+  "count": 19,
+  "annotation": "Exact connection centres, hollow red rings",
+  "points": [
+    {
+      "number": 1,
+      "location": "headline",
+      "pair": "Meemu-Gaafu",
+      "centre": [
+        1744.022,
+        430.602
+      ],
+      "radius_px": 31,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 2,
+      "location": "headline",
+      "pair": "Meemu-Haa",
+      "centre": [
+        1337.639,
+        432.953
+      ],
+      "radius_px": 31,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 3,
+      "location": "headline",
+      "pair": "Meemu-Alifu",
+      "centre": [
+        407.59,
+        436.399
+      ],
+      "radius_px": 31,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 4,
+      "location": "label",
+      "pair": "Meemu-Haa",
+      "centre": [
+        2227.946,
+        599.214
+      ],
+      "radius_px": 15,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        133,
+        121,
+        104
+      ]
+    },
+    {
+      "number": 5,
+      "location": "right p0 l0",
+      "pair": "Meemu-Gaafu",
+      "centre": [
+        1815.027,
+        757.574
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 6,
+      "location": "right p0 l2",
+      "pair": "Meemu-Alifu",
+      "centre": [
+        2007.907,
+        1089.479
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 7,
+      "location": "right p0 l3",
+      "pair": "Meemu-Noonu",
+      "centre": [
+        1997.191,
+        1252.246
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 8,
+      "location": "right p0 l3",
+      "pair": "Meemu-alternate Noonu",
+      "centre": [
+        1827.7,
+        1250.039
+      ],
+      "radius_px": 22,
+      "bridge_added": false,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 9,
+      "location": "right p1 l0",
+      "pair": "Meemu-Gaafu",
+      "centre": [
+        2114.73,
+        1627.806
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 10,
+      "location": "right p1 l0",
+      "pair": "Meemu-Alifu",
+      "centre": [
+        2014.253,
+        1627.775
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 11,
+      "location": "right p1 l1",
+      "pair": "Meemu-Alifu",
+      "centre": [
+        2061.282,
+        1793.479
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 12,
+      "location": "right p1 l1",
+      "pair": "Meemu-Haa",
+      "centre": [
+        1636.476,
+        1791.158
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 13,
+      "location": "right p2 l1",
+      "pair": "Meemu-Alifu",
+      "centre": [
+        1576.097,
+        2659.775
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 14,
+      "location": "left p3 l0",
+      "pair": "Meemu-Gaafu",
+      "centre": [
+        971.62,
+        1135.806
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 15,
+      "location": "left p3 l1",
+      "pair": "Meemu-Alifu",
+      "centre": [
+        1042.019,
+        1299.775
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 16,
+      "location": "left p3 l1",
+      "pair": "Meemu-Gaafu",
+      "centre": [
+        499.121,
+        1297.574
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 17,
+      "location": "left p3 l2",
+      "pair": "Meemu-Alifu",
+      "centre": [
+        769.128,
+        1463.775
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 18,
+      "location": "left p4 l3",
+      "pair": "Meemu-Haa",
+      "centre": [
+        680.133,
+        2521.158
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    },
+    {
+      "number": 19,
+      "location": "left p4 l5",
+      "pair": "Meemu-Noonu",
+      "centre": [
+        775.613,
+        2850.246
+      ],
+      "radius_px": 22,
+      "bridge_added": true,
+      "source_ink_rgb": [
+        47,
+        40,
+        31
+      ]
+    }
+  ]
+}

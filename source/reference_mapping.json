@@ -1,0 +1,617 @@
+{
+  "source_image": "upload/6D13894A-E611-4040-B38D-88738EA81768.jpeg",
+  "coordinate_system": "Original 1254x1254 image pixels; bbox [x0,y0,x1,y1], exclusive ends. IDs reference components.json. Extract component at gray<110 rather than every pixel in bbox, to exclude adjacent-glyph fringes.",
+  "bases": [
+    {
+      "codepoint": "U+0780",
+      "character": "ހ",
+      "name": "THAANA LETTER HAA",
+      "component_ids": [
+        66
+      ],
+      "bboxes": [
+        [
+          510,
+          67,
+          528,
+          79
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0781",
+      "character": "ށ",
+      "name": "THAANA LETTER SHAVIYANI",
+      "component_ids": [
+        42
+      ],
+      "bboxes": [
+        [
+          733,
+          64,
+          756,
+          79
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0782",
+      "character": "ނ",
+      "name": "THAANA LETTER NOONU",
+      "component_ids": [
+        58
+      ],
+      "bboxes": [
+        [
+          531,
+          66,
+          555,
+          81
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0783",
+      "character": "ރ",
+      "name": "THAANA LETTER RAA",
+      "component_ids": [
+        40
+      ],
+      "bboxes": [
+        [
+          1015,
+          63,
+          1038,
+          77
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0784",
+      "character": "ބ",
+      "name": "THAANA LETTER BAA",
+      "component_ids": [
+        237
+      ],
+      "bboxes": [
+        [
+          1009,
+          173,
+          1025,
+          183
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0785",
+      "character": "ޅ",
+      "name": "THAANA LETTER LHAVIYANI",
+      "component_ids": [
+        218
+      ],
+      "bboxes": [
+        [
+          1116,
+          170,
+          1137,
+          187
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0786",
+      "character": "ކ",
+      "name": "THAANA LETTER KAAFU",
+      "component_ids": [
+        51
+      ],
+      "bboxes": [
+        [
+          756,
+          65,
+          773,
+          76
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0787",
+      "character": "އ",
+      "name": "THAANA LETTER ALIFU",
+      "component_ids": [
+        43
+      ],
+      "bboxes": [
+        [
+          933,
+          64,
+          951,
+          76
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0788",
+      "character": "ވ",
+      "name": "THAANA LETTER VAAVU",
+      "component_ids": [
+        59
+      ],
+      "bboxes": [
+        [
+          551,
+          66,
+          570,
+          81
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0789",
+      "character": "މ",
+      "name": "THAANA LETTER MEEMU",
+      "component_ids": [
+        499
+      ],
+      "bboxes": [
+        [
+          899,
+          331,
+          914,
+          342
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+078A",
+      "character": "ފ",
+      "name": "THAANA LETTER FAAFU",
+      "component_ids": [
+        224
+      ],
+      "bboxes": [
+        [
+          633,
+          172,
+          652,
+          190
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+078B",
+      "character": "ދ",
+      "name": "THAANA LETTER DHAALU",
+      "component_ids": [
+        57
+      ],
+      "bboxes": [
+        [
+          467,
+          66,
+          489,
+          84
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+078C",
+      "character": "ތ",
+      "name": "THAANA LETTER THAA",
+      "component_ids": [
+        63
+      ],
+      "bboxes": [
+        [
+          416,
+          67,
+          435,
+          84
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+078D",
+      "character": "ލ",
+      "name": "THAANA LETTER LAAMU",
+      "component_ids": [
+        248
+      ],
+      "bboxes": [
+        [
+          821,
+          174,
+          843,
+          190
+        ]
+      ],
+      "confidence": "medium-high",
+      "note": "Flatter cap than Noto; visually matches laamu."
+    },
+    {
+      "codepoint": "U+078E",
+      "character": "ގ",
+      "name": "THAANA LETTER GAAFU",
+      "component_ids": [
+        323
+      ],
+      "bboxes": [
+        [
+          1110,
+          227,
+          1126,
+          239
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0790",
+      "character": "ސ",
+      "name": "THAANA LETTER SEENU",
+      "component_ids": [
+        124
+      ],
+      "bboxes": [
+        [
+          369,
+          116,
+          399,
+          131
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0792",
+      "character": "ޒ",
+      "name": "THAANA LETTER ZAVIYANI",
+      "component_ids": [
+        350
+      ],
+      "bboxes": [
+        [
+          823,
+          231,
+          842,
+          248
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0794",
+      "character": "ޔ",
+      "name": "THAANA LETTER YAA",
+      "component_ids": [
+        53
+      ],
+      "bboxes": [
+        [
+          787,
+          65,
+          810,
+          78
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0796",
+      "character": "ޖ",
+      "name": "THAANA LETTER JAVIYANI",
+      "component_ids": [
+        45
+      ],
+      "bboxes": [
+        [
+          982,
+          64,
+          999,
+          81
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+0797",
+      "character": "ޗ",
+      "name": "THAANA LETTER CHAVIYANI",
+      "component_ids": [
+        214
+      ],
+      "bboxes": [
+        [
+          867,
+          167,
+          893,
+          186
+        ]
+      ],
+      "confidence": "medium-high",
+      "note": ""
+    }
+  ],
+  "marks": [
+    {
+      "codepoint": "U+07A6",
+      "character": "ަ",
+      "name": "THAANA ABAFILI",
+      "component_ids": [
+        16
+      ],
+      "bboxes": [
+        [
+          554,
+          51,
+          571,
+          62
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07A7",
+      "character": "ާ",
+      "name": "THAANA AABAAFILI",
+      "component_ids": [
+        5,
+        21
+      ],
+      "bboxes": [
+        [
+          1021,
+          48,
+          1035,
+          57
+        ],
+        [
+          1024,
+          51,
+          1038,
+          61
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07A8",
+      "character": "ި",
+      "name": "THAANA IBIFILI",
+      "component_ids": [
+        75
+      ],
+      "bboxes": [
+        [
+          867,
+          77,
+          880,
+          85
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07A9",
+      "character": "ީ",
+      "name": "THAANA EEBEEFILI",
+      "component_ids": [
+        84,
+        86
+      ],
+      "bboxes": [
+        [
+          414,
+          84,
+          428,
+          93
+        ],
+        [
+          416,
+          91,
+          428,
+          98
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07AA",
+      "character": "ު",
+      "name": "THAANA UBUFILI",
+      "component_ids": [
+        14
+      ],
+      "bboxes": [
+        [
+          800,
+          50,
+          812,
+          61
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07AB",
+      "character": "ޫ",
+      "name": "THAANA OOBOOFILI",
+      "component_ids": [
+        91,
+        105
+      ],
+      "bboxes": [
+        [
+          565,
+          105,
+          578,
+          116
+        ],
+        [
+          579,
+          107,
+          593,
+          118
+        ]
+      ],
+      "confidence": "medium",
+      "note": "Two side-by-side UBUFILI samples; construct pair if assignment is uncertain."
+    },
+    {
+      "codepoint": "U+07AC",
+      "character": "ެ",
+      "name": "THAANA EBEFILI",
+      "component_ids": [
+        1
+      ],
+      "bboxes": [
+        [
+          1058,
+          46,
+          1067,
+          57
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07AD",
+      "character": "ޭ",
+      "name": "THAANA EYBEYFILI",
+      "component_ids": [
+        98
+      ],
+      "bboxes": [
+        [
+          633,
+          106,
+          650,
+          115
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07AE",
+      "character": "ޮ",
+      "name": "THAANA OBOFILI",
+      "component_ids": [
+        186
+      ],
+      "bboxes": [
+        [
+          677,
+          158,
+          695,
+          170
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07AF",
+      "character": "ޯ",
+      "name": "THAANA OABOAFILI",
+      "component_ids": [
+        0
+      ],
+      "bboxes": [
+        [
+          390,
+          42,
+          417,
+          63
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "codepoint": "U+07B0",
+      "character": "ް",
+      "name": "THAANA SUKUN",
+      "component_ids": [
+        3
+      ],
+      "bboxes": [
+        [
+          922,
+          47,
+          934,
+          57
+        ]
+      ],
+      "confidence": "high",
+      "note": ""
+    }
+  ],
+  "not_confidently_observed": [
+    {
+      "codepoint": "U+078F",
+      "name": "THAANA LETTER GNAVIYANI"
+    },
+    {
+      "codepoint": "U+0791",
+      "name": "THAANA LETTER DAVIYANI"
+    },
+    {
+      "codepoint": "U+0793",
+      "name": "THAANA LETTER TAVIYANI"
+    },
+    {
+      "codepoint": "U+0795",
+      "name": "THAANA LETTER PAVIYANI"
+    },
+    {
+      "codepoint": "U+07B1",
+      "name": "THAANA LETTER NAA"
+    }
+  ],
+  "style_notes": [
+    "Heavy rightward oblique, long lower-left tails, gentle rounded/squared nib terminals.",
+    "Base strokes rise 25–35 degrees toward the right. Most base widths 15–30 px and heights 11–21 px; seenu 30px wide.",
+    "Source vowel marks are rounded but angular C/open hooks and tilted small ovals, not generic modern monoline marks.",
+    "First row base ink is y62–89 and upper marks y42–63. Rows are ~53px apart; long lower vowels/tails extend to y98 in first row.",
+    "Image is low resolution (typical ink stroke 3–5px), so smoothed traces are a reinterpretation, not recovery of original font outlines.",
+    "No verified named typeface identification. Image appears a consistent calligraphic/historical Thaana style."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "left_contexts": 632,
+  "right_contexts": 2511,
+  "gates": [
+    {
+      "label": "Smart-fili regression",
+      "file": "release-validation.json",
+      "passed": 103979,
+      "failed": 0
+    },
+    {
+      "label": "Connection shaping and anchors",
+      "file": "connections-shaping-validation.json",
+      "passed": 19934,
+      "failed": 0
+    },
+    {
+      "label": "Appearance and preservation",
+      "file": "connections-appearance-validation.json",
+      "passed": 6289,
+      "failed": 0
+    },
+    {
+      "label": "Audited control boundaries",
+      "file": "connection-boundary-validation.json",
+      "passed": 34226,
+      "failed": 0
+    },
+    {
+      "label": "Bounded outer spacing",
+      "file": "connection-outer-kerning-validation.json",
+      "passed": 429546,
+      "failed": 0
+    }
+  ],
+  "total_checks": 593974
+}

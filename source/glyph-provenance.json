@@ -1,0 +1,436 @@
+{
+  "uni0780": {
+    "codepoint": "U+0780",
+    "origin": "traced reference",
+    "component_ids": [
+      47
+    ],
+    "confidence": "high"
+  },
+  "uni0781": {
+    "codepoint": "U+0781",
+    "origin": "traced reference",
+    "component_ids": [
+      42
+    ],
+    "confidence": "high"
+  },
+  "uni0782": {
+    "codepoint": "U+0782",
+    "origin": "traced reference",
+    "component_ids": [
+      58
+    ],
+    "confidence": "high"
+  },
+  "uni0783": {
+    "codepoint": "U+0783",
+    "origin": "traced reference",
+    "component_ids": [
+      40
+    ],
+    "confidence": "high"
+  },
+  "uni0784": {
+    "codepoint": "U+0784",
+    "origin": "traced reference",
+    "component_ids": [
+      315
+    ],
+    "confidence": "high"
+  },
+  "uni0785": {
+    "codepoint": "U+0785",
+    "origin": "traced reference",
+    "component_ids": [
+      218
+    ],
+    "confidence": "high"
+  },
+  "uni0786": {
+    "codepoint": "U+0786",
+    "origin": "traced reference",
+    "component_ids": [
+      51
+    ],
+    "confidence": "high"
+  },
+  "uni0787": {
+    "codepoint": "U+0787",
+    "origin": "traced reference",
+    "component_ids": [
+      43
+    ],
+    "confidence": "high"
+  },
+  "uni0788": {
+    "codepoint": "U+0788",
+    "origin": "traced reference",
+    "component_ids": [
+      35
+    ],
+    "confidence": "high"
+  },
+  "uni0789": {
+    "codepoint": "U+0789",
+    "origin": "traced reference",
+    "component_ids": [
+      499
+    ],
+    "confidence": "high"
+  },
+  "uni078A": {
+    "codepoint": "U+078A",
+    "origin": "traced reference",
+    "component_ids": [
+      224
+    ],
+    "confidence": "high"
+  },
+  "uni078B": {
+    "codepoint": "U+078B",
+    "origin": "traced reference",
+    "component_ids": [
+      36
+    ],
+    "confidence": "high"
+  },
+  "uni078C": {
+    "codepoint": "U+078C",
+    "origin": "traced reference",
+    "component_ids": [
+      566
+    ],
+    "confidence": "high"
+  },
+  "uni078D": {
+    "codepoint": "U+078D",
+    "origin": "traced reference",
+    "component_ids": [
+      248
+    ],
+    "confidence": "medium-high"
+  },
+  "uni078E": {
+    "codepoint": "U+078E",
+    "origin": "traced reference",
+    "component_ids": [
+      323
+    ],
+    "confidence": "high"
+  },
+  "uni0790": {
+    "codepoint": "U+0790",
+    "origin": "traced reference",
+    "component_ids": [
+      124
+    ],
+    "confidence": "high"
+  },
+  "uni0792": {
+    "codepoint": "U+0792",
+    "origin": "traced reference",
+    "component_ids": [
+      350
+    ],
+    "confidence": "high"
+  },
+  "uni0794": {
+    "codepoint": "U+0794",
+    "origin": "traced reference",
+    "component_ids": [
+      53
+    ],
+    "confidence": "high"
+  },
+  "uni0796": {
+    "codepoint": "U+0796",
+    "origin": "traced reference",
+    "component_ids": [
+      45
+    ],
+    "confidence": "high"
+  },
+  "uni07A6": {
+    "codepoint": "U+07A6",
+    "origin": "traced reference",
+    "component_ids": [
+      16
+    ],
+    "confidence": "high"
+  },
+  "uni07A7": {
+    "codepoint": "U+07A7",
+    "origin": "traced reference",
+    "component_ids": [
+      5,
+      21
+    ],
+    "confidence": "high"
+  },
+  "uni07A8": {
+    "codepoint": "U+07A8",
+    "origin": "traced reference",
+    "component_ids": [
+      77
+    ],
+    "confidence": "high"
+  },
+  "uni07A9": {
+    "codepoint": "U+07A9",
+    "origin": "traced reference",
+    "component_ids": [
+      84,
+      86
+    ],
+    "confidence": "high"
+  },
+  "uni07AA": {
+    "codepoint": "U+07AA",
+    "origin": "traced reference",
+    "component_ids": [
+      14
+    ],
+    "confidence": "high"
+  },
+  "uni07AB": {
+    "codepoint": "U+07AB",
+    "origin": "traced reference",
+    "component_ids": [
+      91,
+      105
+    ],
+    "confidence": "medium"
+  },
+  "uni07AC": {
+    "codepoint": "U+07AC",
+    "origin": "traced reference",
+    "component_ids": [
+      1
+    ],
+    "confidence": "high"
+  },
+  "uni07AD": {
+    "codepoint": "U+07AD",
+    "origin": "traced reference",
+    "component_ids": [
+      98
+    ],
+    "confidence": "high"
+  },
+  "uni07AE": {
+    "codepoint": "U+07AE",
+    "origin": "traced reference",
+    "component_ids": [
+      186
+    ],
+    "confidence": "high"
+  },
+  "uni07AF": {
+    "codepoint": "U+07AF",
+    "origin": "traced reference",
+    "component_ids": [
+      0
+    ],
+    "confidence": "high"
+  },
+  "uni07B0": {
+    "codepoint": "U+07B0",
+    "origin": "traced reference",
+    "component_ids": [
+      3
+    ],
+    "confidence": "high"
+  },
+  "uni078F": {
+    "codepoint": "U+078F",
+    "origin": "adapted Noto; not established in reference"
+  },
+  "uni0791": {
+    "codepoint": "U+0791",
+    "origin": "adapted Noto; not established in reference"
+  },
+  "uni0793": {
+    "codepoint": "U+0793",
+    "origin": "adapted Noto; not established in reference"
+  },
+  "uni0795": {
+    "codepoint": "U+0795",
+    "origin": "derived from traced base",
+    "base": "U+078A"
+  },
+  "uni0797": {
+    "codepoint": "U+0797",
+    "origin": "adapted Noto; not established in reference"
+  },
+  "uni0798": {
+    "codepoint": "U+0798",
+    "origin": "derived from traced base",
+    "base": "U+078C"
+  },
+  "uni0799": {
+    "codepoint": "U+0799",
+    "origin": "derived from traced base",
+    "base": "U+0780"
+  },
+  "uni079A": {
+    "codepoint": "U+079A",
+    "origin": "derived from traced base",
+    "base": "U+0780"
+  },
+  "uni079B": {
+    "codepoint": "U+079B",
+    "origin": "derived from traced base",
+    "base": "U+078B"
+  },
+  "uni079C": {
+    "codepoint": "U+079C",
+    "origin": "derived from traced base",
+    "base": "U+0783"
+  },
+  "uni079D": {
+    "codepoint": "U+079D",
+    "origin": "derived from traced base",
+    "base": "U+0790"
+  },
+  "uni079E": {
+    "codepoint": "U+079E",
+    "origin": "derived from traced base",
+    "base": "U+0790"
+  },
+  "uni079F": {
+    "codepoint": "U+079F",
+    "origin": "derived from traced base",
+    "base": "U+0790"
+  },
+  "uni07A0": {
+    "codepoint": "U+07A0",
+    "origin": "derived from traced base",
+    "base": "U+078C"
+  },
+  "uni07A1": {
+    "codepoint": "U+07A1",
+    "origin": "derived from traced base",
+    "base": "U+078C"
+  },
+  "uni07A2": {
+    "codepoint": "U+07A2",
+    "origin": "derived from traced base",
+    "base": "U+0787"
+  },
+  "uni07A3": {
+    "codepoint": "U+07A3",
+    "origin": "derived from traced base",
+    "base": "U+0787"
+  },
+  "uni07A4": {
+    "codepoint": "U+07A4",
+    "origin": "derived from traced base",
+    "base": "U+078E"
+  },
+  "uni07A5": {
+    "codepoint": "U+07A5",
+    "origin": "derived from traced base",
+    "base": "U+0788"
+  },
+  "uni07B1": {
+    "codepoint": "U+07B1",
+    "origin": "adapted Noto; not established in reference"
+  },
+  "uni0780.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0780"
+  },
+  "uni0781.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0781"
+  },
+  "uni0782.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0782"
+  },
+  "uni0783.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0783"
+  },
+  "uni0784.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0784"
+  },
+  "uni0785.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0785"
+  },
+  "uni0786.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0786"
+  },
+  "uni0787.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0787"
+  },
+  "uni0788.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0788"
+  },
+  "uni0789.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0789"
+  },
+  "uni078A.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni078A"
+  },
+  "uni078B.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni078B"
+  },
+  "uni078C.hand": {
+    "origin": "optical variant",
+    "base": "uni078C"
+  },
+  "uni078D.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni078D"
+  },
+  "uni078E.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni078E"
+  },
+  "uni078F.hand": {
+    "origin": "optical variant",
+    "base": "uni078F"
+  },
+  "uni0790.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0790"
+  },
+  "uni0791.hand": {
+    "origin": "optical variant",
+    "base": "uni0791"
+  },
+  "uni0792.hand": {
+    "origin": "optical variant",
+    "base": "uni0792"
+  },
+  "uni0793.hand": {
+    "origin": "optical variant",
+    "base": "uni0793"
+  },
+  "uni0794.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0794"
+  },
+  "uni0795.hand": {
+    "origin": "optical variant",
+    "base": "uni0795"
+  },
+  "uni0796.hand": {
+    "origin": "second traced reference sample",
+    "base": "uni0796"
+  },
+  "uni0797.hand": {
+    "origin": "optical variant",
+    "base": "uni0797"
+  }
+}

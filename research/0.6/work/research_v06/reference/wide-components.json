@@ -1,0 +1,137 @@
+{
+  "method": "Undilated 8-connected components at gray <132 in upper text region; candidates only, no letter classification",
+  "candidates": [
+    {
+      "id": 38,
+      "bbox": [
+        906,
+        63,
+        936,
+        78
+      ],
+      "area": 135,
+      "width": 30,
+      "height": 15
+    },
+    {
+      "id": 124,
+      "bbox": [
+        369,
+        116,
+        399,
+        131
+      ],
+      "area": 152,
+      "width": 30,
+      "height": 15
+    },
+    {
+      "id": 215,
+      "bbox": [
+        1159,
+        167,
+        1196,
+        182
+      ],
+      "area": 164,
+      "width": 37,
+      "height": 15
+    },
+    {
+      "id": 217,
+      "bbox": [
+        697,
+        170,
+        731,
+        184
+      ],
+      "area": 150,
+      "width": 34,
+      "height": 14
+    },
+    {
+      "id": 239,
+      "bbox": [
+        1017,
+        173,
+        1047,
+        190
+      ],
+      "area": 140,
+      "width": 30,
+      "height": 17
+    },
+    {
+      "id": 311,
+      "bbox": [
+        727,
+        224,
+        757,
+        238
+      ],
+      "area": 150,
+      "width": 30,
+      "height": 14
+    },
+    {
+      "id": 309,
+      "bbox": [
+        488,
+        225,
+        524,
+        238
+      ],
+      "area": 157,
+      "width": 36,
+      "height": 13
+    },
+    {
+      "id": 402,
+      "bbox": [
+        417,
+        275,
+        453,
+        290
+      ],
+      "area": 164,
+      "width": 36,
+      "height": 15
+    },
+    {
+      "id": 405,
+      "bbox": [
+        619,
+        277,
+        653,
+        289
+      ],
+      "area": 156,
+      "width": 34,
+      "height": 12
+    },
+    {
+      "id": 562,
+      "bbox": [
+        878,
+        380,
+        909,
+        393
+      ],
+      "area": 128,
+      "width": 31,
+      "height": 13
+    },
+    {
+      "id": 636,
+      "bbox": [
+        830,
+        455,
+        860,
+        467
+      ],
+      "area": 132,
+      "width": 30,
+      "height": 12
+    }
+  ]
+}

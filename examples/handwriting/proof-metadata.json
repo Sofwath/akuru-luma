@@ -1,0 +1,41 @@
+{
+  "font": "handwriting_v05/FiliManuscript-Regular.ttf",
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "version": "Version 0.500",
+  "reference_passage": "ދިވެހިރާއްޖެގެ އެންމެ",
+  "source_crop": [
+    890,
+    42,
+    1093,
+    89
+  ],
+  "source_dimensions": [
+    1254,
+    1254
+  ],
+  "rendering": "Pillow Raqm; actual Unicode font; no synthetic image generation",
+  "features": [
+    "kern",
+    "calt",
+    "-ss01",
+    "-ss02",
+    "-ss03",
+    "-ss04"
+  ],
+  "comparisons": [
+    {
+      "text": "ނަމަގު",
+      "v04_total_advance": 956,
+      "v05_total_advance": 924,
+      "v04_kern_reduction": 0,
+      "v05_kern_reduction": 32
+    },
+    {
+      "text": "މަގަތަ",
+      "v04_total_advance": 903,
+      "v05_total_advance": 891,
+      "v04_kern_reduction": 0,
+      "v05_kern_reduction": 12
+    }
+  ]
+}

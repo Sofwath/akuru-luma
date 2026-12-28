@@ -1,0 +1,9 @@
+{
+  "visual_forms": 16,
+  "fully_marked_eligibility_copies": 16,
+  "outer_spacing_contexts": {
+    "ordinary_to_ligature": 632,
+    "ligature_to_ordinary": 2511
+  },
+  "scope": "Exactly one regular fili per ligature component and ordinary neighbor; ordinary↔eligible-ligature only. No internal spacing or ligature↔ligature adjustment."
+}

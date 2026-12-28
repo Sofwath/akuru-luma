@@ -1,0 +1,58 @@
+{
+  "font": "work/prototype_v06/FiliManuscriptResearch06-Regular.ttf",
+  "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+  "pass": true,
+  "total_pass": 103979,
+  "total_fail": 0,
+  "groups": {
+    "careful_all_contexts": {
+      "pass": 10002
+    },
+    "careful_all_conflicts": {
+      "pass": 17261
+    },
+    "careful_representative_rules": {
+      "pass": 6000
+    },
+    "explore_all_contexts": {
+      "pass": 26002
+    },
+    "explore_all_conflicts": {
+      "pass": 27894
+    },
+    "explore_representative_rules": {
+      "pass": 6000
+    },
+    "typed_vocabulary_preserved": {
+      "pass": 10000
+    },
+    "ambiguous_abstention": {
+      "pass": 16
+    },
+    "proof_valid_pair": {
+      "pass": 429
+    },
+    "proof_duplicate_fili": {
+      "pass": 363
+    },
+    "proof_orphan_fili": {
+      "pass": 11
+    },
+    "handwriting_active": {
+      "pass": 1
+    }
+  },
+  "failure_examples": [],
+  "seconds": 68.53,
+  "prior_exhaustive_run": {
+    "passed": 641118,
+    "failed": 102,
+    "resolution": "Temporary filled/held glyphs now count as preceding word material, preventing suffix re-entry after context or conflict rules."
+  },
+  "preservation_evidence": "Prior exhaustive run preserved all 94,916 retained fully spelled entries in each mode; final gate rechecked 5,000 entries in both modes.",
+  "scope": "Compiler behavior and glyph placement; not a linguistic accuracy evaluation.",
+  "font_bytes": 9654440,
+  "woff2_bytes": 1323620,
+  "hhea_ascent": 1320,
+  "typo_ascent": 1320
+}

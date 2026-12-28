@@ -1,0 +1,127 @@
+{
+  "file": "FiliManuscript-Regular.ttf",
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "baseline_sha256": "a6533d1c15fa9208713f7735fc6adc7835f56c34e5e183fab50516100e938e04",
+  "pass": true,
+  "checks": {
+    "ss04_off_preserved_pass": 8800,
+    "control_policy_pass": 8800,
+    "fili_coordinates_preserved_pass": 8800,
+    "blocked_shape_unchanged_pass": 7040,
+    "cmap_preserved_pass": 1,
+    "glyph_metric_preserved_pass": 785
+  },
+  "total_pass": 34226,
+  "total_fail": 0,
+  "controls": [
+    {
+      "codepoint": "U+00AD",
+      "name": "SOFT HYPHEN",
+      "mapped": true
+    },
+    {
+      "codepoint": "U+200B",
+      "name": "ZERO WIDTH SPACE",
+      "mapped": true
+    },
+    {
+      "codepoint": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "mapped": true
+    },
+    {
+      "codepoint": "U+200D",
+      "name": "ZERO WIDTH JOINER",
+      "mapped": true
+    },
+    {
+      "codepoint": "U+200E",
+      "name": "LEFT-TO-RIGHT MARK",
+      "mapped": true
+    },
+    {
+      "codepoint": "U+200F",
+      "name": "RIGHT-TO-LEFT MARK",
+      "mapped": true
+    },
+    {
+      "codepoint": "U+034F",
+      "name": "COMBINING GRAPHEME JOINER",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+061C",
+      "name": "ARABIC LETTER MARK",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+202A",
+      "name": "LEFT-TO-RIGHT EMBEDDING",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+202B",
+      "name": "RIGHT-TO-LEFT EMBEDDING",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+202C",
+      "name": "POP DIRECTIONAL FORMATTING",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+202D",
+      "name": "LEFT-TO-RIGHT OVERRIDE",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+202E",
+      "name": "RIGHT-TO-LEFT OVERRIDE",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+2060",
+      "name": "WORD JOINER",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+2066",
+      "name": "LEFT-TO-RIGHT ISOLATE",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+2067",
+      "name": "RIGHT-TO-LEFT ISOLATE",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+2068",
+      "name": "FIRST STRONG ISOLATE",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+2069",
+      "name": "POP DIRECTIONAL ISOLATE",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+FE0F",
+      "name": "VARIATION SELECTOR-16",
+      "mapped": false
+    },
+    {
+      "codepoint": "U+FEFF",
+      "name": "ZERO WIDTH NO-BREAK SPACE",
+      "mapped": false
+    }
+  ],
+  "positions": [
+    "before first base",
+    "between first base and fili",
+    "between syllables",
+    "between second base and fili",
+    "after second fili"
+  ],
+  "scope": "Bounded selected-pair policy in direct HarfBuzz shaping. Preceding controls permit a new pair; between/following controls suppress it. Unmapped controls are only the tested cases. This is not normative Unicode behavior or full application bidi validation.",
+  "errors": []
+}

@@ -1,0 +1,43 @@
+{
+  "file": "FiliManuscript-Regular.ttf",
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "version": 0.5,
+  "checks": {
+    "ligature_forms_pass": 1936,
+    "mark_coordinates_pass": 1936,
+    "advance_preserved_pass": 1936,
+    "kern_on_ligature_mark_math_pass": 968,
+    "kern_on_external_mark_math_pass": 1936,
+    "boundary_no_ligature_pass": 4356,
+    "boundary_positions_pass": 4356,
+    "gdef_ligature_pass": 32,
+    "caret_present_pass": 32,
+    "caret_exact_boundary_pass": 32,
+    "component_count_pass": 32,
+    "component_anchor_transform_pass": 192,
+    "smart_careful_pass": 300,
+    "smart_contains_ligature_pass": 600,
+    "smart_explore_pass": 300,
+    "proof_orphan_visible_pass": 11,
+    "proof_orphan_preserved_pass": 11,
+    "proof_repeated_visible_pass": 484,
+    "proof_repeated_attachment_pass": 484
+  },
+  "total_pass": 19934,
+  "total_fail": 0,
+  "pass": true,
+  "errors": [],
+  "ligature_glyphs": 32,
+  "smart_sample_coverage": {
+    "careful_މނ": 75,
+    "careful_މއ": 75,
+    "careful_މގ": 75,
+    "careful_މހ": 75,
+    "explore_މނ": 75,
+    "explore_މއ": 75,
+    "explore_މގ": 75,
+    "explore_މހ": 75
+  },
+  "seconds": 14.88,
+  "scope": "HarfBuzz shaping/attachment: all fili, reachable calt variants, controls, smart modes and proofing; kern-on anchor math includes outside bases. These tests do not assess historical authenticity or calligraphic aesthetics."
+}

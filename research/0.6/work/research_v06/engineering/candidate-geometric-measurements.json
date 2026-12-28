@@ -1,0 +1,3047 @@
+{
+  "canonical_font": "handwriting_v05/FiliManuscript-Regular.ttf",
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "status": "Research measurements and candidate specification only. Canonical font/source outlines unchanged.",
+  "method": {
+    "grid": "Pillow FreeType in-memory unmodified glyph view at 1000 px/em; >127 ink threshold",
+    "distance": "nearest pixel centres, not analytical Bezier clearance; around 1–2 units raster uncertainty",
+    "reference_uncertainty": "At original resolution, subtract sqrt(2)px from centre distance for a conservative two-pixel-cell bound; divide by mean base bbox height.",
+    "candidate_floor": "Minimum lower bound across eight known pairs and four thresholds, rounded down to two decimals; modest design hypothesis, not handwriting rule.",
+    "no_hypothetical_font_written": true
+  },
+  "reference_normalized_observations": [
+    {
+      "logical_pair": "ދވ",
+      "mean_base_height_px": 14.5,
+      "bboxes": [
+        [
+          1062,
+          62,
+          1087,
+          78
+        ],
+        [
+          1049,
+          62,
+          1067,
+          75
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.831,
+          "gap_over_mean_base_height": 0.402138,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.304606
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.831,
+          "gap_over_mean_base_height": 0.402138,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.304606
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.385,
+          "gap_over_mean_base_height": 0.371379,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.273847
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0,
+          "gap_over_mean_base_height": 0.344828,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.247296
+        }
+      ]
+    },
+    {
+      "logical_pair": "ވހ",
+      "mean_base_height_px": 12.0,
+      "bboxes": [
+        [
+          1049,
+          62,
+          1067,
+          75
+        ],
+        [
+          1035,
+          64,
+          1051,
+          75
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0,
+          "gap_over_mean_base_height": 0.416667,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.298816
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.123,
+          "gap_over_mean_base_height": 0.343583,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.225732
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.123,
+          "gap_over_mean_base_height": 0.343583,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.225732
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.123,
+          "gap_over_mean_base_height": 0.343583,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.225732
+        }
+      ]
+    },
+    {
+      "logical_pair": "ހރ",
+      "mean_base_height_px": 12.5,
+      "bboxes": [
+        [
+          1035,
+          64,
+          1051,
+          75
+        ],
+        [
+          1015,
+          63,
+          1038,
+          77
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243,
+          "gap_over_mean_base_height": 0.33944,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.226303
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243,
+          "gap_over_mean_base_height": 0.33944,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.226303
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606,
+          "gap_over_mean_base_height": 0.28848,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.175343
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606,
+          "gap_over_mean_base_height": 0.28848,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.175343
+        }
+      ]
+    },
+    {
+      "logical_pair": "ރއ",
+      "mean_base_height_px": 12.5,
+      "bboxes": [
+        [
+          1015,
+          63,
+          1038,
+          77
+        ],
+        [
+          1000,
+          64,
+          1017,
+          75
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606,
+          "gap_over_mean_base_height": 0.28848,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.175343
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606,
+          "gap_over_mean_base_height": 0.28848,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.175343
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 2.828,
+          "gap_over_mean_base_height": 0.22624,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.113103
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 2.828,
+          "gap_over_mean_base_height": 0.22624,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.113103
+        }
+      ]
+    },
+    {
+      "logical_pair": "އޖ",
+      "mean_base_height_px": 14.0,
+      "bboxes": [
+        [
+          1000,
+          64,
+          1017,
+          75
+        ],
+        [
+          982,
+          64,
+          999,
+          81
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243,
+          "gap_over_mean_base_height": 0.303071,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.202056
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606,
+          "gap_over_mean_base_height": 0.257571,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.156556
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606,
+          "gap_over_mean_base_height": 0.257571,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.156556
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606,
+          "gap_over_mean_base_height": 0.257571,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.156556
+        }
+      ]
+    },
+    {
+      "logical_pair": "ޖގ",
+      "mean_base_height_px": 14.0,
+      "bboxes": [
+        [
+          982,
+          64,
+          999,
+          81
+        ],
+        [
+          967,
+          64,
+          982,
+          75
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.708,
+          "gap_over_mean_base_height": 0.479143,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.378128
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.403,
+          "gap_over_mean_base_height": 0.457357,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.356342
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.403,
+          "gap_over_mean_base_height": 0.457357,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.356342
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.325,
+          "gap_over_mean_base_height": 0.451786,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.35077
+        }
+      ]
+    },
+    {
+      "logical_pair": "އނ",
+      "mean_base_height_px": 13.5,
+      "bboxes": [
+        [
+          933,
+          64,
+          951,
+          76
+        ],
+        [
+          906,
+          63,
+          936,
+          78
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0,
+          "gap_over_mean_base_height": 0.37037,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.265614
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0,
+          "gap_over_mean_base_height": 0.37037,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.265614
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0,
+          "gap_over_mean_base_height": 0.37037,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.265614
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0,
+          "gap_over_mean_base_height": 0.37037,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.265614
+        }
+      ]
+    },
+    {
+      "logical_pair": "ނމ",
+      "mean_base_height_px": 14.0,
+      "bboxes": [
+        [
+          906,
+          63,
+          936,
+          78
+        ],
+        [
+          893,
+          63,
+          909,
+          76
+        ]
+      ],
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.472,
+          "gap_over_mean_base_height": 0.319429,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.218413
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243,
+          "gap_over_mean_base_height": 0.303071,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.202056
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243,
+          "gap_over_mean_base_height": 0.303071,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.202056
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243,
+          "gap_over_mean_base_height": 0.303071,
+          "pixel_cell_lower_bound_over_mean_base_height": 0.202056
+        }
+      ]
+    }
+  ],
+  "reference_lower_envelope_ratio": 0.113103,
+  "candidate_clearance_ratio": 0.11,
+  "mapped_passage_actual_font": [
+    {
+      "logical_pair": "ދވ",
+      "first": {
+        "name": "uni078B",
+        "cluster": 0,
+        "character": "ދ",
+        "x": 2915,
+        "y": 0
+      },
+      "second": {
+        "name": "uni0788",
+        "cluster": 2,
+        "character": "ވ",
+        "x": 2655,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 104.235,
+      "nearest_first_xy": [
+        277,
+        145
+      ],
+      "nearest_second_xy": [
+        228,
+        237
+      ],
+      "gap_over_mean_base_height": 0.355145
+    },
+    {
+      "logical_pair": "ވހ",
+      "first": {
+        "name": "uni0788",
+        "cluster": 2,
+        "character": "ވ",
+        "x": 2655,
+        "y": 0
+      },
+      "second": {
+        "name": "uni0780",
+        "cluster": 4,
+        "character": "ހ",
+        "x": 2407,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 62.426,
+      "nearest_first_xy": [
+        256,
+        203
+      ],
+      "nearest_second_xy": [
+        220,
+        254
+      ],
+      "gap_over_mean_base_height": 0.261744
+    },
+    {
+      "logical_pair": "ހރ",
+      "first": {
+        "name": "uni0780",
+        "cluster": 4,
+        "character": "ހ",
+        "x": 2407,
+        "y": 0
+      },
+      "second": {
+        "name": "uni0783.hand",
+        "cluster": 6,
+        "character": "ރ",
+        "x": 2031,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 106.019,
+      "nearest_first_xy": [
+        388,
+        210
+      ],
+      "nearest_second_xy": [
+        326,
+        296
+      ],
+      "gap_over_mean_base_height": 0.419877
+    },
+    {
+      "logical_pair": "ރއ",
+      "first": {
+        "name": "uni0783.hand",
+        "cluster": 6,
+        "character": "ރ",
+        "x": 2031,
+        "y": 0
+      },
+      "second": {
+        "name": "uni0787",
+        "cluster": 8,
+        "character": "އ",
+        "x": 1732,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 9.434,
+      "nearest_first_xy": [
+        293,
+        216
+      ],
+      "nearest_second_xy": [
+        285,
+        221
+      ],
+      "gap_over_mean_base_height": 0.035939
+    },
+    {
+      "logical_pair": "އޖ",
+      "first": {
+        "name": "uni0787",
+        "cluster": 8,
+        "character": "އ",
+        "x": 1732,
+        "y": 0
+      },
+      "second": {
+        "name": "uni0796",
+        "cluster": 10,
+        "character": "ޖ",
+        "x": 1404,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 53.038,
+      "nearest_first_xy": [
+        329,
+        205
+      ],
+      "nearest_second_xy": [
+        292,
+        243
+      ],
+      "gap_over_mean_base_height": 0.186754
+    },
+    {
+      "logical_pair": "ޖގ",
+      "first": {
+        "name": "uni0796",
+        "cluster": 10,
+        "character": "ޖ",
+        "x": 1404,
+        "y": 0
+      },
+      "second": {
+        "name": "uni078E",
+        "cluster": 12,
+        "character": "ގ",
+        "x": 1136,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 93.231,
+      "nearest_first_xy": [
+        286,
+        173
+      ],
+      "nearest_second_xy": [
+        210,
+        227
+      ],
+      "gap_over_mean_base_height": 0.322599
+    },
+    {
+      "logical_pair": "އނ",
+      "first": {
+        "name": "uni0787",
+        "cluster": 15,
+        "character": "އ",
+        "x": 592,
+        "y": 0
+      },
+      "second": {
+        "name": "uni0782",
+        "cluster": 17,
+        "character": "ނ",
+        "x": 216,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 61.27,
+      "nearest_first_xy": [
+        404,
+        222
+      ],
+      "nearest_second_xy": [
+        377,
+        277
+      ],
+      "gap_over_mean_base_height": 0.231208
+    },
+    {
+      "logical_pair": "ނމ",
+      "first": {
+        "name": "uni0782",
+        "cluster": 17,
+        "character": "ނ",
+        "x": 216,
+        "y": 0
+      },
+      "second": {
+        "name": "uni0789",
+        "cluster": 19,
+        "character": "މ",
+        "x": 0,
+        "y": 0
+      },
+      "pixel_centre_gap_units": 88.233,
+      "nearest_first_xy": [
+        356,
+        333
+      ],
+      "nearest_second_xy": [
+        272,
+        360
+      ],
+      "gap_over_mean_base_height": 0.339358
+    }
+  ],
+  "mapped_passage_existing_form_candidates": [
+    {
+      "logical_pair": "ދވ",
+      "actual_first": "uni078B",
+      "actual_second": "uni0788",
+      "first_relative_x": 260,
+      "candidates": [
+        {
+          "first": "uni078B",
+          "second": "uni0788",
+          "pixel_centre_gap_units": 104.235,
+          "nearest_first_xy": [
+            277,
+            145
+          ],
+          "nearest_second_xy": [
+            228,
+            237
+          ],
+          "target_gap_units": 34,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni078B",
+          "second": "uni0788.hand",
+          "pixel_centre_gap_units": 44.822,
+          "nearest_first_xy": [
+            269,
+            140
+          ],
+          "nearest_second_xy": [
+            241,
+            175
+          ],
+          "target_gap_units": 34,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni078B.hand",
+          "second": "uni0788",
+          "pixel_centre_gap_units": 98.884,
+          "nearest_first_xy": [
+            275,
+            150
+          ],
+          "nearest_second_xy": [
+            228,
+            237
+          ],
+          "target_gap_units": 34,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni078B.hand",
+          "second": "uni0788.hand",
+          "pixel_centre_gap_units": 40.608,
+          "nearest_first_xy": [
+            275,
+            150
+          ],
+          "nearest_second_xy": [
+            250,
+            182
+          ],
+          "target_gap_units": 34,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        }
+      ]
+    },
+    {
+      "logical_pair": "ވހ",
+      "actual_first": "uni0788",
+      "actual_second": "uni0780",
+      "first_relative_x": 248,
+      "candidates": [
+        {
+          "first": "uni0788",
+          "second": "uni0780",
+          "pixel_centre_gap_units": 62.426,
+          "nearest_first_xy": [
+            256,
+            203
+          ],
+          "nearest_second_xy": [
+            220,
+            254
+          ],
+          "target_gap_units": 28,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0788",
+          "second": "uni0780.hand",
+          "pixel_centre_gap_units": 86.822,
+          "nearest_first_xy": [
+            256,
+            203
+          ],
+          "nearest_second_xy": [
+            209,
+            276
+          ],
+          "target_gap_units": 26,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0788.hand",
+          "second": "uni0780",
+          "pixel_centre_gap_units": 122.115,
+          "nearest_first_xy": [
+            261,
+            135
+          ],
+          "nearest_second_xy": [
+            197,
+            239
+          ],
+          "target_gap_units": 28,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0788.hand",
+          "second": "uni0780.hand",
+          "pixel_centre_gap_units": 143.126,
+          "nearest_first_xy": [
+            415,
+            274
+          ],
+          "nearest_second_xy": [
+            286,
+            336
+          ],
+          "target_gap_units": 28,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        }
+      ]
+    },
+    {
+      "logical_pair": "ހރ",
+      "actual_first": "uni0780",
+      "actual_second": "uni0783.hand",
+      "first_relative_x": 376,
+      "candidates": [
+        {
+          "first": "uni0780",
+          "second": "uni0783",
+          "pixel_centre_gap_units": 59.034,
+          "nearest_first_xy": [
+            380,
+            204
+          ],
+          "nearest_second_xy": [
+            343,
+            250
+          ],
+          "target_gap_units": 28,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0780",
+          "second": "uni0783.hand",
+          "pixel_centre_gap_units": 106.019,
+          "nearest_first_xy": [
+            388,
+            210
+          ],
+          "nearest_second_xy": [
+            326,
+            296
+          ],
+          "target_gap_units": 28,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0780.hand",
+          "second": "uni0783",
+          "pixel_centre_gap_units": 38.949,
+          "nearest_first_xy": [
+            380,
+            232
+          ],
+          "nearest_second_xy": [
+            351,
+            258
+          ],
+          "target_gap_units": 26,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0780.hand",
+          "second": "uni0783.hand",
+          "pixel_centre_gap_units": 83.439,
+          "nearest_first_xy": [
+            387,
+            239
+          ],
+          "nearest_second_xy": [
+            328,
+            298
+          ],
+          "target_gap_units": 28,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        }
+      ]
+    },
+    {
+      "logical_pair": "ރއ",
+      "actual_first": "uni0783.hand",
+      "actual_second": "uni0787",
+      "first_relative_x": 299,
+      "candidates": [
+        {
+          "first": "uni0783",
+          "second": "uni0787",
+          "pixel_centre_gap_units": 43.932,
+          "nearest_first_xy": [
+            303,
+            170
+          ],
+          "nearest_second_xy": [
+            270,
+            199
+          ],
+          "target_gap_units": 30,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0783",
+          "second": "uni0787.hand",
+          "pixel_centre_gap_units": 44.553,
+          "nearest_first_xy": [
+            307,
+            174
+          ],
+          "nearest_second_xy": [
+            275,
+            205
+          ],
+          "target_gap_units": 28,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0783.hand",
+          "second": "uni0787",
+          "pixel_centre_gap_units": 9.434,
+          "nearest_first_xy": [
+            293,
+            216
+          ],
+          "nearest_second_xy": [
+            285,
+            221
+          ],
+          "target_gap_units": 30,
+          "minimum_extra_advance_units": 26,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0783.hand",
+          "second": "uni0787.hand",
+          "pixel_centre_gap_units": 7.616,
+          "nearest_first_xy": [
+            293,
+            216
+          ],
+          "nearest_second_xy": [
+            286,
+            219
+          ],
+          "target_gap_units": 30,
+          "minimum_extra_advance_units": 28,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        }
+      ]
+    },
+    {
+      "logical_pair": "އޖ",
+      "actual_first": "uni0787",
+      "actual_second": "uni0796",
+      "first_relative_x": 328,
+      "candidates": [
+        {
+          "first": "uni0787",
+          "second": "uni0796",
+          "pixel_centre_gap_units": 53.038,
+          "nearest_first_xy": [
+            329,
+            205
+          ],
+          "nearest_second_xy": [
+            292,
+            243
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0787",
+          "second": "uni0796.hand",
+          "pixel_centre_gap_units": 68.118,
+          "nearest_first_xy": [
+            334,
+            209
+          ],
+          "nearest_second_xy": [
+            290,
+            261
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0787.hand",
+          "second": "uni0796",
+          "pixel_centre_gap_units": 55.866,
+          "nearest_first_xy": [
+            333,
+            205
+          ],
+          "nearest_second_xy": [
+            293,
+            244
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0787.hand",
+          "second": "uni0796.hand",
+          "pixel_centre_gap_units": 70.605,
+          "nearest_first_xy": [
+            333,
+            205
+          ],
+          "nearest_second_xy": [
+            290,
+            261
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        }
+      ]
+    },
+    {
+      "logical_pair": "ޖގ",
+      "actual_first": "uni0796",
+      "actual_second": "uni078E",
+      "first_relative_x": 268,
+      "candidates": [
+        {
+          "first": "uni0796",
+          "second": "uni078E",
+          "pixel_centre_gap_units": 93.231,
+          "nearest_first_xy": [
+            286,
+            173
+          ],
+          "nearest_second_xy": [
+            210,
+            227
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0796",
+          "second": "uni078E.hand",
+          "pixel_centre_gap_units": 81.566,
+          "nearest_first_xy": [
+            286,
+            173
+          ],
+          "nearest_second_xy": [
+            224,
+            226
+          ],
+          "target_gap_units": 34,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0796.hand",
+          "second": "uni078E",
+          "pixel_centre_gap_units": 71.694,
+          "nearest_first_xy": [
+            278,
+            199
+          ],
+          "nearest_second_xy": [
+            216,
+            235
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0796.hand",
+          "second": "uni078E.hand",
+          "pixel_centre_gap_units": 59.908,
+          "nearest_first_xy": [
+            280,
+            202
+          ],
+          "nearest_second_xy": [
+            230,
+            235
+          ],
+          "target_gap_units": 34,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        }
+      ]
+    },
+    {
+      "logical_pair": "އނ",
+      "actual_first": "uni0787",
+      "actual_second": "uni0782",
+      "first_relative_x": 376,
+      "candidates": [
+        {
+          "first": "uni0787",
+          "second": "uni0782",
+          "pixel_centre_gap_units": 61.27,
+          "nearest_first_xy": [
+            404,
+            222
+          ],
+          "nearest_second_xy": [
+            377,
+            277
+          ],
+          "target_gap_units": 30,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0787",
+          "second": "uni0782.hand",
+          "pixel_centre_gap_units": 43.267,
+          "nearest_first_xy": [
+            496,
+            281
+          ],
+          "nearest_second_xy": [
+            472,
+            317
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0787.hand",
+          "second": "uni0782",
+          "pixel_centre_gap_units": 62.61,
+          "nearest_first_xy": [
+            416,
+            227
+          ],
+          "nearest_second_xy": [
+            388,
+            283
+          ],
+          "target_gap_units": 30,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0787.hand",
+          "second": "uni0782.hand",
+          "pixel_centre_gap_units": 46.011,
+          "nearest_first_xy": [
+            527,
+            302
+          ],
+          "nearest_second_xy": [
+            496,
+            336
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        }
+      ]
+    },
+    {
+      "logical_pair": "ނމ",
+      "actual_first": "uni0782",
+      "actual_second": "uni0789",
+      "first_relative_x": 216,
+      "candidates": [
+        {
+          "first": "uni0782",
+          "second": "uni0789",
+          "pixel_centre_gap_units": 88.233,
+          "nearest_first_xy": [
+            356,
+            333
+          ],
+          "nearest_second_xy": [
+            272,
+            360
+          ],
+          "target_gap_units": 30,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 0,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0782",
+          "second": "uni0789.hand",
+          "pixel_centre_gap_units": 63.0,
+          "nearest_first_xy": [
+            355,
+            330
+          ],
+          "nearest_second_xy": [
+            292,
+            330
+          ],
+          "target_gap_units": 30,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0782.hand",
+          "second": "uni0789",
+          "pixel_centre_gap_units": 88.6,
+          "nearest_first_xy": [
+            238,
+            199
+          ],
+          "nearest_second_xy": [
+            185,
+            270
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 1,
+          "advances_unchanged": true
+        },
+        {
+          "first": "uni0782.hand",
+          "second": "uni0789.hand",
+          "pixel_centre_gap_units": 45.607,
+          "nearest_first_xy": [
+            238,
+            199
+          ],
+          "nearest_second_xy": [
+            210,
+            235
+          ],
+          "target_gap_units": 32,
+          "minimum_extra_advance_units": 0,
+          "outline_changes_from_current": 2,
+          "advances_unchanged": true
+        }
+      ]
+    }
+  ],
+  "raa_existing_form_neighborhood": [
+    {
+      "replacement": "uni0783",
+      "before_pair": {
+        "pixel_centre_gap_units": 59.034,
+        "nearest_first_xy": [
+          380,
+          204
+        ],
+        "nearest_second_xy": [
+          343,
+          250
+        ]
+      },
+      "after_pair": {
+        "pixel_centre_gap_units": 43.932,
+        "nearest_first_xy": [
+          303,
+          170
+        ],
+        "nearest_second_xy": [
+          270,
+          199
+        ]
+      }
+    },
+    {
+      "replacement": "uni0783.hand",
+      "before_pair": {
+        "pixel_centre_gap_units": 106.019,
+        "nearest_first_xy": [
+          388,
+          210
+        ],
+        "nearest_second_xy": [
+          326,
+          296
+        ]
+      },
+      "after_pair": {
+        "pixel_centre_gap_units": 9.434,
+        "nearest_first_xy": [
+          293,
+          216
+        ],
+        "nearest_second_xy": [
+          285,
+          221
+        ]
+      }
+    }
+  ],
+  "meemu_lower_terminal_geometric_anchors": {
+    "uni0789": {
+      "xy": [
+        46,
+        236
+      ],
+      "ink_depth_units": 28.16,
+      "method": "deepest own-ink pixel in leftmost 20% and lower half; geometric anchor only"
+    },
+    "uni0789.hand": {
+      "xy": [
+        31,
+        169
+      ],
+      "ink_depth_units": 33.106,
+      "method": "deepest own-ink pixel in leftmost 20% and lower half; geometric anchor only"
+    }
+  },
+  "pair_measurements": [
+    {
+      "name": "conn.lig.0789_0782.00",
+      "first": "uni0789",
+      "second": "uni0782",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        509,
+        381
+      ],
+      "bridge_end": [
+        444,
+        365
+      ],
+      "bridge_length": 66.94,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        103,
+        473,
+        398
+      ],
+      "first_advance": 248,
+      "second_advance": 408,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 11.18,
+        "nearest_first_xy": [
+          479,
+          378
+        ],
+        "nearest_second_xy": [
+          468,
+          376
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.043
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -166.17,
+        "absolute_slope_degrees": 13.83,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.476,
+        "added_visible_ink_pixels_at_1000px": 595,
+        "added_visible_ink_over_base_ink": 0.007834
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 30,
+        "minimum_extra_advance_units": 20,
+        "following_existing_form_options": [
+          {
+            "second": "uni0782",
+            "pixel_centre_gap_units": 11.18,
+            "nearest_first_xy": [
+              479,
+              378
+            ],
+            "nearest_second_xy": [
+              468,
+              376
+            ],
+            "candidate_target_gap_units": 30,
+            "minimum_extra_advance_units": 20
+          },
+          {
+            "second": "uni0782.hand",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              541,
+              421
+            ],
+            "nearest_second_xy": [
+              541,
+              421
+            ],
+            "candidate_target_gap_units": 32,
+            "minimum_extra_advance_units": 98
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          454,
+          236
+        ],
+        "end": [
+          444,
+          365
+        ],
+        "length_units": 129.39,
+        "dx": -10,
+        "dy": 129,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 94.43,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_0782.01",
+      "first": "uni0789",
+      "second": "uni0782.hand",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        509,
+        381
+      ],
+      "bridge_end": [
+        468,
+        358
+      ],
+      "bridge_length": 47.01,
+      "bridge_added": false,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        115,
+        550,
+        440
+      ],
+      "first_advance": 248,
+      "second_advance": 408,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 0.0,
+        "nearest_first_xy": [
+          541,
+          421
+        ],
+        "nearest_second_xy": [
+          541,
+          421
+        ],
+        "overlap_pixels_at_1000px": 3004,
+        "union_ink_components": 1,
+        "gap_over_mean_base_height": 0.0
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -150.71,
+        "absolute_slope_degrees": 29.29,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 0,
+        "added_visible_ink_over_base_ink": 0.0
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 32,
+        "minimum_extra_advance_units": 98,
+        "following_existing_form_options": [
+          {
+            "second": "uni0782",
+            "pixel_centre_gap_units": 11.18,
+            "nearest_first_xy": [
+              479,
+              378
+            ],
+            "nearest_second_xy": [
+              468,
+              376
+            ],
+            "candidate_target_gap_units": 30,
+            "minimum_extra_advance_units": 20
+          },
+          {
+            "second": "uni0782.hand",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              541,
+              421
+            ],
+            "nearest_second_xy": [
+              541,
+              421
+            ],
+            "candidate_target_gap_units": 32,
+            "minimum_extra_advance_units": 98
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          454,
+          236
+        ],
+        "end": [
+          468,
+          358
+        ],
+        "length_units": 122.8,
+        "dx": 14,
+        "dy": 122,
+        "heads_back_right": true,
+        "angle_from_right_degrees": 83.45,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_0782.10",
+      "first": "uni0789.hand",
+      "second": "uni0782",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        522,
+        340
+      ],
+      "bridge_end": [
+        444,
+        365
+      ],
+      "bridge_length": 81.91,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        103,
+        473,
+        398
+      ],
+      "first_advance": 248,
+      "second_advance": 408,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 25.06,
+        "nearest_first_xy": [
+          491,
+          342
+        ],
+        "nearest_second_xy": [
+          469,
+          354
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.091963
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": 162.23,
+        "absolute_slope_degrees": 17.77,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.476,
+        "added_visible_ink_pixels_at_1000px": 1079,
+        "added_visible_ink_over_base_ink": 0.013732
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 30,
+        "minimum_extra_advance_units": 6,
+        "following_existing_form_options": [
+          {
+            "second": "uni0782",
+            "pixel_centre_gap_units": 25.06,
+            "nearest_first_xy": [
+              491,
+              342
+            ],
+            "nearest_second_xy": [
+              469,
+              354
+            ],
+            "candidate_target_gap_units": 30,
+            "minimum_extra_advance_units": 6
+          },
+          {
+            "second": "uni0782.hand",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              532,
+              375
+            ],
+            "nearest_second_xy": [
+              532,
+              375
+            ],
+            "candidate_target_gap_units": 32,
+            "minimum_extra_advance_units": 60
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          439,
+          169
+        ],
+        "end": [
+          444,
+          365
+        ],
+        "length_units": 196.06,
+        "dx": 5,
+        "dy": 196,
+        "heads_back_right": true,
+        "angle_from_right_degrees": 88.54,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_0782.11",
+      "first": "uni0789.hand",
+      "second": "uni0782.hand",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        522,
+        340
+      ],
+      "bridge_end": [
+        468,
+        358
+      ],
+      "bridge_length": 56.92,
+      "bridge_added": false,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        115,
+        550,
+        440
+      ],
+      "first_advance": 248,
+      "second_advance": 408,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 0.0,
+        "nearest_first_xy": [
+          532,
+          375
+        ],
+        "nearest_second_xy": [
+          532,
+          375
+        ],
+        "overlap_pixels_at_1000px": 513,
+        "union_ink_components": 1,
+        "gap_over_mean_base_height": 0.0
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": 161.57,
+        "absolute_slope_degrees": 18.43,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 0,
+        "added_visible_ink_over_base_ink": 0.0
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 32,
+        "minimum_extra_advance_units": 60,
+        "following_existing_form_options": [
+          {
+            "second": "uni0782",
+            "pixel_centre_gap_units": 25.06,
+            "nearest_first_xy": [
+              491,
+              342
+            ],
+            "nearest_second_xy": [
+              469,
+              354
+            ],
+            "candidate_target_gap_units": 30,
+            "minimum_extra_advance_units": 6
+          },
+          {
+            "second": "uni0782.hand",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              532,
+              375
+            ],
+            "nearest_second_xy": [
+              532,
+              375
+            ],
+            "candidate_target_gap_units": 32,
+            "minimum_extra_advance_units": 60
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          439,
+          169
+        ],
+        "end": [
+          468,
+          358
+        ],
+        "length_units": 191.21,
+        "dx": 29,
+        "dy": 189,
+        "heads_back_right": true,
+        "angle_from_right_degrees": 81.28,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_0787.00",
+      "first": "uni0789",
+      "second": "uni0787",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        400,
+        381
+      ],
+      "bridge_end": [
+        311,
+        346
+      ],
+      "bridge_length": 95.63,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        152,
+        340,
+        387
+      ],
+      "first_advance": 248,
+      "second_advance": 299,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 0.0,
+        "nearest_first_xy": [
+          294,
+          236
+        ],
+        "nearest_second_xy": [
+          294,
+          236
+        ],
+        "overlap_pixels_at_1000px": 4,
+        "union_ink_components": 1,
+        "gap_over_mean_base_height": 0.0
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -158.53,
+        "absolute_slope_degrees": 21.47,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 1641,
+        "added_visible_ink_over_base_ink": 0.02625
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 26,
+        "minimum_extra_advance_units": 32,
+        "following_existing_form_options": [
+          {
+            "second": "uni0787",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              294,
+              236
+            ],
+            "nearest_second_xy": [
+              294,
+              236
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 32
+          },
+          {
+            "second": "uni0787.hand",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              298,
+              240
+            ],
+            "nearest_second_xy": [
+              298,
+              240
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 34
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          345,
+          236
+        ],
+        "end": [
+          311,
+          346
+        ],
+        "length_units": 115.13,
+        "dx": -34,
+        "dy": 110,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 107.18,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_0787.01",
+      "first": "uni0789",
+      "second": "uni0787.hand",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        400,
+        381
+      ],
+      "bridge_end": [
+        300,
+        331
+      ],
+      "bridge_length": 111.8,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        148,
+        333,
+        375
+      ],
+      "first_advance": 248,
+      "second_advance": 299,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 0.0,
+        "nearest_first_xy": [
+          298,
+          240
+        ],
+        "nearest_second_xy": [
+          298,
+          240
+        ],
+        "overlap_pixels_at_1000px": 32,
+        "union_ink_components": 1,
+        "gap_over_mean_base_height": 0.0
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -153.43,
+        "absolute_slope_degrees": 26.57,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 2228,
+        "added_visible_ink_over_base_ink": 0.036447
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 26,
+        "minimum_extra_advance_units": 34,
+        "following_existing_form_options": [
+          {
+            "second": "uni0787",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              294,
+              236
+            ],
+            "nearest_second_xy": [
+              294,
+              236
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 32
+          },
+          {
+            "second": "uni0787.hand",
+            "pixel_centre_gap_units": 0.0,
+            "nearest_first_xy": [
+              298,
+              240
+            ],
+            "nearest_second_xy": [
+              298,
+              240
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 34
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          345,
+          236
+        ],
+        "end": [
+          300,
+          331
+        ],
+        "length_units": 105.12,
+        "dx": -45,
+        "dy": 95,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 115.35,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_0787.10",
+      "first": "uni0789.hand",
+      "second": "uni0787",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        413,
+        340
+      ],
+      "bridge_end": [
+        311,
+        346
+      ],
+      "bridge_length": 102.18,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        152,
+        340,
+        387
+      ],
+      "first_advance": 248,
+      "second_advance": 299,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 28.302,
+        "nearest_first_xy": [
+          294,
+          184
+        ],
+        "nearest_second_xy": [
+          270,
+          199
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.116709
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": 176.63,
+        "absolute_slope_degrees": 3.37,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 1719,
+        "added_visible_ink_over_base_ink": 0.026387
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 28,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni0787",
+            "pixel_centre_gap_units": 28.302,
+            "nearest_first_xy": [
+              294,
+              184
+            ],
+            "nearest_second_xy": [
+              270,
+              199
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni0787.hand",
+            "pixel_centre_gap_units": 28.284,
+            "nearest_first_xy": [
+              298,
+              188
+            ],
+            "nearest_second_xy": [
+              278,
+              208
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          330,
+          169
+        ],
+        "end": [
+          311,
+          346
+        ],
+        "length_units": 178.02,
+        "dx": -19,
+        "dy": 177,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 96.13,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_0787.11",
+      "first": "uni0789.hand",
+      "second": "uni0787.hand",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        413,
+        340
+      ],
+      "bridge_end": [
+        300,
+        331
+      ],
+      "bridge_length": 113.36,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        148,
+        333,
+        375
+      ],
+      "first_advance": 248,
+      "second_advance": 299,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 28.284,
+        "nearest_first_xy": [
+          298,
+          188
+        ],
+        "nearest_second_xy": [
+          278,
+          208
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.118591
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -175.45,
+        "absolute_slope_degrees": 4.55,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 2098,
+        "added_visible_ink_over_base_ink": 0.03289
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 28,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni0787",
+            "pixel_centre_gap_units": 28.302,
+            "nearest_first_xy": [
+              294,
+              184
+            ],
+            "nearest_second_xy": [
+              270,
+              199
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni0787.hand",
+            "pixel_centre_gap_units": 28.284,
+            "nearest_first_xy": [
+              298,
+              188
+            ],
+            "nearest_second_xy": [
+              278,
+              208
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          330,
+          169
+        ],
+        "end": [
+          300,
+          331
+        ],
+        "length_units": 164.75,
+        "dx": -30,
+        "dy": 162,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 100.49,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": []
+    },
+    {
+      "name": "conn.lig.0789_078E.00",
+      "first": "uni0789",
+      "second": "uni078E",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        401,
+        381
+      ],
+      "bridge_end": [
+        276,
+        372
+      ],
+      "bridge_length": 125.32,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        152,
+        308,
+        397
+      ],
+      "first_advance": 248,
+      "second_advance": 300,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 66.0,
+        "nearest_first_xy": [
+          371,
+          379
+        ],
+        "nearest_second_xy": [
+          305,
+          379
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.280851
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -175.88,
+        "absolute_slope_degrees": 4.12,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.0,
+        "added_visible_ink_pixels_at_1000px": 2640,
+        "added_visible_ink_over_base_ink": 0.04796
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 26,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni078E",
+            "pixel_centre_gap_units": 66.0,
+            "nearest_first_xy": [
+              371,
+              379
+            ],
+            "nearest_second_xy": [
+              305,
+              379
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni078E.hand",
+            "pixel_centre_gap_units": 58.189,
+            "nearest_first_xy": [
+              292,
+              231
+            ],
+            "nearest_second_xy": [
+              237,
+              250
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          346,
+          236
+        ],
+        "end": [
+          276,
+          372
+        ],
+        "length_units": 152.96,
+        "dx": -70,
+        "dy": 136,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 117.24,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    },
+    {
+      "name": "conn.lig.0789_078E.01",
+      "first": "uni0789",
+      "second": "uni078E.hand",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        401,
+        381
+      ],
+      "bridge_end": [
+        266,
+        366
+      ],
+      "bridge_length": 135.83,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        149,
+        295,
+        402
+      ],
+      "first_advance": 248,
+      "second_advance": 300,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 58.189,
+        "nearest_first_xy": [
+          292,
+          231
+        ],
+        "nearest_second_xy": [
+          237,
+          250
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.243469
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -173.66,
+        "absolute_slope_degrees": 6.34,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.249,
+        "added_visible_ink_pixels_at_1000px": 3126,
+        "added_visible_ink_over_base_ink": 0.054759
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 28,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni078E",
+            "pixel_centre_gap_units": 66.0,
+            "nearest_first_xy": [
+              371,
+              379
+            ],
+            "nearest_second_xy": [
+              305,
+              379
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni078E.hand",
+            "pixel_centre_gap_units": 58.189,
+            "nearest_first_xy": [
+              292,
+              231
+            ],
+            "nearest_second_xy": [
+              237,
+              250
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          346,
+          236
+        ],
+        "end": [
+          266,
+          366
+        ],
+        "length_units": 152.64,
+        "dx": -80,
+        "dy": 130,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 121.61,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    },
+    {
+      "name": "conn.lig.0789_078E.10",
+      "first": "uni0789.hand",
+      "second": "uni078E",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        414,
+        340
+      ],
+      "bridge_end": [
+        276,
+        372
+      ],
+      "bridge_length": 141.66,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        152,
+        308,
+        397
+      ],
+      "first_advance": 248,
+      "second_advance": 300,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 81.908,
+        "nearest_first_xy": [
+          383,
+          342
+        ],
+        "nearest_second_xy": [
+          305,
+          367
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.330941
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": 166.94,
+        "absolute_slope_degrees": 13.06,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.0,
+        "added_visible_ink_pixels_at_1000px": 3237,
+        "added_visible_ink_over_base_ink": 0.056127
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 28,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni078E",
+            "pixel_centre_gap_units": 81.908,
+            "nearest_first_xy": [
+              383,
+              342
+            ],
+            "nearest_second_xy": [
+              305,
+              367
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni078E.hand",
+            "pixel_centre_gap_units": 82.377,
+            "nearest_first_xy": [
+              295,
+              184
+            ],
+            "nearest_second_xy": [
+              226,
+              229
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          331,
+          169
+        ],
+        "end": [
+          276,
+          372
+        ],
+        "length_units": 210.32,
+        "dx": -55,
+        "dy": 203,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 105.16,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    },
+    {
+      "name": "conn.lig.0789_078E.11",
+      "first": "uni0789.hand",
+      "second": "uni078E.hand",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        414,
+        340
+      ],
+      "bridge_end": [
+        266,
+        366
+      ],
+      "bridge_length": 150.27,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        149,
+        295,
+        402
+      ],
+      "first_advance": 248,
+      "second_advance": 300,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 82.377,
+        "nearest_first_xy": [
+          295,
+          184
+        ],
+        "nearest_second_xy": [
+          226,
+          229
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.327543
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": 170.04,
+        "absolute_slope_degrees": 9.96,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.249,
+        "added_visible_ink_pixels_at_1000px": 3623,
+        "added_visible_ink_over_base_ink": 0.060674
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 28,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni078E",
+            "pixel_centre_gap_units": 81.908,
+            "nearest_first_xy": [
+              383,
+              342
+            ],
+            "nearest_second_xy": [
+              305,
+              367
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni078E.hand",
+            "pixel_centre_gap_units": 82.377,
+            "nearest_first_xy": [
+              295,
+              184
+            ],
+            "nearest_second_xy": [
+              226,
+              229
+            ],
+            "candidate_target_gap_units": 28,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          331,
+          169
+        ],
+        "end": [
+          266,
+          366
+        ],
+        "length_units": 207.45,
+        "dx": -65,
+        "dy": 197,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 108.26,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    },
+    {
+      "name": "conn.lig.0789_0780.00",
+      "first": "uni0789",
+      "second": "uni0780",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        381,
+        381
+      ],
+      "bridge_end": [
+        277,
+        333
+      ],
+      "bridge_length": 114.54,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        150,
+        305,
+        365
+      ],
+      "first_advance": 248,
+      "second_advance": 280,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 43.829,
+        "nearest_first_xy": [
+          287,
+          247
+        ],
+        "nearest_second_xy": [
+          262,
+          283
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.199223
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -155.22,
+        "absolute_slope_degrees": 24.78,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 2393,
+        "added_visible_ink_over_base_ink": 0.047918
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 26,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni0780",
+            "pixel_centre_gap_units": 43.829,
+            "nearest_first_xy": [
+              287,
+              247
+            ],
+            "nearest_second_xy": [
+              262,
+              283
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni0780.hand",
+            "pixel_centre_gap_units": 68.242,
+            "nearest_first_xy": [
+              284,
+              245
+            ],
+            "nearest_second_xy": [
+              245,
+              301
+            ],
+            "candidate_target_gap_units": 24,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          326,
+          236
+        ],
+        "end": [
+          277,
+          333
+        ],
+        "length_units": 108.67,
+        "dx": -49,
+        "dy": 97,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 116.8,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12
+      ]
+    },
+    {
+      "name": "conn.lig.0789_0780.01",
+      "first": "uni0789",
+      "second": "uni0780.hand",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        381,
+        381
+      ],
+      "bridge_end": [
+        255,
+        341
+      ],
+      "bridge_length": 132.2,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        201,
+        278,
+        426
+      ],
+      "second_bbox": [
+        -10,
+        174,
+        288,
+        371
+      ],
+      "first_advance": 248,
+      "second_advance": 280,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 68.242,
+        "nearest_first_xy": [
+          284,
+          245
+        ],
+        "nearest_second_xy": [
+          245,
+          301
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.323422
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -162.39,
+        "absolute_slope_degrees": 17.61,
+        "first_anchor_ink_depth_units": 26.42,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 2903,
+        "added_visible_ink_over_base_ink": 0.061969
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 24,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni0780",
+            "pixel_centre_gap_units": 43.829,
+            "nearest_first_xy": [
+              287,
+              247
+            ],
+            "nearest_second_xy": [
+              262,
+              283
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni0780.hand",
+            "pixel_centre_gap_units": 68.242,
+            "nearest_first_xy": [
+              284,
+              245
+            ],
+            "nearest_second_xy": [
+              245,
+              301
+            ],
+            "candidate_target_gap_units": 24,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          326,
+          236
+        ],
+        "end": [
+          255,
+          341
+        ],
+        "length_units": 126.75,
+        "dx": -71,
+        "dy": 105,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 124.07,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12
+      ]
+    },
+    {
+      "name": "conn.lig.0789_0780.10",
+      "first": "uni0789.hand",
+      "second": "uni0780",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        394,
+        340
+      ],
+      "bridge_end": [
+        277,
+        333
+      ],
+      "bridge_length": 117.21,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        150,
+        305,
+        365
+      ],
+      "first_advance": 248,
+      "second_advance": 280,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 59.0,
+        "nearest_first_xy": [
+          362,
+          338
+        ],
+        "nearest_second_xy": [
+          303,
+          338
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.253763
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": -176.58,
+        "absolute_slope_degrees": 3.42,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 2366,
+        "added_visible_ink_over_base_ink": 0.045009
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 26,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni0780",
+            "pixel_centre_gap_units": 59.0,
+            "nearest_first_xy": [
+              362,
+              338
+            ],
+            "nearest_second_xy": [
+              303,
+              338
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni0780.hand",
+            "pixel_centre_gap_units": 75.007,
+            "nearest_first_xy": [
+              362,
+              338
+            ],
+            "nearest_second_xy": [
+              287,
+              339
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          311,
+          169
+        ],
+        "end": [
+          277,
+          333
+        ],
+        "length_units": 167.49,
+        "dx": -34,
+        "dy": 164,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 101.71,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12
+      ]
+    },
+    {
+      "name": "conn.lig.0789_0780.11",
+      "first": "uni0789.hand",
+      "second": "uni0780.hand",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        394,
+        340
+      ],
+      "bridge_end": [
+        255,
+        341
+      ],
+      "bridge_length": 139.0,
+      "bridge_added": true,
+      "first_bbox": [
+        -10,
+        133,
+        295,
+        383
+      ],
+      "second_bbox": [
+        -10,
+        174,
+        288,
+        371
+      ],
+      "first_advance": 248,
+      "second_advance": 280,
+      "current_base_geometry": {
+        "pixel_centre_gap_units": 75.007,
+        "nearest_first_xy": [
+          362,
+          338
+        ],
+        "nearest_second_xy": [
+          287,
+          339
+        ],
+        "overlap_pixels_at_1000px": 0,
+        "union_ink_components": 2,
+        "gap_over_mean_base_height": 0.335602
+      },
+      "bridge_geometry": {
+        "chord_angle_from_right_degrees": 179.59,
+        "absolute_slope_degrees": 0.41,
+        "first_anchor_ink_depth_units": 26.077,
+        "second_anchor_ink_depth_units": 26.077,
+        "added_visible_ink_pixels_at_1000px": 3059,
+        "added_visible_ink_over_base_ink": 0.061832
+      },
+      "separate_ink_candidate": {
+        "status": "measurement only; no font change",
+        "target_ratio": 0.11,
+        "target_gap_units": 26,
+        "minimum_extra_advance_units": 0,
+        "following_existing_form_options": [
+          {
+            "second": "uni0780",
+            "pixel_centre_gap_units": 59.0,
+            "nearest_first_xy": [
+              362,
+              338
+            ],
+            "nearest_second_xy": [
+              303,
+              338
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          },
+          {
+            "second": "uni0780.hand",
+            "pixel_centre_gap_units": 75.007,
+            "nearest_first_xy": [
+              362,
+              338
+            ],
+            "nearest_second_xy": [
+              287,
+              339
+            ],
+            "candidate_target_gap_units": 26,
+            "minimum_extra_advance_units": 0
+          }
+        ]
+      },
+      "lower_tail_counterfactual": {
+        "start": [
+          311,
+          169
+        ],
+        "end": [
+          255,
+          341
+        ],
+        "length_units": 180.89,
+        "dx": -56,
+        "dy": 172,
+        "heads_back_right": false,
+        "angle_from_right_degrees": 108.03,
+        "status": "not proposed as a ready join; unchanged recipient entry and own-ink lower terminal only"
+      },
+      "current_pair_kerning_adjustments_units": [
+        8,
+        12
+      ]
+    }
+  ],
+  "summary": {
+    "visual_forms": 16,
+    "unjoined_forms_with_overlap": 4,
+    "unjoined_forms_with_one_ink_component": 4,
+    "added_bridges": 14,
+    "added_bridges_slope_below_15_degrees": 9,
+    "lower_tail_replacements_heading_back_right": 3
+  },
+  "sources": {
+    "font_design": "handwriting_v05/source/data/connected-pairs.json",
+    "bridge_construction": "handwriting_v05/source/apply_connections.py",
+    "contextual_selection": "handwriting_v05/source/outline-layout.fea",
+    "photo_contact_report": "work/research_v05/calligraphy/reference-contact-observations.json",
+    "ductus_context": "work/research_v05/history/ulapps-ductus-evidence.json"
+  }
+}

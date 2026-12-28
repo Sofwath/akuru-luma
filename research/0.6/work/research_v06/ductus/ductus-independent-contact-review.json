@@ -1,0 +1,106 @@
+{
+  "review": "independent static-contact review v0.6",
+  "review_date": "2026-12-28",
+  "source_page": "https://hassanhameed.com/thaana-fonts/",
+  "source_image": "https://hassanhameed.com/wp-content/uploads/2024/08/hh_handwriting.jpg",
+  "source_file": "work/research_v06/history/hh_handwriting.jpg",
+  "source_dimensions": [
+    1304,
+    1600
+  ],
+  "source_sha256": "4d33e0b2b1cace4b4a87117c7c70618c1359f82afd05e6b763824d5e17d093a5",
+  "history_detail_crop": [
+    600,
+    600,
+    930,
+    675
+  ],
+  "history_detail_scale": 4,
+  "candidate_bodies_region": [
+    742,
+    635,
+    806,
+    657
+  ],
+  "candidate_with_marks_crop": [
+    734,
+    613,
+    812,
+    662
+  ],
+  "isolated_control_crop": [
+    664,
+    613,
+    701,
+    662
+  ],
+  "comparison_file": "work/research_v06/ductus/hh-isolated-versus-contact.png",
+  "pixel_inspection_file": "work/research_v06/ductus/hh-candidate-native-pixels.png",
+  "conclusions": {
+    "two_base_body_contact": "strongly supported in this static image",
+    "contact_geometry": "Right base descending-left tail meets lower bowl of left base, below the heads; the left bowl is also found separately on the same line.",
+    "not_ruled_line": "Contact is a dark curved stroke, distinct from faint nearly horizontal page ruling.",
+    "not_arabic": "The local group consists of slanted Thaana-like bodies with separately aligned fili; unlike obvious embedded Arabic elsewhere on the page.",
+    "not_one_base": "Two separately marked heads plus a nearby isolated example of the left bowl-and-hook body support two bases.",
+    "not_just_fili_fusion": "The contact lies in the body band; both upper marks are visibly separate.",
+    "exact_transcription": null,
+    "right_base_tentative": {
+      "name": "Noonu",
+      "confidence": "medium; not implementation-ready"
+    },
+    "right_mark_tentative": {
+      "name": "Sukun",
+      "confidence": "medium-high; closed-circle form"
+    },
+    "left_base": "unconfirmed; no Unicode pair assigned",
+    "left_mark_tentative": {
+      "name": "Ebefili",
+      "confidence": "medium-high; single C-shaped form"
+    },
+    "pen_lift_order": "not recoverable from a static image",
+    "pair_permission": "not established; one occurrence does not show generality across fili, alternates, or writers"
+  },
+  "threshold_check": {
+    "method": "Original JPEG converted to Pillow L; eight-connected components within [740,633,810,660]. Compare 3x3 seed neighborhoods around left bowl [750,654] and right stem [786,643]. No enlargement used for the measurement.",
+    "thresholds": [
+      {
+        "threshold": 70,
+        "same_component": false
+      },
+      {
+        "threshold": 90,
+        "same_component": false
+      },
+      {
+        "threshold": 110,
+        "same_component": true
+      },
+      {
+        "threshold": 130,
+        "same_component": true
+      },
+      {
+        "threshold": 150,
+        "same_component": true
+      }
+    ],
+    "limitation": "Image-pixel continuity supports visible contact only. Thin ink can fragment at dark thresholds. JPEG and sampling prevent conclusions about actual pen timing."
+  },
+  "academy_review": {
+    "coverage": "Seven original full-page overviews, the contact sheet, three supplied top details, and four additional top-region enlargements; not an exhaustive transcription.",
+    "names": [
+      "ansar",
+      "abdulla-jameel",
+      "maryam-aboobakuru",
+      "shiufa",
+      "siyama",
+      "ukashath",
+      "zuhudha"
+    ],
+    "result": "No stronger exact-pair candidate identified in the inspected regions.",
+    "limitations": "Posters are about 940 px square and writing occupies only roughly 400-470 px in width; each body may be only several pixels wide. Several apparent contacts coincide with ruled lines. Enlargement cannot restore stroke identity.",
+    "not_a_negative_proof": "Does not establish absence of actual Thaana joins in these hands."
+  },
+  "implementation_recommendation": "Retain the crop as a contact specimen and validation target; do not automatically add a Unicode pair or infer Meemu-shoulder joining. Obtain a confident native transcription and multiple matching contexts before encoding a new permission.",
+  "font_changes": false
+}

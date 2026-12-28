@@ -1,0 +1,623 @@
+{
+  "source": "User-provided reference.jpeg; excluded from this evidence directory",
+  "source_size": [
+    1254,
+    1254
+  ],
+  "known_text": "ދިވެހިރާއްޖެގެ އެންމެ",
+  "method": "Original grayscale raster; 8-connected component labeling at four thresholds; largest component within each previously mapped base bounding box. Distances are between pixel centres, not outline clearance. Threshold observations do not prove a handwriting convention.",
+  "known_pairs": [
+    {
+      "logical_pair": "ދވ",
+      "codepoints": [
+        "U+078B",
+        "U+0788"
+      ],
+      "base_components": [
+        36,
+        35
+      ],
+      "bboxes": [
+        [
+          1062,
+          62,
+          1087,
+          78
+        ],
+        [
+          1049,
+          62,
+          1067,
+          75
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.831
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.831
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.385
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0
+        }
+      ]
+    },
+    {
+      "logical_pair": "ވހ",
+      "codepoints": [
+        "U+0788",
+        "U+0780"
+      ],
+      "base_components": [
+        35,
+        47
+      ],
+      "bboxes": [
+        [
+          1049,
+          62,
+          1067,
+          75
+        ],
+        [
+          1035,
+          64,
+          1051,
+          75
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.123
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.123
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.123
+        }
+      ]
+    },
+    {
+      "logical_pair": "ހރ",
+      "codepoints": [
+        "U+0780",
+        "U+0783"
+      ],
+      "base_components": [
+        47,
+        40
+      ],
+      "bboxes": [
+        [
+          1035,
+          64,
+          1051,
+          75
+        ],
+        [
+          1015,
+          63,
+          1038,
+          77
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606
+        }
+      ]
+    },
+    {
+      "logical_pair": "ރއ",
+      "codepoints": [
+        "U+0783",
+        "U+0787"
+      ],
+      "base_components": [
+        40,
+        46
+      ],
+      "bboxes": [
+        [
+          1015,
+          63,
+          1038,
+          77
+        ],
+        [
+          1000,
+          64,
+          1017,
+          75
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 2.828
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 2.828
+        }
+      ]
+    },
+    {
+      "logical_pair": "އޖ",
+      "codepoints": [
+        "U+0787",
+        "U+0796"
+      ],
+      "base_components": [
+        46,
+        45
+      ],
+      "bboxes": [
+        [
+          1000,
+          64,
+          1017,
+          75
+        ],
+        [
+          982,
+          64,
+          999,
+          81
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 3.606
+        }
+      ]
+    },
+    {
+      "logical_pair": "ޖގ",
+      "codepoints": [
+        "U+0796",
+        "U+078E"
+      ],
+      "base_components": [
+        45,
+        44
+      ],
+      "bboxes": [
+        [
+          982,
+          64,
+          999,
+          81
+        ],
+        [
+          967,
+          64,
+          982,
+          75
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.708
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.403
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.403
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.325
+        }
+      ]
+    },
+    {
+      "logical_pair": "ގއ",
+      "codepoints": [
+        "U+078E",
+        "U+0787"
+      ],
+      "base_components": [
+        44,
+        43
+      ],
+      "bboxes": [
+        [
+          967,
+          64,
+          982,
+          75
+        ],
+        [
+          933,
+          64,
+          951,
+          76
+        ]
+      ],
+      "interword": true,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 18.248
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 17.72
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 16.763
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 16.763
+        }
+      ]
+    },
+    {
+      "logical_pair": "އނ",
+      "codepoints": [
+        "U+0787",
+        "U+0782"
+      ],
+      "base_components": [
+        43,
+        39
+      ],
+      "bboxes": [
+        [
+          933,
+          64,
+          951,
+          76
+        ],
+        [
+          906,
+          63,
+          936,
+          78
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0
+        }
+      ]
+    },
+    {
+      "logical_pair": "ނމ",
+      "codepoints": [
+        "U+0782",
+        "U+0789"
+      ],
+      "base_components": [
+        39,
+        38
+      ],
+      "bboxes": [
+        [
+          906,
+          63,
+          936,
+          78
+        ],
+        [
+          893,
+          63,
+          909,
+          76
+        ]
+      ],
+      "interword": false,
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.472
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 4.243
+        }
+      ]
+    }
+  ],
+  "meemu_observations": [
+    {
+      "meemu_component": 38,
+      "bbox": [
+        893,
+        63,
+        909,
+        76
+      ],
+      "nearest_left_base_candidate": {
+        "id": 37,
+        "bbox": [
+          871,
+          63,
+          888,
+          75
+        ],
+        "area": 86
+      },
+      "interpretation": "Static raster shows shape only; stroke order and intentional exit terminal are unknown.",
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 8.246
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 8.246
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 7.616
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 7.616
+        }
+      ]
+    },
+    {
+      "meemu_component": 499,
+      "bbox": [
+        899,
+        331,
+        914,
+        342
+      ],
+      "nearest_left_base_candidate": {
+        "id": 498,
+        "bbox": [
+          879,
+          331,
+          896,
+          345
+        ],
+        "area": 80
+      },
+      "interpretation": "Static raster shows shape only; stroke order and intentional exit terminal are unknown.",
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.657
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.657
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.657
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.657
+        }
+      ]
+    },
+    {
+      "meemu_component": 434,
+      "bbox": [
+        671,
+        281,
+        686,
+        293
+      ],
+      "nearest_left_base_candidate": {
+        "id": 423,
+        "bbox": [
+          655,
+          280,
+          670,
+          291
+        ],
+        "area": 106
+      },
+      "interpretation": "Static raster shows shape only; stroke order and intentional exit terminal are unknown.",
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.0
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.657
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.657
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.0
+        }
+      ]
+    },
+    {
+      "meemu_component": 510,
+      "bbox": [
+        838,
+        332,
+        853,
+        344
+      ],
+      "nearest_left_base_candidate": {
+        "id": 522,
+        "bbox": [
+          815,
+          333,
+          836,
+          351
+        ],
+        "area": 120
+      },
+      "interpretation": "Static raster shows shape only; stroke order and intentional exit terminal are unknown.",
+      "observations": [
+        {
+          "gray_threshold": 90,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.403
+        },
+        {
+          "gray_threshold": 110,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.403
+        },
+        {
+          "gray_threshold": 132,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 6.403
+        },
+        {
+          "gray_threshold": 150,
+          "same_connected_component": false,
+          "nearest_ink_pixel_centres_px": 5.657
+        }
+      ]
+    }
+  ],
+  "project_evidence_id": "P01",
+  "review_date": "2026-12-28",
+  "reference_sha256": "5035a6e30637c9d78625052d3ae2d265f1bb5a725ba4df90fc4a9f063372effc",
+  "source_mapping_file": "reference-source-mapping.json",
+  "limits": [
+    "Previously identified passage only; not a new transcription of the full page.",
+    "Pixel-centre distances do not measure exact vector clearance.",
+    "Raster separation does not establish pen order or a universal joining prohibition.",
+    "The original reference is required to reproduce these measurements."
+  ]
+}

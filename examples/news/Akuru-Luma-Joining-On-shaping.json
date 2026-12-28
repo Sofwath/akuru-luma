@@ -1,0 +1,17 @@
+{
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "reference_page": {
+    "connected_forms": 0,
+    "pairs": {}
+  },
+  "joining_page": {
+    "connected_forms": 19,
+    "pairs": {
+      "0789_0787": 7,
+      "0789_0780": 4,
+      "0789_078E": 5,
+      "0789_0782": 3
+    }
+  },
+  "scope": "Headline, label and five source paragraphs; identical source Unicode, optional ss04 changed."
+}

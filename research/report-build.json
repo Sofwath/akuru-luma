@@ -1,0 +1,76 @@
+{
+  "pdf": "output/pdf/Akuru-Luma-Handwriting-Research.pdf",
+  "editable_markdown": "work/release_v05_report/Akuru-Luma-Handwriting-Research.md",
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "pages": 10,
+  "manual_page_boundaries": 9,
+  "page_layout": [
+    {
+      "page": 1,
+      "title": "Akuru Luma",
+      "scale": 1.0,
+      "content_height_pt": 617.17
+    },
+    {
+      "page": 2,
+      "title": "1. What the photograph shows",
+      "scale": 1.0,
+      "content_height_pt": 598.6
+    },
+    {
+      "page": 3,
+      "title": "2. What the wider research establishes",
+      "scale": 1.0,
+      "content_height_pt": 527.2
+    },
+    {
+      "page": 4,
+      "title": "3. Pen movement and historical evidence",
+      "scale": 1.0,
+      "content_height_pt": 573.3
+    },
+    {
+      "page": 5,
+      "title": "4. Rules adopted for Akuru Luma",
+      "scale": 1.0,
+      "content_height_pt": 601.1
+    },
+    {
+      "page": 6,
+      "title": "5. How the standalone font works",
+      "scale": 1.0,
+      "content_height_pt": 642.2
+    },
+    {
+      "page": 7,
+      "title": "6. What version 0.5 implements",
+      "scale": 1.0,
+      "content_height_pt": 641.8
+    },
+    {
+      "page": 8,
+      "title": "7. Validation and practical limits",
+      "scale": 1.0,
+      "content_height_pt": 674.6
+    },
+    {
+      "page": 9,
+      "title": "Sources and evidence register",
+      "scale": 1.0,
+      "content_height_pt": 440.1
+    },
+    {
+      "page": 10,
+      "title": "Sources and evidence register, continued",
+      "scale": 1.0,
+      "content_height_pt": 556.4
+    }
+  ],
+  "link_annotations": 24,
+  "prose_source": "work/release_v05_report/research-report-template.md",
+  "fact_source": "Provided --facts JSON only",
+  "figures": [
+    "figures/reference-passage-photo.png",
+    "figures/reference-passage-typed.png"
+  ]
+}

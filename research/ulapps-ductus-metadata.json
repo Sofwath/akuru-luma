@@ -1,0 +1,233 @@
+{
+  "url": "https://www.ulapps.com/thaana-letters-writing/",
+  "data_url": "https://www.ulapps.com/thaana-letters-writing/content/ee39bctest7eaa44e4a3530b24145jcb/values.xml",
+  "script_url": "https://www.ulapps.com/thaana-letters-writing/script.js?v=1717583071671",
+  "method": "Read open SVG centerline M/L path data animated by decreasing stroke-dashoffset from total length to zero. Paths are fill=none, not closed font contours; animation advances path number sequentially. Y grows downward in screen coordinates.",
+  "status": "one teaching implementation, not an Academy standard or pair-joining table",
+  "letters": [
+    {
+      "name": "Haa",
+      "letter": "ހ",
+      "unicode": "U+0780",
+      "letter_index": 0,
+      "path_count": 1,
+      "paths": [
+        {
+          "path_no": 1,
+          "commands": [
+            "L",
+            "M"
+          ],
+          "start_screen_xy": [
+            135.415,
+            2.49966
+          ],
+          "end_screen_xy": [
+            2.49971,
+            82.7447
+          ],
+          "first_segment_vector": [
+            -3.364,
+            2.77045
+          ],
+          "last_segment_vector": [
+            -4.99939,
+            -0.8332
+          ],
+          "bounds": [
+            2.49971,
+            2.49966,
+            135.415,
+            83.5779
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Noonu",
+      "letter": "ނ",
+      "unicode": "U+0782",
+      "letter_index": 2,
+      "path_count": 1,
+      "paths": [
+        {
+          "path_no": 1,
+          "commands": [
+            "L",
+            "M"
+          ],
+          "start_screen_xy": [
+            219.862,
+            2.49969
+          ],
+          "end_screen_xy": [
+            2.49968,
+            117.216
+          ],
+          "first_segment_vector": [
+            -2.604,
+            3.74845
+          ],
+          "last_segment_vector": [
+            -5.12436,
+            -1.0
+          ],
+          "bounds": [
+            2.49968,
+            2.49969,
+            219.862,
+            118.216
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alifu",
+      "letter": "އ",
+      "unicode": "U+0787",
+      "letter_index": 7,
+      "path_count": 2,
+      "paths": [
+        {
+          "path_no": 1,
+          "commands": [
+            "L",
+            "M"
+          ],
+          "start_screen_xy": [
+            131.525,
+            2.99963
+          ],
+          "end_screen_xy": [
+            111.028,
+            97.7531
+          ],
+          "first_segment_vector": [
+            0.617,
+            7.00527
+          ],
+          "last_segment_vector": [
+            -2.063,
+            4.9368
+          ],
+          "bounds": [
+            111.028,
+            2.99963,
+            132.687,
+            97.7531
+          ]
+        },
+        {
+          "path_no": 2,
+          "commands": [
+            "L",
+            "M"
+          ],
+          "start_screen_xy": [
+            131.088,
+            5.18689
+          ],
+          "end_screen_xy": [
+            2.99963,
+            89.6346
+          ],
+          "first_segment_vector": [
+            -7.104,
+            7.37401
+          ],
+          "last_segment_vector": [
+            -4.99935,
+            -1.3123
+          ],
+          "bounds": [
+            2.99963,
+            5.18689,
+            131.088,
+            91.1344
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meemu",
+      "letter": "މ",
+      "unicode": "U+0789",
+      "letter_index": 9,
+      "path_count": 1,
+      "paths": [
+        {
+          "path_no": 1,
+          "commands": [
+            "L",
+            "M"
+          ],
+          "start_screen_xy": [
+            43.041,
+            10.6237
+          ],
+          "end_screen_xy": [
+            2.99968,
+            87.88
+          ],
+          "first_segment_vector": [
+            16.0812,
+            -3.37462
+          ],
+          "last_segment_vector": [
+            -4.24966,
+            -1.8539
+          ],
+          "bounds": [
+            2.99968,
+            2.9996,
+            126.489,
+            90.7338
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gaafu",
+      "letter": "ގ",
+      "unicode": "U+078E",
+      "letter_index": 14,
+      "path_count": 1,
+      "paths": [
+        {
+          "path_no": 1,
+          "commands": [
+            "L",
+            "M"
+          ],
+          "start_screen_xy": [
+            139.854,
+            1.99976
+          ],
+          "end_screen_xy": [
+            1.99974,
+            93.5927
+          ],
+          "first_segment_vector": [
+            -10.249,
+            4.66601
+          ],
+          "last_segment_vector": [
+            -7.76985,
+            -1.104
+          ],
+          "bounds": [
+            1.99974,
+            1.99976,
+            139.854,
+            95.759
+          ]
+        }
+      ]
+    }
+  ],
+  "use": "research observation only; do not copy artwork into the font",
+  "report_source_id": "S14",
+  "review_date": "2026-12-28",
+  "artwork_included": false,
+  "meemu_implication": "In this teaching implementation, the upper-left shoulder is an entry and the low-left tail an exit. The tutorial does not show contextual pair connections, so this challenges an unverified exit assumption without prohibiting contextual allographs."
+}

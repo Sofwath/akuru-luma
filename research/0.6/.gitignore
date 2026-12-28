@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+# Restored by prepare_sources.py.
+/handwriting_v05/source/data/smart-rules.json

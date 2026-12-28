@@ -1,0 +1,30 @@
+{
+  "corpus_spellings": 94916,
+  "corpus_pairs": 1153023,
+  "selection": {
+    "single_word_ranks": 32000,
+    "two_missing_word_ranks": 5000,
+    "single_share": 0.985,
+    "multiple_share": 0.99,
+    "bare_share": 0.985,
+    "context_share": 0.99,
+    "min_target_count": 25,
+    "min_bare_count": 80,
+    "min_context_pair_count": 30,
+    "careful_context_budget": 10000,
+    "explore_context_budget": 16000
+  },
+  "careful_rules": 144739,
+  "explore_rules": 215693,
+  "careful_context_rules": 10002,
+  "explore_context_rules": 26002,
+  "single_missing_rules": 134737,
+  "two_missing_rules": 30250,
+  "bare_word_rules": 24704,
+  "careful_distinct_target_spellings": 30928,
+  "explore_distinct_target_spellings": 42739,
+  "candidate_rank_corpus_count_share": 0.9335733911584423,
+  "explanation": "Rank coverage is a share of retained corpus occurrence counts, not recovery accuracy. Shares are relative corpus ranking scores, not calibrated probabilities.",
+  "careful_conflict_guards": 17261,
+  "explore_conflict_guards": 27894
+}

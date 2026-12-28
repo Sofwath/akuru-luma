@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+rebuilt/
+
+# Restored from the checked, compressed rule dataset.
+/source/data/smart-rules.json
+/research/0.6/handwriting_v05/source/data/smart-rules.json

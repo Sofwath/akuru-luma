@@ -1,0 +1,187 @@
+{
+  "schema": "Akuru Luma v0.6 ductus research evidence",
+  "review_date": "2026-12-28",
+  "scope": "New teaching sources and a source-linked handwritten/stencil reproduction, plus closer inspection of the existing handbook.",
+  "sources": [
+    {
+      "id": "D01",
+      "title": "Hassan Hameed: MV Funa — a much-demanded font in four weights",
+      "url": "https://hassanhameed.com/thaana-fonts/mv-funa-a-much-demanded-font-in-four-weights/",
+      "kind": "first-person type designer and handwriting teacher account",
+      "new_in_v06": true,
+      "source_date_displayed": "2026-10-01",
+      "observations": [
+        "The author identifies source handwriting in the newspaper Viyafaari Miadhu, specifically pages of the 12th anniversary issue dated 19 September 1968.",
+        "The included photograph is described as another example by the same unidentified writer; that photograph should not be assigned the anniversary date without qualification.",
+        "The author describes stencil writing made with a fine implement; the writer is not known, while resemblance to Saadiq is reported as someone else's opinion.",
+        "The author argues that distinguishing head/upper features matter for identification and that merely lengthening tails does not help distinguish the cited letters."
+      ],
+      "inferences_for_project": [
+        "Preserve distinctive letter heads and counters when shaping any contextual connection.",
+        "Treat tail length and contact as style-dependent; a longer tail is not automatically more authentic."
+      ],
+      "limits": [
+        "This is the author's explanation of one font's origins and design, not a traditional pair-permission standard.",
+        "No font binary or outlines were used."
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "Handwritten/stencil specimen reproduced in the MV Funa account",
+      "url": "https://hassanhameed.com/wp-content/uploads/2026/01/Sample-funa-text-from-Viyafaari-Miadhu.jpg",
+      "kind": "primary source reproduction supplied by the designer",
+      "new_in_v06": true,
+      "local_file": "viyafaari-miadhu-1968.jpg",
+      "dimensions_px": [
+        1200,
+        742
+      ],
+      "sample_date": "Unverified; associated source newspaper issue is dated 1968, but this image is described as another sample.",
+      "writer": "Unidentified in the source article",
+      "observations": [
+        {
+          "region": [
+            607,
+            10,
+            913,
+            61
+          ],
+          "observation": "Upper short Thaana lines have compact, slanted bodies and visible separation between many adjacent base contours; upper and lower fili occupy separate levels.",
+          "confidence": "high for visual spacing, no complete Unicode transcription assigned"
+        },
+        {
+          "region": [
+            765,
+            48,
+            902,
+            103
+          ],
+          "observation": "A conspicuous long connected word with upright ascenders uses Arabic script within the Thaana material.",
+          "confidence": "high for script distinction; exact full word not used as evidence"
+        },
+        {
+          "region": [
+            819,
+            404,
+            1151,
+            479
+          ],
+          "observation": "Long Arabic name/phrase shapes occur among the Thaana text. Their horizontal joins cannot establish Thaana pair rules.",
+          "confidence": "high for mixed-script exclusion"
+        }
+      ],
+      "new_traditional_pairs_verified": [],
+      "limits": [
+        "Still photograph does not show pen lifts, direction, or continuous stroke timing.",
+        "No claim that every Thaana pair in the entire photograph is separate.",
+        "No tracing/import into Akuru Luma."
+      ],
+      "sha256": "66ee4502fa2d7fdb1bd11918c5d95ec991dee44029ebe58aaa4419604f244b02",
+      "bytes": 274521
+    },
+    {
+      "id": "D03",
+      "title": "Handhuvaree Velaa: Traceable letters — formation letters",
+      "url": "https://handhuvareevelaa.com/traceable-letters/",
+      "kind": "first-person pedagogical resource page",
+      "new_in_v06": true,
+      "observations": [
+        "The author provides formation resources for Thaana and Arabic and links demonstrations for Haa and Kaafu."
+      ],
+      "video_leads": [
+        {
+          "title": "thaana Haa",
+          "url": "https://www.youtube.com/embed/lzFDdNUIERQ"
+        },
+        {
+          "title": "Thaana akuru Kaafu",
+          "url": "https://www.youtube.com/embed/zRAAFysdPCY"
+        }
+      ],
+      "access": "Public text page inspected; linked YouTube embeds unavailable through web retrieval. No video frames or pair demonstrations inspected.",
+      "new_traditional_pairs_verified": [],
+      "limits": [
+        "Individual letter teaching is distinct from contextual joining evidence.",
+        "Commercial resource assets have not been downloaded or redistributed."
+      ]
+    },
+    {
+      "id": "D04",
+      "title": "Jean Pelser: How to write the Dhivehi Alphabet in the Thaana Script",
+      "url": "https://www.youtube.com/watch?v=qYmdcUhaFAY",
+      "kind": "amateur beginner video lead",
+      "new_in_v06": true,
+      "metadata": {
+        "duration_seconds": 252,
+        "uploader": "Jean Pelser"
+      },
+      "access": "Metadata retrieved; actual video-only media request returned HTTP 403. No audio downloaded.",
+      "observations": [],
+      "new_traditional_pairs_verified": [],
+      "limits": [
+        "Native authorship/instructional authority not established.",
+        "Do not cite as inspected pen-order evidence."
+      ]
+    },
+    {
+      "id": "D05",
+      "title": "Meshk: Thaana alphabet worksheet",
+      "url": "https://trymeshk.com/worksheets/thaana",
+      "kind": "first-party software documentation; excluded as traditional ductus authority",
+      "new_in_v06": true,
+      "observations": [
+        "The worksheet explicitly describes its order as generated from writing rules rather than copied from a school standard.",
+        "Listed counts assign two strokes each to Meemu, Noonu and Gaafu; the previously inspected ULapps teaching model uses one stroke for each."
+      ],
+      "inferences_for_project": [
+        "Search results claiming authentic order are insufficient: provenance of centreline construction must be established.",
+        "Do not use this tool as independent native confirmation of the ULapps directions or existing bridges."
+      ],
+      "new_traditional_pairs_verified": [],
+      "limits": [
+        "The differing counts do not establish which tradition is correct; the software's own disclosure is the reason for excluding it as authentication."
+      ]
+    },
+    {
+      "id": "D06",
+      "title": "Academy handwriting handbook — image resolution and closer inspection",
+      "url": "https://dba.gov.mv/wp-content/uploads/2026/09/Reethikoh-liyan-dhaskohdhey-kulaahuge-aimathee-foi-Thaana-aai-Naskhuliyun-1.pdf",
+      "kind": "previous v0.5 S04 reinspection; not a new source",
+      "new_in_v06": false,
+      "observations": [
+        "The nine PDF pages embed source scans only 526–557 pixels wide; rendering at larger DPI cannot restore absent detail.",
+        "Page 7 shows separated forms against a common guide; page 8 groups fili examples and accompanying explanations.",
+        "No new confidently transcribed pair-permission table obtained."
+      ],
+      "image_widths": [
+        533,
+        550,
+        540,
+        557,
+        547,
+        547,
+        544,
+        540,
+        526,
+        547
+      ],
+      "new_traditional_pairs_verified": [],
+      "limits": [
+        "Nuanced handwritten prose remains insufficiently legible for a reliable complete translation.",
+        "Do not cite this bounded failure to read as proof that the document has no further useful rules."
+      ]
+    }
+  ],
+  "new_verified_contextual_pair_rules": [],
+  "main_conclusion": "New evidence supports style-specific spacing and preservation of distinguishing letter heads, but does not authenticate a new base-to-base connection or the existing four Meemu-leading bridges.",
+  "handoffs": {
+    "Hameed_2000_conference_paper": "Assigned to /root/thaana_manuscripts_v06",
+    "Hameed_school_handwriting": "Assigned to /root/thaana_manuscripts_v06",
+    "thatmaldivesblog_2016_2021_experiments": "Assigned to /root"
+  },
+  "excluded_from_release": [
+    "Downloaded source photographs/PDF and crops",
+    "Downloaded external page/source material",
+    "Third-party fonts and outlines"
+  ]
+}

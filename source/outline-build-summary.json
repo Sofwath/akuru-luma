@@ -1,0 +1,14 @@
+{
+  "family": "Fili Manuscript",
+  "version": "0.200",
+  "thaana_characters": 50,
+  "reference_traced": 30,
+  "derived": 15,
+  "adapted": 5,
+  "handwriting_variants": 24,
+  "selected_words": 28,
+  "partial_spelling_rules": 138,
+  "context_rules": 2,
+  "ttf_bytes": 65196,
+  "woff2_bytes": 24108
+}

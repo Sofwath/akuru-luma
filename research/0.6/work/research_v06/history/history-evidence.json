@@ -1,0 +1,228 @@
+{
+  "research_date": "2026-12-28",
+  "scope": "New historical/first-person sources beyond v0.5; no font edits",
+  "result": {
+    "new_authenticated_pair_rules": [],
+    "specimen_pages_inspected": 3,
+    "count_note": "Three independently sourced specimen pages, not three identified scribes; one is a nineteenth-century printed facsimile rather than original-ink photography.",
+    "dynamic_ductus_demonstrations": 0,
+    "implementation_permission": "Do not add or promote bridges from this evidence alone."
+  },
+  "sources": [
+    {
+      "id": "H01",
+      "title": "Hassan Hameed school-time handwriting",
+      "type": "Author-attributed handwriting image",
+      "author": "Hassan Hameed",
+      "writing_date": null,
+      "date_note": "Writer describes school-time page; URL upload directory 2024 is not writing date.",
+      "attribution_url": "https://hassanhameed.com/thaana-fonts/",
+      "image_url": "https://hassanhameed.com/wp-content/uploads/2024/08/hh_handwriting.jpg",
+      "local_path": "work/research_v06/history/hh_handwriting.jpg",
+      "dimensions_px": [
+        1304,
+        1600
+      ],
+      "script": "Thaana with interspersed Arabic",
+      "observations": [
+        {
+          "bbox_xyxy_px": [
+            742,
+            635,
+            806,
+            657
+          ],
+          "context_crop_xyxy_px": [
+            600,
+            600,
+            930,
+            675
+          ],
+          "crop_local_path": "work/research_v06/history/hh-detail-600-600.png",
+          "crop_scale": 4,
+          "description": "Apparent curved ink contact between neighboring Thaana bodies beneath separate circle-shaped and C-shaped upper marks.",
+          "unicode_sequence": null,
+          "named_pair": null,
+          "confidence": "Useful geometric candidate; letter transcription and pen order unverified",
+          "accepted_as_join_rule": false
+        }
+      ],
+      "limitations": [
+        "Static image cannot establish pen lifts",
+        "Arabic words excluded from Thaana join analysis",
+        "No exact pair transcription accepted"
+      ]
+    },
+    {
+      "id": "H02",
+      "title": "Gabulhi Thaana: A challenge for information technology",
+      "author": "Hassan Hameed",
+      "type": "Original scanned conference paper",
+      "event_date": "2000-07-19/2000-07-20",
+      "event": "NCLHR Writers' Conference, Dharubaaruge, Male",
+      "url": "https://hassanhameed.com/wp-content/uploads/2015/08/14-11-15...pdf",
+      "attribution_url": "https://hassanhameed.com/thaana-fonts/",
+      "local_path": "work/research_v06/history/hameed2000.pdf",
+      "pdf_page_count": 35,
+      "printed_page_range": [
+        56,
+        90
+      ],
+      "visual_screening": "All 35 pages at contact-sheet scale; PDF 3, 8, 23–29 inspected at 1800px height",
+      "plates": [
+        {
+          "pdf_page_1based": 8,
+          "printed_page": 63,
+          "figure": 4,
+          "bbox_xyxy_px": [
+            365,
+            580,
+            925,
+            729
+          ],
+          "coordinate_image_dimensions_px": [
+            1272,
+            1800
+          ],
+          "description": "Middle of three style examples: thin slanted Thaana, long diagonal tails, detached marks.",
+          "writer_and_date": null,
+          "count_as_independent_hand": false
+        },
+        {
+          "pdf_pages_1based": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "printed_pages": [
+            80,
+            81,
+            82,
+            83,
+            84
+          ],
+          "description": "Boxed letter/mark/text comparisons; native prose interpretation not authenticated.",
+          "accepted_as_join_rule": false
+        }
+      ],
+      "explicit_joining_instruction_authenticated": false,
+      "qualification": "This means none positively authenticated by this review, not proof that no relevant discussion exists. Do not implement comparison boxes as spelling rules.",
+      "date_note": "2015 scan/export/upload not paper date"
+    },
+    {
+      "id": "H03",
+      "title": "Raadhavalhi C, page 2",
+      "type": "NCLHR manuscript facsimile plus primary scholarly identification",
+      "writer": null,
+      "manuscript_date_as_captioned": "late eighteenth century",
+      "collection": "NCLHR Collection",
+      "institutional_essay_url": "https://www.qaumiyyath.gov.mv/docs/whitepapers/history/Scripts%20of%20Maldives.pdf",
+      "inspected_mirror_url": "https://twothousandisles.com/wp-content/uploads/2017/09/scripts-of-maldives.pdf",
+      "essay": {
+        "title": "Scripts of Maldives",
+        "date_as_printed": 2004,
+        "author_attribution": "[Naseema Mohamed] in Gippert 2024 bibliography",
+        "pdf_page_1based": 5,
+        "figure": 5
+      },
+      "primary_analysis_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111380544-002/pdf",
+      "primary_analysis": {
+        "author": "Jost Gippert",
+        "year": 2024,
+        "title": "Written Artefacts from the Maldives: 1,500 Years of Mixing Languages and Scripts",
+        "doi": "10.1515/9783111380544-002",
+        "pdf_page_1based": 25,
+        "printed_page": 37,
+        "figure": 15,
+        "context_pdf_page_1based": 24,
+        "transliteration_pdf_page_1based": 26
+      },
+      "screenshot_dimensions_px": [
+        1191,
+        1684
+      ],
+      "specimen_bbox_xyxy_px": [
+        288,
+        111,
+        907,
+        1079
+      ],
+      "observations": [
+        "Relatively upright old Thaana hand",
+        "Black tails extend under neighboring bodies",
+        "Marks remain detached",
+        "Red Arabic names and numerals are mixed into the page"
+      ],
+      "accepted_pairs": [],
+      "duplicate_warning": "NCLHR Fig. 5 and Gippert 2024 Fig. 15 reproduce the same page; count once.",
+      "limitations": [
+        "No exact pair transcription",
+        "Static facsimile does not establish ductus",
+        "Do not import Arabic connections as Thaana rules"
+      ],
+      "distribution_note": "Gippert 2024: CC BY-NC-ND 4.0; source research only, no image derivatives bundled for distribution"
+    },
+    {
+      "id": "H04",
+      "title": "Maldivian Letter plate in Vocabulary of the Maldivian Language",
+      "publication_authors": [
+        "W. Christopher",
+        "John Wilson"
+      ],
+      "original_scribe": null,
+      "type": "Historical printed handwriting facsimile",
+      "publication_date": "1841-01",
+      "original_writing_date": null,
+      "journal": "Journal of the Royal Asiatic Society 6(11), 42–76",
+      "doi": "10.1017/S0035869X00142613",
+      "publisher_url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/art-iiivocabulary-of-the-maldivian-language/AE588028148640246427FCAD6CFB85CC",
+      "scan_url": "https://www.hassanhameed.com/wp-content/uploads/2025/11/Wilson-VocabularyMaldivianLanguage-1841.pdf",
+      "local_path": "work/research_v06/history/christopher-wilson-1841.pdf",
+      "pdf_page_1based": 2,
+      "printed_page": "Unnumbered plate between 44 and 45",
+      "screenshot_dimensions_px": [
+        732,
+        1216
+      ],
+      "specimen_bbox_xyxy_px": [
+        62,
+        177,
+        670,
+        1105
+      ],
+      "observations": [
+        "Slanted bodies and long downward-left tails",
+        "Many successive bodies remain visibly separated",
+        "Detached upper/lower marks",
+        "Arabic words are interspersed and excluded"
+      ],
+      "accepted_pairs": [],
+      "limitations": [
+        "Original writer/date not established",
+        "Printed reproduction fidelity unknown",
+        "Not a pen movement record",
+        "Historical phonetic descriptions not used as modern orthography"
+      ]
+    }
+  ],
+  "excluded_or_access_limited": [
+    {
+      "source": "MAHS Kyoto manuscript viewer",
+      "url": "https://maritimeasiaheritage.cseas.kyoto-u.ac.jp/manuscript-viewer/",
+      "reason": "Published terms forbid data use as generative-AI inputs; manuscript images not downloaded or used."
+    },
+    {
+      "source": "National Archives of Maldives catalogue",
+      "url": "https://digital.archives.gov.mv/",
+      "reason": "HTTP503; no image-level evidence inspected. Older document dates can accompany later Thaana transcriptions of DhivesAkuru."
+    },
+    {
+      "source": "Royal Asiatic Society Alexander Johnston collection",
+      "url": "https://royalasiaticarchives.org/index.php/collection-of-papers-donated-by-sir-alexander-johnston;isad?sf_culture=en",
+      "reason": "Catalogue only; no public usable image obtained."
+    }
+  ],
+  "storage": "Research scratch only; do not publish third-party source images/PDFs in release bundle without separate rights review."
+}

@@ -1,0 +1,103 @@
+{
+  "status": "Historical baseline metadata; not current v0.5 validation results.",
+  "baseline_v04_ttf_sha256": "a6533d1c15fa9208713f7735fc6adc7835f56c34e5e183fab50516100e938e04",
+  "baseline_v04_glyphs_preserved": 785,
+  "prior_exhaustive_smart_run": {
+    "status": "Historical failing pre-fix run, retained without changing its outcome.",
+    "total_pass": 641118,
+    "total_fail": 102,
+    "pass": false,
+    "original_report_sha256": "413f62299f1604a0c957dadd9d32c129ec95bfc81b0601be163fa30d3fa0d20a",
+    "resolution": "Temporary filled/held glyphs were subsequently made preceding word material, preventing suffix re-entry. Current focused release gates separately rerun affected contexts and conflict guards; a new full exhaustive linguistic evaluation is not claimed."
+  },
+  "unchanged_editor_components": {
+    "engine-v2.js": {
+      "sha256": "75b47ea96f127585ca05f3e4d26166d440c9ef655ad8e7fb80bd952dea01cc3c",
+      "identical_to_v04": true
+    },
+    "model.json.gz": {
+      "sha256": "b5bc75f72ed0d3ec232662f4aede8a649659449c06ede0273c4f92cbd1ac6080",
+      "identical_to_v04": true
+    }
+  },
+  "historical_reports": [
+    {
+      "file": "all_marks_proof.png",
+      "sha256": "04eab54aaf94fd70903d5749860fa0be2232cc4dbd1c6814ff7c4b32bb5aeda1",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/all_marks_proof.png"
+    },
+    {
+      "file": "editor-test-report.json",
+      "sha256": "af34b8677dda2589691a7356363cc3c824fb068205c0091fcb56563cf56b7a56",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/editor-test-report.json",
+      "recorded_summary": {
+        "passed": 100524,
+        "failed": 0
+      }
+    },
+    {
+      "file": "final-design-checks.json",
+      "sha256": "9693c1d896f7b4e15b1d1d70eed95ca0e366ec1bb0f126786b1dd7b9d18f027d",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/final-design-checks.json",
+      "recorded_summary": {}
+    },
+    {
+      "file": "optical-spacing-validation.json",
+      "sha256": "683e9f8adb507ec844cf824c1c7825a05f7b83dac8116ab6047af709e33d35df",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/optical-spacing-validation.json",
+      "recorded_summary": {
+        "font": "handwriting_v03/FiliManuscript-Regular.ttf",
+        "pass": true,
+        "contexts": 9089,
+        "base_pairs": 102
+      }
+    },
+    {
+      "file": "previous-smart-validation.json",
+      "sha256": "413f62299f1604a0c957dadd9d32c129ec95bfc81b0601be163fa30d3fa0d20a",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/previous-smart-validation.json",
+      "recorded_summary": {
+        "font": "test-font/FiliManuscript-Smart.ttf",
+        "pass": false,
+        "total_pass": 641118,
+        "total_fail": 102
+      }
+    },
+    {
+      "file": "rebuild-verification.json",
+      "sha256": "5ce79ca7af059abd278361f0c58a1f5f26a613cb9773e95d36db13ff0f322b3a",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/rebuild-verification.json",
+      "recorded_summary": {}
+    },
+    {
+      "file": "shaping_pairs.json",
+      "sha256": "5614976d8b145a5de505fe37e13fccc8959156fb56738789be45b6bd11f71885",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/shaping_pairs.json"
+    },
+    {
+      "file": "validation.json",
+      "sha256": "1569fbf7aca589892809dcbb1b36e4caad5b0c3ccd7a7b3013834940dae0ac9d",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/validation/validation.json",
+      "recorded_summary": {
+        "font": "work/smart_v2_analysis/FiliManuscript-Smart.ttf",
+        "pass": true
+      }
+    },
+    {
+      "file": "source/editor/editor-test-report.json",
+      "sha256": "af34b8677dda2589691a7356363cc3c824fb068205c0091fcb56563cf56b7a56",
+      "current_release_evidence": false,
+      "original_source": "handwriting_v04/source/editor/editor-test-report.json",
+      "note": "Duplicate earlier engine report; no current browser test."
+    }
+  ],
+  "full_records_location": "Development workspace: work/font_connections/v05/historical-copies/; original v0.4 tree also preserved."
+}

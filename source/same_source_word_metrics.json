@@ -1,0 +1,246 @@
+{
+  "text": "ދިވެހިރާއްޖެގެ އެންމެ",
+  "glyphs": [
+    {
+      "codepoint": "U+078B",
+      "char": "ދ",
+      "base_component": 36,
+      "mark_components": [
+        77
+      ],
+      "base_bbox": [
+        1062,
+        62,
+        1087,
+        78
+      ],
+      "mark_bbox": [
+        1065,
+        79,
+        1076,
+        86
+      ],
+      "mark_center_offset_x_from_base_center": -4.0,
+      "mark_x_fraction_of_base_bbox": 0.34,
+      "mark_top_relative_to_base_top": 17,
+      "mark_bottom_relative_to_base_top": 24
+    },
+    {
+      "codepoint": "U+0788",
+      "char": "ވ",
+      "base_component": 35,
+      "mark_components": [
+        1
+      ],
+      "base_bbox": [
+        1049,
+        62,
+        1067,
+        75
+      ],
+      "mark_bbox": [
+        1058,
+        46,
+        1067,
+        57
+      ],
+      "mark_center_offset_x_from_base_center": 4.5,
+      "mark_x_fraction_of_base_bbox": 0.75,
+      "mark_top_relative_to_base_top": -16,
+      "mark_bottom_relative_to_base_top": -5
+    },
+    {
+      "codepoint": "U+0780",
+      "char": "ހ",
+      "base_component": 47,
+      "mark_components": [
+        76
+      ],
+      "base_bbox": [
+        1035,
+        64,
+        1051,
+        75
+      ],
+      "mark_bbox": [
+        1031,
+        77,
+        1044,
+        85
+      ],
+      "mark_center_offset_x_from_base_center": -5.5,
+      "mark_x_fraction_of_base_bbox": 0.15625,
+      "mark_top_relative_to_base_top": 13,
+      "mark_bottom_relative_to_base_top": 21
+    },
+    {
+      "codepoint": "U+0783",
+      "char": "ރ",
+      "base_component": 40,
+      "mark_components": [
+        5,
+        21
+      ],
+      "base_bbox": [
+        1015,
+        63,
+        1038,
+        77
+      ],
+      "mark_bbox": [
+        1021,
+        48,
+        1038,
+        61
+      ],
+      "mark_center_offset_x_from_base_center": 3.0,
+      "mark_x_fraction_of_base_bbox": 0.6304347826086957,
+      "mark_top_relative_to_base_top": -15,
+      "mark_bottom_relative_to_base_top": -2
+    },
+    {
+      "codepoint": "U+0787",
+      "char": "އ",
+      "base_component": 46,
+      "mark_components": [
+        15
+      ],
+      "base_bbox": [
+        1000,
+        64,
+        1017,
+        75
+      ],
+      "mark_bbox": [
+        1005,
+        50,
+        1016,
+        59
+      ],
+      "mark_center_offset_x_from_base_center": 2.0,
+      "mark_x_fraction_of_base_bbox": 0.6176470588235294,
+      "mark_top_relative_to_base_top": -14,
+      "mark_bottom_relative_to_base_top": -5
+    },
+    {
+      "codepoint": "U+0796",
+      "char": "ޖ",
+      "base_component": 45,
+      "mark_components": [
+        10
+      ],
+      "base_bbox": [
+        982,
+        64,
+        999,
+        81
+      ],
+      "mark_bbox": [
+        988,
+        49,
+        1000,
+        59
+      ],
+      "mark_center_offset_x_from_base_center": 3.5,
+      "mark_x_fraction_of_base_bbox": 0.7058823529411765,
+      "mark_top_relative_to_base_top": -15,
+      "mark_bottom_relative_to_base_top": -5
+    },
+    {
+      "codepoint": "U+078E",
+      "char": "ގ",
+      "base_component": 44,
+      "mark_components": [
+        9
+      ],
+      "base_bbox": [
+        967,
+        64,
+        982,
+        75
+      ],
+      "mark_bbox": [
+        972,
+        49,
+        982,
+        60
+      ],
+      "mark_center_offset_x_from_base_center": 2.5,
+      "mark_x_fraction_of_base_bbox": 0.6666666666666666,
+      "mark_top_relative_to_base_top": -15,
+      "mark_bottom_relative_to_base_top": -4
+    },
+    {
+      "codepoint": "U+0787",
+      "char": "އ",
+      "base_component": 43,
+      "mark_components": [
+        4
+      ],
+      "base_bbox": [
+        933,
+        64,
+        951,
+        76
+      ],
+      "mark_bbox": [
+        943,
+        48,
+        953,
+        58
+      ],
+      "mark_center_offset_x_from_base_center": 6.0,
+      "mark_x_fraction_of_base_bbox": 0.8333333333333334,
+      "mark_top_relative_to_base_top": -16,
+      "mark_bottom_relative_to_base_top": -6
+    },
+    {
+      "codepoint": "U+0782",
+      "char": "ނ",
+      "base_component": 39,
+      "mark_components": [
+        3
+      ],
+      "base_bbox": [
+        906,
+        63,
+        936,
+        78
+      ],
+      "mark_bbox": [
+        922,
+        47,
+        934,
+        57
+      ],
+      "mark_center_offset_x_from_base_center": 7.0,
+      "mark_x_fraction_of_base_bbox": 0.7333333333333333,
+      "mark_top_relative_to_base_top": -16,
+      "mark_bottom_relative_to_base_top": -6
+    },
+    {
+      "codepoint": "U+0789",
+      "char": "މ",
+      "base_component": 38,
+      "mark_components": [
+        2
+      ],
+      "base_bbox": [
+        893,
+        63,
+        909,
+        76
+      ],
+      "mark_bbox": [
+        900,
+        47,
+        910,
+        58
+      ],
+      "mark_center_offset_x_from_base_center": 4.0,
+      "mark_x_fraction_of_base_bbox": 0.75,
+      "mark_top_relative_to_base_top": -16,
+      "mark_bottom_relative_to_base_top": -5
+    }
+  ]
+}

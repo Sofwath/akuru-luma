@@ -1,0 +1,40 @@
+{
+  "project_evidence_id": "P05",
+  "review_date": "2026-12-28",
+  "scope": "Bounded historical specimen follow-up; only accessible relevant material was inspected.",
+  "sources": [
+    {
+      "id": "H1",
+      "source": "https://books.novelty.com.mv/v2/downloads/dhivehidigest48.pdf",
+      "location": "printed page 23, PDF index 22, lower register photograph",
+      "access": "PDF downloaded and image visually inspected",
+      "embedded_image_pixels": [
+        1050,
+        719
+      ],
+      "verified_exact_sequences": [],
+      "reason": "Possible contacts did not permit confident identification of the full Thaana base+fili sequence and proof of deliberate base-to-base ink continuity; ruling lines and apparent Arabic-script stretches require exclusion",
+      "publication_date": "2016-02-01",
+      "original_document_date": "not established",
+      "candidate_status": "no pair promoted",
+      "report_source_id": "S16",
+      "inspection_limits": [
+        "A bounded inspection of printed page 23 only; no full register transcription.",
+        "The source image is 1050 by 719 pixels. Enlarging it does not add stroke detail.",
+        "Intersecting ruled lines and apparent Arabic stretches were excluded from Thaana joining evidence."
+      ]
+    },
+    {
+      "id": "H2",
+      "source": "https://archive.majlis.gov.mv/bitstream/123456789/352/1/rb_10_%20nasir_27-02-1975.pdf.pdf",
+      "intended_location": "page 8 from supplied lead",
+      "access": "web open failed; direct download HTTP 403",
+      "inspected": false,
+      "verified_exact_sequences": [],
+      "supplementary_source_id": "X01",
+      "filename_date_is_not_verified_document_date": true
+    }
+  ],
+  "new_verified_pair_permissions": [],
+  "excluded_assets": "No PDF or specimen image is included."
+}

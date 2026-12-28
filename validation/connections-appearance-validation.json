@@ -1,0 +1,421 @@
+{
+  "font": "handwriting_v05/FiliManuscript-Regular.ttf",
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "pass": true,
+  "checks": {
+    "connected_ink_pass": 64,
+    "default_cmap_pass": 1,
+    "existing_metrics_pass": 785,
+    "existing_ink_pass": 785,
+    "default_shape_pass": 3368,
+    "default_smart_shape_pass": 600,
+    "woff2_table_parity_pass": 5,
+    "woff2_ligature_ink_pass": 32,
+    "bridge_fili_clearance_pass": 616,
+    "eligibility_copy_ink_pass": 16,
+    "eligibility_copy_metrics_pass": 16,
+    "version_pass": 1
+  },
+  "total_pass": 6289,
+  "total_fail": 0,
+  "errors": [],
+  "contact_cases": [
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "size_px": 48,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "size_px": 48,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "size_px": 48,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "size_px": 48,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "size_px": 48,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "size_px": 48,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "size_px": 96,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "size_px": 96,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "size_px": 96,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "size_px": 96,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "size_px": 96,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "size_px": 256,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "size_px": 256,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "size_px": 256,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "size_px": 256,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "size_px": 256,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "size_px": 1000,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "size_px": 1000,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "size_px": 1000,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "size_px": 1000,
+      "components_off": 1,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "size_px": 1000,
+      "components_off": 2,
+      "components_on": 1
+    }
+  ],
+  "baseline": {
+    "path": "handwriting_v04/FiliManuscript-Regular.ttf",
+    "sha256": "a6533d1c15fa9208713f7735fc6adc7835f56c34e5e183fab50516100e938e04"
+  },
+  "proof": "connected-ink-variants.png",
+  "minimum_bridge_fili_clearance": {
+    "font_units": 8.0,
+    "ligature": "conn.lig.0789_0780.00",
+    "logical_component": 2,
+    "mark": "uni07AB",
+    "method": "nonoverlapping outline bounding boxes"
+  },
+  "scope": "Direct base-ink continuity, original outlines and default shaping, TTF/WOFF2 parity. Native reading and app interoperability are not assessed."
+}

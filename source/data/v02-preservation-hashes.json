@@ -1,0 +1,11 @@
+{
+  "reference_version": "0.200",
+  "scope": "Compiled table bytes from preserved v0.2 release; head/name and GPOS intentionally excluded.",
+  "table_sha256": {
+    "GSUB": "a38f5a077fc776c3468925e08dd716b9cf1a91d3a4d9bed92a1c9f1626d28838",
+    "GDEF": "e9e9ce90e83a7f3c0ff9a9f68b248e9e849bfb9a5e94951711b5f6d793387680",
+    "glyf": "d5ec26fbf1fb37fdd7c7fb55f75939cd08bbb2c6d8734de865265643d5825c61",
+    "hmtx": "03b1d9ac218f5e2ecce56061ba099359c08cf9d30522bfe5928121ee76702358",
+    "cmap": "3e29c2310ff51be0f67b90a41cd29bc229247cd03bafa80e0eafc98db22da2e0"
+  }
+}

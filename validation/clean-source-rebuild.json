@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "method": "Clean editable vector source and included corpus data; original reference photograph excluded; no network required.",
+  "ttf_byte_identical": true,
+  "ttf_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "woff2_all_outline_and_shaping_tables_identical": true,
+  "woff2_binary_identical": false,
+  "woff2_differences": {
+    "table": "head",
+    "fields": {
+      "checkSumAdjustment": [
+        3551700199,
+        3551699287
+      ],
+      "modified": [
+        3881300144,
+        3881300600
+      ]
+    },
+    "explanation": "WOFF2 export refreshes the modification timestamp and consequent checksum; all other decoded tables match exactly."
+  },
+  "font_file_size": 9652688
+}

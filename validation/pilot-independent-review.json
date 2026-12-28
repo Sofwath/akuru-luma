@@ -1,0 +1,998 @@
+{
+  "font": "work/font_connections/v05/Outer-Kerning-Pilot.ttf",
+  "sha256": "ab74a446acabab4c7467aa284b0b2970dcb651d4382276cabb4b4192c1174e85",
+  "scope": "13 selected contexts, direct HarfBuzz rtl/thaa/dv; ss01/ss02/ss03 disabled unless explicitly stated. Not exhaustive or cross-engine.",
+  "probes": [
+    {
+      "label": "complete",
+      "text": "ނަމަނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": true,
+      "expected_eligible": true,
+      "kern_delta": 32,
+      "expected_kern_delta": 32,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          2,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          448,
+          508
+        ],
+        [
+          "conn.lig.0789_0782.01f",
+          2,
+          624,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "first_extra_fili",
+      "text": "ނަމަިނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+07A8",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 0,
+      "expected_kern_delta": 0,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          2,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni07A8",
+          2,
+          0,
+          0,
+          371,
+          171
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          448,
+          508
+        ],
+        [
+          "conn.lig.0789_0782.01",
+          2,
+          656,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "second_extra_fili",
+      "text": "ނަމަނުި",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA",
+        "U+07A8"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 0,
+      "expected_kern_delta": 0,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07A8",
+          2,
+          0,
+          0,
+          34,
+          85
+        ],
+        [
+          "uni07AA",
+          2,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          448,
+          508
+        ],
+        [
+          "conn.lig.0789_0782.01",
+          2,
+          656,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "first_missing",
+      "text": "ނަމނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 0,
+      "expected_kern_delta": 0,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          2,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "conn.lig.0789_0782.01",
+          2,
+          656,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "second_missing",
+      "text": "ނަމަނ",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+0782"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 0,
+      "expected_kern_delta": 0,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          448,
+          508
+        ],
+        [
+          "conn.lig.0789_0782.01",
+          2,
+          656,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "neighbor_extra_fili",
+      "text": "ނަިމަނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+07A8",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": true,
+      "expected_eligible": true,
+      "kern_delta": 0,
+      "expected_kern_delta": 0,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          3,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni07A6",
+          3,
+          0,
+          0,
+          448,
+          508
+        ],
+        [
+          "conn.lig.0789_0782.01f",
+          3,
+          656,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A8",
+          0,
+          0,
+          0,
+          14,
+          73
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "cgjoiner_in_first_cluster",
+      "text": "ނަމ͏ަނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+034F",
+        "U+07A6",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 32,
+      "expected_kern_delta": 32,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": true,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          5,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni0782.hand",
+          5,
+          408,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          40,
+          508
+        ],
+        [
+          "space",
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni0789",
+          2,
+          216,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "zwj_between_components",
+      "text": "ނަމަ‍ނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+200D",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 32,
+      "expected_kern_delta": 32,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": true,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          5,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni0782.hand",
+          5,
+          408,
+          0,
+          0,
+          0
+        ],
+        [
+          "space",
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          40,
+          508
+        ],
+        [
+          "uni0789",
+          2,
+          216,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "variation_selector_after_second",
+      "text": "ނަމަނު️",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA",
+        "U+FE0F"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 32,
+      "expected_kern_delta": 32,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": true,
+      "pass": true,
+      "rows": [
+        [
+          "space",
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07AA",
+          4,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni0782.hand",
+          4,
+          408,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          40,
+          508
+        ],
+        [
+          "uni0789",
+          2,
+          216,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "soft_hyphen_after_second",
+      "text": "ނަމަނު­",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA",
+        "U+00AD"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 32,
+      "expected_kern_delta": 32,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": true,
+      "pass": true,
+      "rows": [
+        [
+          "space",
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07AA",
+          4,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni0782.hand",
+          4,
+          408,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          40,
+          508
+        ],
+        [
+          "uni0789",
+          2,
+          216,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "word_joiner_at_outer_boundary",
+      "text": "ނަ⁠މަނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+2060",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": true,
+      "expected_eligible": true,
+      "kern_delta": 0,
+      "expected_kern_delta": 0,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          3,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni07A6",
+          3,
+          0,
+          0,
+          448,
+          508
+        ],
+        [
+          "conn.lig.0789_0782.01f",
+          3,
+          656,
+          0,
+          0,
+          0
+        ],
+        [
+          "space",
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "foreign_combining_mark_on_neighbor",
+      "text": "ނަ́މަނު",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0301",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA"
+      ],
+      "eligible": true,
+      "expected_eligible": true,
+      "kern_delta": 0,
+      "expected_kern_delta": 0,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": null,
+      "pass": true,
+      "rows": [
+        [
+          "uni07AA",
+          3,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni07A6",
+          3,
+          0,
+          0,
+          448,
+          508
+        ],
+        [
+          "conn.lig.0789_0782.01f",
+          3,
+          656,
+          0,
+          0,
+          0
+        ],
+        [
+          ".notdef",
+          0,
+          600,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "foreign_combining_mark_on_second",
+      "text": "ނަމަނު́",
+      "codepoints": [
+        "U+0782",
+        "U+07A6",
+        "U+0789",
+        "U+07A6",
+        "U+0782",
+        "U+07AA",
+        "U+0301"
+      ],
+      "eligible": false,
+      "expected_eligible": false,
+      "kern_delta": 32,
+      "expected_kern_delta": 32,
+      "ss04_off_equals_v04": true,
+      "blocked_ss04_on_equals_off": true,
+      "pass": true,
+      "rows": [
+        [
+          ".notdef",
+          4,
+          600,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07AA",
+          4,
+          0,
+          0,
+          282,
+          537
+        ],
+        [
+          "uni0782.hand",
+          4,
+          408,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          2,
+          0,
+          0,
+          40,
+          508
+        ],
+        [
+          "uni0789",
+          2,
+          216,
+          0,
+          0,
+          0
+        ],
+        [
+          "uni07A6",
+          0,
+          0,
+          0,
+          186,
+          480
+        ],
+        [
+          "uni0782",
+          0,
+          408,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "normalization_observation": {
+    "text": "ނަމަަނު",
+    "features": {
+      "ss01": 1,
+      "ss04": 1
+    },
+    "eligible": false,
+    "rows": [
+      [
+        "uni07AA",
+        2,
+        0,
+        0,
+        282,
+        537
+      ],
+      [
+        "uni07A6",
+        2,
+        0,
+        0,
+        448,
+        808
+      ],
+      [
+        "uni07A6",
+        2,
+        0,
+        0,
+        448,
+        508
+      ],
+      [
+        "conn.lig.0789_0782.01",
+        2,
+        656,
+        0,
+        0,
+        0
+      ],
+      [
+        "uni07A6",
+        0,
+        0,
+        0,
+        186,
+        480
+      ],
+      [
+        "uni0782",
+        0,
+        408,
+        0,
+        0,
+        0
+      ]
+    ],
+    "interpretation": "This duplicate-fili sample remains ineligible with ss01 enabled. Other normalization-feature interactions were not exhaustively retested here."
+  },
+  "lookup_structure": {
+    "GSUB": {
+      "count": 30,
+      "all_nested_and_feature_refs_in_range": true,
+      "feature_counts_consistent": true,
+      "feature_variations_present": false
+    },
+    "GPOS": {
+      "count": 19,
+      "all_nested_and_feature_refs_in_range": true,
+      "feature_counts_consistent": true,
+      "feature_variations_present": false
+    }
+  },
+  "copy_integrity": {
+    "copies": 16,
+    "all_gpos_ligature_records_equal": true,
+    "gpos_comparisons": 16,
+    "all_carets_equal": true,
+    "all_hmetrics_equal": true,
+    "all_gdef_ligature_class": true
+  },
+  "notes": [
+    "32-unit total kern reduction in five blocked contexts belongs to existing ordinary prefix kerning. For those contexts ss04 on and off produce identical glyph rows/positions; the new outer adjustment is absent.",
+    "The exact-one-fili gate controls the added eligible-ligature copies and outer spacing; the original non-eligible ss04 forms still exist for prior supported cases."
+  ],
+  "pass": true
+}

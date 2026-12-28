@@ -1,0 +1,288 @@
+{
+  "project_evidence_id": "P03",
+  "review_date": "2026-12-28",
+  "scope": "Exact first-party release archives identified by hashes; no external binaries or outlines included.",
+  "method": "Intersect attribute values in each GSUB/GPOS table XML representation with cmap glyph names for U+0780–U+07B1. Inspect feature tags and lookup types.",
+  "limits": [
+    "No Thaana references found in these GSUB tables; this does not exclude geometric touching or different release behavior.",
+    "Lookup type 9 denotes extension positioning; the recorded list is top-level.",
+    "This inventory is not a historical joining table."
+  ],
+  "fonts": [
+    {
+      "family": "Hawwa",
+      "source_page": "https://thaana.com/hawwa/",
+      "font_download": "https://thaana.com/hawwa/Hawwa-ttf.zip?v=1.12",
+      "archive_sha256": "254d7fba5c29324ab525873ae27bd456bb4f187d9f86d36b2f09f1ae203da711",
+      "font_file": "Hawwa-ttf/Hawwa-Regular.ttf",
+      "font_sha256": "e2cb64d50ecc4b45b2f49035d2726bfaded16bb048c625a4b11caa6b34ef8fd0",
+      "outline_exported": false,
+      "font_modified": false,
+      "tables": {
+        "GSUB": {
+          "feature_tags": [
+            "aalt",
+            "dlig",
+            "frac"
+          ],
+          "thaana_glyph_references": [],
+          "thaana_glyph_reference_count": 0,
+          "lookup_types": [
+            4,
+            1
+          ]
+        },
+        "GPOS": {
+          "feature_tags": [
+            "mark"
+          ],
+          "thaana_glyph_references": [
+            "uni0780",
+            "uni0781",
+            "uni0782",
+            "uni0783",
+            "uni0784",
+            "uni0785",
+            "uni0786",
+            "uni0787",
+            "uni0788",
+            "uni0789",
+            "uni078A",
+            "uni078B",
+            "uni078C",
+            "uni078D",
+            "uni078E",
+            "uni078F",
+            "uni0790",
+            "uni0791",
+            "uni0792",
+            "uni0793",
+            "uni0794",
+            "uni0795",
+            "uni0796",
+            "uni0797",
+            "uni0798",
+            "uni0799",
+            "uni079A",
+            "uni079B",
+            "uni079C",
+            "uni079D",
+            "uni079E",
+            "uni079F",
+            "uni07A0",
+            "uni07A1",
+            "uni07A2",
+            "uni07A3",
+            "uni07A4",
+            "uni07A5",
+            "uni07A6",
+            "uni07A7",
+            "uni07A8",
+            "uni07A9",
+            "uni07AA",
+            "uni07AB",
+            "uni07AC",
+            "uni07AD",
+            "uni07AE",
+            "uni07AF",
+            "uni07B0",
+            "uni07B1"
+          ],
+          "thaana_glyph_reference_count": 50,
+          "lookup_types": [
+            4
+          ]
+        }
+      },
+      "report_source_id": "S11"
+    },
+    {
+      "family": "Fiyuzu",
+      "source_page": "https://thaana.com/fiyuzu/",
+      "font_download": "https://thaana.com/fiyuzu/Fiyuzu-ttf.zip",
+      "archive_sha256": "7b3e573b1f01b313cf36f80fb56d2253920c5c8d0cce86e5f50f56c66cc1ed80",
+      "font_file": "Fiyuzu-ttf/Fiyuzu-Regular.ttf",
+      "font_sha256": "e4267e360d4ddffa29e104bef9dd425fcec55606004c0540698a614ffe00041c",
+      "outline_exported": false,
+      "font_modified": false,
+      "tables": {
+        "GSUB": {
+          "feature_tags": [
+            "aalt",
+            "frac",
+            "locl",
+            "ordn",
+            "sups"
+          ],
+          "thaana_glyph_references": [],
+          "thaana_glyph_reference_count": 0,
+          "lookup_types": [
+            1,
+            6,
+            1,
+            4,
+            6,
+            1,
+            1
+          ]
+        },
+        "GPOS": {
+          "feature_tags": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "thaana_glyph_references": [
+            "uni0780",
+            "uni0781",
+            "uni0782",
+            "uni0783",
+            "uni0784",
+            "uni0785",
+            "uni0786",
+            "uni0787",
+            "uni0788",
+            "uni0789",
+            "uni078A",
+            "uni078B",
+            "uni078C",
+            "uni078D",
+            "uni078E",
+            "uni078F",
+            "uni0790",
+            "uni0791",
+            "uni0792",
+            "uni0793",
+            "uni0794",
+            "uni0795",
+            "uni0796",
+            "uni0797",
+            "uni0798",
+            "uni0799",
+            "uni079A",
+            "uni079B",
+            "uni079C",
+            "uni079D",
+            "uni079E",
+            "uni079F",
+            "uni07A0",
+            "uni07A1",
+            "uni07A2",
+            "uni07A3",
+            "uni07A4",
+            "uni07A5",
+            "uni07A6",
+            "uni07A7",
+            "uni07A8",
+            "uni07A9",
+            "uni07AA",
+            "uni07AB",
+            "uni07AC",
+            "uni07AD",
+            "uni07AE",
+            "uni07AF",
+            "uni07B0",
+            "uni07B1"
+          ],
+          "thaana_glyph_reference_count": 50,
+          "lookup_types": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            6
+          ]
+        }
+      },
+      "report_source_id": "S13"
+    },
+    {
+      "family": "Haluvidhaa",
+      "source_page": "https://thaana.com/haluvidhaa/",
+      "font_download": "https://thaana.com/haluvidhaa/Haluvidhaa-ttf.zip?v=1.0a",
+      "archive_sha256": "f114a436635db5571db823bef7cadbe617dee1d54ef44cfa6aa3b1b5a6a8f6cd",
+      "font_file": "Haluvidhaa-ttf/Haluvidhaa-Regular.ttf",
+      "font_sha256": "7f202670e137997127f7e12eba6eda3381fc925180f360905c9d77e19ffd901f",
+      "outline_exported": false,
+      "font_modified": false,
+      "tables": {
+        "GSUB": {
+          "feature_tags": [
+            "aalt",
+            "frac"
+          ],
+          "thaana_glyph_references": [],
+          "thaana_glyph_reference_count": 0,
+          "lookup_types": [
+            4
+          ]
+        },
+        "GPOS": {
+          "feature_tags": [
+            "mark"
+          ],
+          "thaana_glyph_references": [
+            "uni0780",
+            "uni0781",
+            "uni0782",
+            "uni0783",
+            "uni0784",
+            "uni0785",
+            "uni0786",
+            "uni0787",
+            "uni0788",
+            "uni0789",
+            "uni078A",
+            "uni078B",
+            "uni078C",
+            "uni078D",
+            "uni078E",
+            "uni078F",
+            "uni0790",
+            "uni0791",
+            "uni0792",
+            "uni0793",
+            "uni0794",
+            "uni0795",
+            "uni0796",
+            "uni0797",
+            "uni0798",
+            "uni0799",
+            "uni079A",
+            "uni079B",
+            "uni079C",
+            "uni079D",
+            "uni079E",
+            "uni079F",
+            "uni07A0",
+            "uni07A1",
+            "uni07A2",
+            "uni07A3",
+            "uni07A4",
+            "uni07A5",
+            "uni07A6",
+            "uni07A7",
+            "uni07A8",
+            "uni07A9",
+            "uni07AA",
+            "uni07AB",
+            "uni07AC",
+            "uni07AD",
+            "uni07AE",
+            "uni07AF",
+            "uni07B0",
+            "uni07B1"
+          ],
+          "thaana_glyph_reference_count": 50,
+          "lookup_types": [
+            4,
+            4
+          ]
+        }
+      },
+      "report_source_id": "S12"
+    }
+  ]
+}

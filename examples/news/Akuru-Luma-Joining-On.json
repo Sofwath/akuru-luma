@@ -1,0 +1,368 @@
+{
+  "file": "Akuru-Luma-Joining-On.png",
+  "width": 2480,
+  "height": 3508,
+  "dpi": 300,
+  "font_file": "handwriting_v05/FiliManuscript-Regular.ttf",
+  "font": {
+    "family": "Fili Manuscript",
+    "style": "Regular",
+    "version": "Version 0.500",
+    "revision": 0.5
+  },
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "features": [
+    "kern",
+    "calt",
+    "-ss01",
+    "-ss02",
+    "-ss03",
+    "ss04"
+  ],
+  "connected_handwriting": true,
+  "body_size_px": 128,
+  "leading_px": 164,
+  "headline_size_px": 190,
+  "headline_lines": 1,
+  "body_word_count": 89,
+  "headline_and_body_words": 95,
+  "paragraphs": 5,
+  "body_lines": 26,
+  "lines_per_paragraph": [
+    5,
+    5,
+    5,
+    5,
+    6
+  ],
+  "lines_per_column": [
+    13,
+    13
+  ],
+  "local_ink_clearance_adjustments": [
+    {
+      "column": "left",
+      "paragraph": 4,
+      "line": 2,
+      "extra_leading_px": 23
+    },
+    {
+      "column": "left",
+      "paragraph": 4,
+      "line": 3,
+      "extra_leading_px": 3
+    }
+  ],
+  "reading_order": [
+    "right",
+    "left"
+  ],
+  "column_break_splits_paragraph": true,
+  "column_break_after_line": 13,
+  "text_preserved": true,
+  "no_single_line_column_widows": true,
+  "source_url": "https://mihaaru.com/news/164188",
+  "kind": "Original selective summary; not exact Mihaaru article text",
+  "bounds": {
+    "headline": [
+      336,
+      351,
+      2252,
+      543
+    ],
+    "label": [
+      1605,
+      556,
+      2246,
+      634
+    ],
+    "body": [
+      {
+        "column": "right",
+        "paragraph": 0,
+        "line": 0,
+        "bounds": [
+          1355,
+          704,
+          2242,
+          834
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 0,
+        "line": 1,
+        "bounds": [
+          1400,
+          855,
+          2246,
+          972
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 0,
+        "line": 2,
+        "bounds": [
+          1683,
+          1037,
+          2235,
+          1143
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 0,
+        "line": 3,
+        "bounds": [
+          1437,
+          1196,
+          2242,
+          1325
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 0,
+        "line": 4,
+        "bounds": [
+          1773,
+          1370,
+          2247,
+          1477
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 1,
+        "line": 0,
+        "bounds": [
+          1568,
+          1580,
+          2244,
+          1702
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 1,
+        "line": 1,
+        "bounds": [
+          1381,
+          1745,
+          2248,
+          1853
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 1,
+        "line": 2,
+        "bounds": [
+          1333,
+          1900,
+          2251,
+          2023
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 1,
+        "line": 3,
+        "bounds": [
+          1662,
+          2064,
+          2250,
+          2178
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 1,
+        "line": 4,
+        "bounds": [
+          1533,
+          2228,
+          2240,
+          2340
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 2,
+        "line": 0,
+        "bounds": [
+          1385,
+          2440,
+          2250,
+          2570
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 2,
+        "line": 1,
+        "bounds": [
+          1333,
+          2604,
+          2251,
+          2708
+        ]
+      },
+      {
+        "column": "right",
+        "paragraph": 2,
+        "line": 2,
+        "bounds": [
+          1403,
+          2768,
+          2251,
+          2885
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 2,
+        "line": 3,
+        "bounds": [
+          550,
+          704,
+          1169,
+          820
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 2,
+        "line": 4,
+        "bounds": [
+          334,
+          870,
+          1170,
+          972
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 3,
+        "line": 0,
+        "bounds": [
+          277,
+          1088,
+          1159,
+          1205
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 3,
+        "line": 1,
+        "bounds": [
+          454,
+          1248,
+          1165,
+          1358
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 3,
+        "line": 2,
+        "bounds": [
+          312,
+          1414,
+          1163,
+          1520
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 3,
+        "line": 3,
+        "bounds": [
+          564,
+          1572,
+          1171,
+          1676
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 3,
+        "line": 4,
+        "bounds": [
+          760,
+          1723,
+          1183,
+          1838
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 4,
+        "line": 0,
+        "bounds": [
+          292,
+          1948,
+          1160,
+          2052
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 4,
+        "line": 1,
+        "bounds": [
+          475,
+          2092,
+          1184,
+          2265
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 4,
+        "line": 2,
+        "bounds": [
+          530,
+          2279,
+          1159,
+          2452
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 4,
+        "line": 3,
+        "bounds": [
+          268,
+          2466,
+          1170,
+          2583
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 4,
+        "line": 4,
+        "bounds": [
+          697,
+          2610,
+          1171,
+          2783
+        ]
+      },
+      {
+        "column": "left",
+        "paragraph": 4,
+        "line": 5,
+        "bounds": [
+          565,
+          2798,
+          1169,
+          2899
+        ]
+      }
+    ]
+  }
+}

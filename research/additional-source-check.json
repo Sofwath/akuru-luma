@@ -1,0 +1,42 @@
+{
+  "dhinaaz": {
+    "page": "https://www.akurutype.com/fonts/dhinaaz",
+    "input": "މަނަ މައަ މަގަ މަހަ ން ނަ ނާ",
+    "size": 59,
+    "method": "Public Font Playground input field and size slider; observed rendered result and image src in live page DOM. No font binary downloaded.",
+    "positive_observation": {
+      "input": "ން",
+      "codepoints": [
+        "U+0782",
+        "U+07B0"
+      ],
+      "behavior": "Visible thin curved stroke connects Noonu to Sukun in this designer font."
+    },
+    "comparison": "Isolated Noonu + Abafili and Noonu + Aabaafili show separate upper marks.",
+    "limits": "Single public preview; no OpenType feature source or binary inspection. Does not establish traditional rules, a complete input inventory, or a match to the user reference.",
+    "preview_download_status": "Attempt to save the observed preview image URL returned HTTP403. No alternate route attempted; observation is from the successful public browser preview.",
+    "public_specimen_image": "https://client-spaces.fra1.digitaloceanspaces.com/akurutype/LTbDy87AvQS2JnHCwv4EZDr6xEG8p3PRP4gr9m17.jpg",
+    "report_source_id": "S10"
+  },
+  "vaadhoo": {
+    "source": "https://hassanhameed.com/thaana-fonts/mv-vaadhoo-new-thaana-font/",
+    "focus": "Paragraphs on close letter spacing remaining separate, individual letter proportions, size-dependent design rules and linked guidance.",
+    "report_source_id": "S06"
+  },
+  "guidance": {
+    "source": "https://hassanhameed.com/wp-content/uploads/2024/07/Thaana-liyumuge-baeh-hamathah.pdf",
+    "provenance": "Hassan Hameed says Mustafa Mohamed supplied this Thaana writing guidance.",
+    "page_count": 1,
+    "limits": "No complete six-item translation is claimed. The image is clear; nuanced Dhivehi prose, including item 5, was not confidently interpreted. No exact base-pair permission was extracted. This is not proof that all prose lacks joining-related guidance.",
+    "report_source_id": "S07",
+    "confident_observations": [
+      "Item 1 illustrates isolated forms on a horizontal writing line.",
+      "Items 2–4 illustrate groups of individual letterforms, not a connected-pair diagram.",
+      "Item 6 expressly refers to eleven fili signs."
+    ],
+    "provenance_limit": "Supplied by Mustafa Mohamed according to Hameed; authorship of every item was not independently established."
+  },
+  "project_evidence_id": "P02",
+  "review_date": "2026-12-28",
+  "verified_traditional_pair_rules": []
+}

@@ -1,0 +1,245 @@
+{
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "samples": [
+    {
+      "label": "Right edge: Noonu / Meemu–Gaafu",
+      "text": "ނަމަގު",
+      "settings": [
+        {
+          "name": "Reference setting",
+          "features": [
+            "calt",
+            "kern",
+            "-ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 179.984375,
+          "bounds": [
+            227.5,
+            302.0,
+            432.5,
+            448.0
+          ]
+        },
+        {
+          "name": "Connected · spacing off",
+          "features": [
+            "calt",
+            "-kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 191.1875,
+          "bounds": [
+            802.0,
+            302.0,
+            1018.0,
+            448.0
+          ]
+        },
+        {
+          "name": "Connected · spacing on",
+          "features": [
+            "calt",
+            "kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 184.78125,
+          "bounds": [
+            1385.5,
+            302.0,
+            1594.5,
+            448.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Left edge: Meemu–Gaafu / Thaa",
+      "text": "މަގަތަ",
+      "settings": [
+        {
+          "name": "Reference setting",
+          "features": [
+            "calt",
+            "kern",
+            "-ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 173.390625,
+          "bounds": [
+            229.5,
+            552.0,
+            430.5,
+            698.0
+          ]
+        },
+        {
+          "name": "Connected · spacing off",
+          "features": [
+            "calt",
+            "-kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 180.59375,
+          "bounds": [
+            806.0,
+            552.0,
+            1014.0,
+            698.0
+          ]
+        },
+        {
+          "name": "Connected · spacing on",
+          "features": [
+            "calt",
+            "kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 178.1875,
+          "bounds": [
+            1387.0,
+            552.0,
+            1593.0,
+            698.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Right edge: Noonu / Meemu–Alifu",
+      "text": "ނަމާއި",
+      "settings": [
+        {
+          "name": "Reference setting",
+          "features": [
+            "calt",
+            "kern",
+            "-ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 184.578125,
+          "bounds": [
+            224.0,
+            800.0,
+            436.0,
+            950.0
+          ]
+        },
+        {
+          "name": "Connected · spacing off",
+          "features": [
+            "calt",
+            "-kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 191.0,
+          "bounds": [
+            800.5,
+            800.0,
+            1019.5,
+            950.0
+          ]
+        },
+        {
+          "name": "Connected · spacing on",
+          "features": [
+            "calt",
+            "kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 184.59375,
+          "bounds": [
+            1384.0,
+            800.0,
+            1596.0,
+            950.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Right edge: Noonu / Meemu–Haa",
+      "text": "ނަމަހު",
+      "settings": [
+        {
+          "name": "Reference setting",
+          "features": [
+            "calt",
+            "kern",
+            "-ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 180.78125,
+          "bounds": [
+            227.5,
+            1052.0,
+            432.5,
+            1198.0
+          ]
+        },
+        {
+          "name": "Connected · spacing off",
+          "features": [
+            "calt",
+            "-kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 187.1875,
+          "bounds": [
+            804.0,
+            1052.0,
+            1016.0,
+            1198.0
+          ]
+        },
+        {
+          "name": "Connected · spacing on",
+          "features": [
+            "calt",
+            "kern",
+            "ss04",
+            "-ss01",
+            "-ss02",
+            "-ss03"
+          ],
+          "advance_px": 180.78125,
+          "bounds": [
+            1387.5,
+            1052.0,
+            1592.5,
+            1198.0
+          ]
+        }
+      ]
+    }
+  ]
+}

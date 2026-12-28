@@ -1,0 +1,157 @@
+{
+  "status": "Completed structured audit and validated isolated0.600 research prototype; canonical0.5 unchanged.",
+  "canonical_v05_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "prototype_ttf_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+  "findings": [
+    {
+      "id": "E01",
+      "severity": "design-confidence",
+      "finding": "All four ss04 families attach to Meemu upper-left shoulder. The reviewed ULapps teaching path starts at that shoulder and ends at its lower-left tail.",
+      "basis": [
+        "handwriting_v05/source/data/connected-pairs.json",
+        "work/research_v05/history/ulapps-ductus-evidence.json"
+      ],
+      "implication": "Mechanically continuous bridges are not authenticated pen-exit joins; no new bridge route should be inferred from endpoint proximity.",
+      "action": "Keep four bridges experimental/default-off; no new pair or bridge geometry in 0.600."
+    },
+    {
+      "id": "E02",
+      "severity": "style",
+      "finding": "Nine of fourteen added bridges have chord slope below 15 degrees; all use the same 42-unit ends, 36-unit neck and six-unit bend.",
+      "basis": [
+        "candidate-geometric-measurements.json",
+        "handwriting_v05/source/apply_connections.py"
+      ],
+      "implication": "This is a common geometric link recipe, not a measured model of this writer’s pen motion or pressure.",
+      "action": "Do not merely adjust the link angle or copy a tutorial centreline."
+    },
+    {
+      "id": "E03",
+      "severity": "context-selection",
+      "finding": "Original calt chooses following alternates after a fixed eight-letter trigger class; the selection does not test the next base’s fit.",
+      "basis": [
+        "handwriting_v05/source/outline-layout.fea"
+      ],
+      "implication": "The wide Noonu.hand is selected after normal Meemu despite their ink overlap. Its advance is still 408, while right overhang grows from 65 to 142 units.",
+      "action": "Use an existing narrower form only in explicitly checked source-style contexts."
+    },
+    {
+      "id": "E04",
+      "severity": "source-match",
+      "finding": "The photographed Raa–Alifu sample is separated. The corresponding current Raa.hand/Alifu default gap is 9.434 units; existing normal Raa gives 43.932 at identical advance.",
+      "basis": [
+        "candidate-geometric-measurements.json",
+        "work/research_v05/calligraphy/reference-contact-observations.json"
+      ],
+      "implication": "This is a concrete mismatch in a known passage rather than an inferred traditional pair rule.",
+      "action": "Exact Haa+Ibifili/Raa+Aabaafili/Alifu+Sukun context uses normal Raa. Preceding Haa base gap remains 59.034 units."
+    },
+    {
+      "id": "E05",
+      "severity": "ink-contact",
+      "finding": "Four of sixteen raw unjoined component combinations overlap at 1000 px/em: Meemu/Noonu variants01,11 and Meemu/Alifu variants00,01.",
+      "basis": [
+        "candidate-geometric-measurements.json"
+      ],
+      "implication": "Unchanged advances and an off ligature feature do not imply separated visible ink.",
+      "action": "Handle source-form choice and positioned advance separately; do not claim every raw glyph combination was redesigned."
+    },
+    {
+      "id": "E06",
+      "severity": "rejected-generalization",
+      "finding": "The first broad source-form experiment had 104 newly detected surrounding contacts and 396 control-bypass failures in its focused gate.",
+      "basis": [
+        "rejected-first-prototype/validation.json",
+        "rejected-first-prototype/build_prototype.py"
+      ],
+      "implication": "Changing to an existing form can move its fili into a preceding/following cluster; each marked neighborhood matters.",
+      "action": "Reject the broad rule set, preserve its failed report, narrow to exact supported contexts and add explicit per-slot blocker guards."
+    },
+    {
+      "id": "E07",
+      "severity": "candidate-only",
+      "finding": "The source sample’s minimum normalized positive separation, conservatively bounded by occupied pixel cells, is 0.113103 of mean base height. A rounded-down 0.11 floor suggested roughly24–32 units for these components.",
+      "basis": [
+        "candidate-geometric-measurements.json"
+      ],
+      "implication": "A useful lower bound for a modest geometry study; not an average tracking target or a universal Thaana metric.",
+      "action": "Use minimal spacing only in the tested contexts; do not spread it to all pairs or fonts."
+    },
+    {
+      "id": "E08",
+      "severity": "rejected-geometry",
+      "finding": "Moving only the Meemu endpoint to an own-ink lower terminal produces steep upward counterfactual paths and three routes that initially head back to the right.",
+      "basis": [
+        "candidate-geometric-measurements.json"
+      ],
+      "implication": "A lower exit hypothesis also needs an authenticated receiving form and stroke sequence.",
+      "action": "No lower-tail connector is implemented."
+    }
+  ],
+  "supported_contexts": [
+    {
+      "feature": "calt",
+      "input": "ހިރާއް, when original calt selected Raa.hand",
+      "output": "existing normal Raa",
+      "advance_change": 0
+    },
+    {
+      "feature": "calt",
+      "input": "word-initial މައި",
+      "output": "existing Meemu.hand",
+      "advance_change": 0
+    },
+    {
+      "feature": "calt",
+      "input": "މިނި at word end or continuing as މިނިސް",
+      "output": "existing normal Noonu",
+      "advance_change": 0
+    },
+    {
+      "feature": "kern",
+      "input": "މިނި with normal Meemu and normal Noonu",
+      "second_base_advance_change": 20
+    },
+    {
+      "feature": "kern",
+      "input": "މިނި or މަން with Meemu.hand and normal Noonu",
+      "second_base_advance_change": 6
+    },
+    {
+      "feature": "kern",
+      "input": "މައި with normal Meemu and normal Alifu",
+      "second_base_advance_change": 32
+    },
+    {
+      "feature": "kern",
+      "input": "މައި with normal Meemu and Alifu.hand",
+      "second_base_advance_change": 34
+    }
+  ],
+  "prototype_files": "work/prototype_v06/",
+  "final_validation_reports": [
+    "work/prototype_v06/validation.json",
+    "work/prototype_v06/smart-validation.json"
+  ],
+  "limits": [
+    "No newly authenticated traditional base-pair inventory.",
+    "Small original-photo sample; static ink does not reveal pen direction.",
+    "Other authors’ specimens inform research, not imported glyph outlines.",
+    "No native-reader or platform-wide certification."
+  ],
+  "final_validation": {
+    "focused": {
+      "file": "validation.json",
+      "passed": 38645,
+      "failed": 0
+    },
+    "smart_regression": {
+      "file": "smart-validation.json",
+      "passed": 103979,
+      "failed": 0
+    },
+    "new_cross_cluster_contacts": 0,
+    "minimum_changed_base_gap_units": 28.284,
+    "scope": "Exact supported contexts, not a production or universal handwritten-joining standard."
+  }
+}

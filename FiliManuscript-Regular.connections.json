@@ -1,0 +1,509 @@
+{
+  "version": 2,
+  "style": "Connected handwriting (experimental)",
+  "feature": "ss04",
+  "default": "off",
+  "scope": "Original experimental pair designs drawn from this font's outlines. These are not asserted to be universal or historically prescribed Thaana joining rules.",
+  "first_anchor": [
+    101,
+    381
+  ],
+  "first_hand_anchor": [
+    114,
+    340
+  ],
+  "bridge_end_width": 42,
+  "bridge_neck_width": 36,
+  "bridge_bend": 6,
+  "rules": [
+    "Connect selected adjacent base letters within a word only.",
+    "Keep fili separate and attach each to its original logical component.",
+    "Preserve the underlying Unicode characters.",
+    "Leave unlisted pairs separate.",
+    "Suppress this experimental substitution around explicit joining/directional controls."
+  ],
+  "anchor_method": "Short-link anchor directions selected from original glyph geometry, then endpoints inset to at least 26 font-unit ink clearance at 1000 px raster scale, hiding the bridge caps within each component.",
+  "release": "0.5",
+  "visual_authority": "The user-supplied original handwriting photograph. Research informs behavior; no external font outlines or official font style is imported.",
+  "control_policy": {
+    "mapped_blockers": [
+      173,
+      8203,
+      8204,
+      8205,
+      8206,
+      8207
+    ],
+    "unsupported_glyph_guard": true,
+    "scope": "Suppress selected-pair joining when one of the mapped blockers or an unsupported glyph lies between its bases, or immediately after the second base while marks are skipped. A preceding control alone does not suppress a new pair.",
+    "limits": "This is a conservative prototype policy, not a Unicode requirement that every invisible character breaks Thaana joining. Unmapped-control behavior is tested only in the reported shaping engine and contexts."
+  },
+  "research_sources": {
+    "user_reference": {
+      "kind": "user_provided_image",
+      "role": "visual_authority",
+      "path": "source/reference.jpeg"
+    },
+    "reference_contact_audit": {
+      "kind": "original_image_observation",
+      "role": "negative_contact_evidence_in_reviewed_samples",
+      "report": "reference-contact-observations.json"
+    },
+    "ulapps_ductus": {
+      "kind": "creator_teaching_implementation",
+      "url": "https://www.ulapps.com/thaana-letters-writing/",
+      "role": "one_tutorial_stroke_order_not_universal_joining_rules"
+    },
+    "microsoft_thaana": {
+      "kind": "primary_technical_documentation",
+      "url": "https://learn.microsoft.com/en-us/typography/script-development/thaana",
+      "role": "layout_mechanism_not_pair_authentication"
+    }
+  },
+  "outer_spacing": {
+    "eligible_context": "Exactly one regular fili on each component and the ordinary neighbor",
+    "glyph_strategy": "Identical-outline internal eligibility copies",
+    "internal_pair_spacing": "Retained fixed component spacing",
+    "excluded": [
+      "ligature-to-ligature edges",
+      "missing or ambiguous fili",
+      "extra marks",
+      "guarded controls"
+    ],
+    "default_reference_style": "Connections off; original contextual outlines and optical spacing retained."
+  },
+  "pairs": [
+    {
+      "first": 1929,
+      "second": 1922,
+      "label": "meemu-noonu",
+      "second_anchor": [
+        444,
+        365
+      ],
+      "second_hand_anchor": [
+        468,
+        358
+      ],
+      "already_touching_variants": [
+        "01",
+        "11"
+      ],
+      "note": "The contextual noonu shape already overlaps meemu; retain that existing junction without adding a second thick connector.",
+      "first_anchor": [
+        101,
+        381
+      ],
+      "first_hand_anchor": [
+        114,
+        340
+      ],
+      "evidence": {
+        "status": "experimental_design",
+        "specific_pair_rule_attested": false,
+        "source_ids": [
+          "user_reference",
+          "reference_contact_audit",
+          "ulapps_ductus",
+          "microsoft_thaana"
+        ],
+        "basis": "Selected from the current source-derived glyph geometry; no explicit universal or historical joining prescription is asserted.",
+        "visual_source": "user_handwriting_reference",
+        "mechanical_validation": "See the hash-identified v0.5 shaping, boundaries, outer-spacing and appearance reports. Mechanical validity is separate from handwriting authenticity.",
+        "reviewed_findings": [
+          "The reviewed photo samples show detached base ink; no added pair is justified by that sample alone.",
+          "The ULapps teaching path starts Meemu at its upper-left shoulder and exits through its lower-left tail; this does not authenticate the current upper-left experimental bridge."
+        ]
+      }
+    },
+    {
+      "first": 1929,
+      "second": 1927,
+      "label": "meemu-alifu",
+      "second_anchor": [
+        311,
+        346
+      ],
+      "second_hand_anchor": [
+        300,
+        331
+      ],
+      "first_anchor": [
+        101,
+        381
+      ],
+      "first_hand_anchor": [
+        114,
+        340
+      ],
+      "evidence": {
+        "status": "experimental_design",
+        "specific_pair_rule_attested": false,
+        "source_ids": [
+          "user_reference",
+          "reference_contact_audit",
+          "ulapps_ductus",
+          "microsoft_thaana"
+        ],
+        "basis": "Selected from the current source-derived glyph geometry; no explicit universal or historical joining prescription is asserted.",
+        "visual_source": "user_handwriting_reference",
+        "mechanical_validation": "See the hash-identified v0.5 shaping, boundaries, outer-spacing and appearance reports. Mechanical validity is separate from handwriting authenticity.",
+        "reviewed_findings": [
+          "The reviewed photo samples show detached base ink; no added pair is justified by that sample alone.",
+          "The ULapps teaching path starts Meemu at its upper-left shoulder and exits through its lower-left tail; this does not authenticate the current upper-left experimental bridge."
+        ]
+      }
+    },
+    {
+      "first": 1929,
+      "second": 1934,
+      "label": "meemu-gaafu",
+      "second_anchor": [
+        276,
+        372
+      ],
+      "second_hand_anchor": [
+        266,
+        366
+      ],
+      "first_anchor": [
+        101,
+        381
+      ],
+      "first_hand_anchor": [
+        114,
+        340
+      ],
+      "evidence": {
+        "status": "experimental_design",
+        "specific_pair_rule_attested": false,
+        "source_ids": [
+          "user_reference",
+          "reference_contact_audit",
+          "ulapps_ductus",
+          "microsoft_thaana"
+        ],
+        "basis": "Selected from the current source-derived glyph geometry; no explicit universal or historical joining prescription is asserted.",
+        "visual_source": "user_handwriting_reference",
+        "mechanical_validation": "See the hash-identified v0.5 shaping, boundaries, outer-spacing and appearance reports. Mechanical validity is separate from handwriting authenticity.",
+        "reviewed_findings": [
+          "The reviewed photo samples show detached base ink; no added pair is justified by that sample alone.",
+          "The ULapps teaching path starts Meemu at its upper-left shoulder and exits through its lower-left tail; this does not authenticate the current upper-left experimental bridge."
+        ]
+      }
+    },
+    {
+      "first": 1929,
+      "second": 1920,
+      "label": "meemu-haa",
+      "second_anchor": [
+        277,
+        333
+      ],
+      "second_hand_anchor": [
+        255,
+        341
+      ],
+      "first_anchor": [
+        101,
+        381
+      ],
+      "first_hand_anchor": [
+        114,
+        340
+      ],
+      "evidence": {
+        "status": "experimental_design",
+        "specific_pair_rule_attested": false,
+        "source_ids": [
+          "user_reference",
+          "reference_contact_audit",
+          "ulapps_ductus",
+          "microsoft_thaana"
+        ],
+        "basis": "Selected from the current source-derived glyph geometry; no explicit universal or historical joining prescription is asserted.",
+        "visual_source": "user_handwriting_reference",
+        "mechanical_validation": "See the hash-identified v0.5 shaping, boundaries, outer-spacing and appearance reports. Mechanical validity is separate from handwriting authenticity.",
+        "reviewed_findings": [
+          "The reviewed photo samples show detached base ink; no added pair is justified by that sample alone.",
+          "The ULapps teaching path starts Meemu at its upper-left shoulder and exits through its lower-left tail; this does not authenticate the current upper-left experimental bridge."
+        ]
+      }
+    }
+  ],
+  "ligature_glyphs": 16,
+  "glyphs": [
+    {
+      "name": "conn.lig.0789_0782.00",
+      "first": "uni0789",
+      "second": "uni0782",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        509,
+        381
+      ],
+      "bridge_end": [
+        444,
+        365
+      ],
+      "bridge_length": 66.94,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0782.01",
+      "first": "uni0789",
+      "second": "uni0782.hand",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        509,
+        381
+      ],
+      "bridge_end": [
+        468,
+        358
+      ],
+      "bridge_length": 47.01,
+      "bridge_added": false
+    },
+    {
+      "name": "conn.lig.0789_0782.10",
+      "first": "uni0789.hand",
+      "second": "uni0782",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        522,
+        340
+      ],
+      "bridge_end": [
+        444,
+        365
+      ],
+      "bridge_length": 81.91,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0782.11",
+      "first": "uni0789.hand",
+      "second": "uni0782.hand",
+      "advance": 656,
+      "first_x": 408,
+      "bridge_start": [
+        522,
+        340
+      ],
+      "bridge_end": [
+        468,
+        358
+      ],
+      "bridge_length": 56.92,
+      "bridge_added": false
+    },
+    {
+      "name": "conn.lig.0789_0787.00",
+      "first": "uni0789",
+      "second": "uni0787",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        400,
+        381
+      ],
+      "bridge_end": [
+        311,
+        346
+      ],
+      "bridge_length": 95.63,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0787.01",
+      "first": "uni0789",
+      "second": "uni0787.hand",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        400,
+        381
+      ],
+      "bridge_end": [
+        300,
+        331
+      ],
+      "bridge_length": 111.8,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0787.10",
+      "first": "uni0789.hand",
+      "second": "uni0787",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        413,
+        340
+      ],
+      "bridge_end": [
+        311,
+        346
+      ],
+      "bridge_length": 102.18,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0787.11",
+      "first": "uni0789.hand",
+      "second": "uni0787.hand",
+      "advance": 547,
+      "first_x": 299,
+      "bridge_start": [
+        413,
+        340
+      ],
+      "bridge_end": [
+        300,
+        331
+      ],
+      "bridge_length": 113.36,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_078E.00",
+      "first": "uni0789",
+      "second": "uni078E",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        401,
+        381
+      ],
+      "bridge_end": [
+        276,
+        372
+      ],
+      "bridge_length": 125.32,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_078E.01",
+      "first": "uni0789",
+      "second": "uni078E.hand",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        401,
+        381
+      ],
+      "bridge_end": [
+        266,
+        366
+      ],
+      "bridge_length": 135.83,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_078E.10",
+      "first": "uni0789.hand",
+      "second": "uni078E",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        414,
+        340
+      ],
+      "bridge_end": [
+        276,
+        372
+      ],
+      "bridge_length": 141.66,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_078E.11",
+      "first": "uni0789.hand",
+      "second": "uni078E.hand",
+      "advance": 548,
+      "first_x": 300,
+      "bridge_start": [
+        414,
+        340
+      ],
+      "bridge_end": [
+        266,
+        366
+      ],
+      "bridge_length": 150.27,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0780.00",
+      "first": "uni0789",
+      "second": "uni0780",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        381,
+        381
+      ],
+      "bridge_end": [
+        277,
+        333
+      ],
+      "bridge_length": 114.54,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0780.01",
+      "first": "uni0789",
+      "second": "uni0780.hand",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        381,
+        381
+      ],
+      "bridge_end": [
+        255,
+        341
+      ],
+      "bridge_length": 132.2,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0780.10",
+      "first": "uni0789.hand",
+      "second": "uni0780",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        394,
+        340
+      ],
+      "bridge_end": [
+        277,
+        333
+      ],
+      "bridge_length": 117.21,
+      "bridge_added": true
+    },
+    {
+      "name": "conn.lig.0789_0780.11",
+      "first": "uni0789.hand",
+      "second": "uni0780.hand",
+      "advance": 528,
+      "first_x": 280,
+      "bridge_start": [
+        394,
+        340
+      ],
+      "bridge_end": [
+        255,
+        341
+      ],
+      "bridge_length": 139.0,
+      "bridge_added": true
+    }
+  ]
+}

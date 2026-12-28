@@ -1,0 +1,96 @@
+{
+  "status": "0.600 research prototype; not a production release",
+  "family": "Fili Manuscript Research 06",
+  "source_font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "ttf": "FiliManuscriptResearch06-Regular.ttf",
+  "ttf_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+  "ttf_bytes": 9654440,
+  "woff2": "FiliManuscriptResearch06-Regular.woff2",
+  "woff2_sha256": "b19a028486850c06009554f045633d62c03f3bbff6cd730b5fa21d1e0ba0bbd8",
+  "woff2_bytes": 1323620,
+  "outline_glyph_count": 801,
+  "glyphs_added": 0,
+  "unchanged_tables": {
+    "glyf": "40226933602434431485f1172f65d198a06b7bdae5e614308a91a634c9cb1b1b",
+    "hmtx": "7b2a6ee42b953201823850758b19362a3c5d841e9e1721f1718414d1663e341a",
+    "cmap": "3e29c2310ff51be0f67b90a41cd29bc229247cd03bafa80e0eafc98db22da2e0",
+    "GDEF": "708d7293ee9ebd9bf8db7a30c075c0b671ba12aebcfeab6553b9f79ccf262f4b",
+    "hhea": "52241cbd9d7d64a8796575f044974940b85da1fc79ca1f5455fabb72fcd5b035",
+    "OS/2": "084a6574228c95c64eb535f1ba3cd7e8393b21ce0ceb3fc3f0c69d10a1c10424"
+  },
+  "insertions": {
+    "GSUB": {
+      "index": 25,
+      "lookups": 4
+    },
+    "GPOS": {
+      "index": 16,
+      "lookups": 5
+    }
+  },
+  "rules": [
+    {
+      "feature": "calt",
+      "input": "ހިރާއް, when original calt selected Raa.hand",
+      "output": "existing normal Raa",
+      "advance_change": 0
+    },
+    {
+      "feature": "calt",
+      "input": "word-initial މައި",
+      "output": "existing Meemu.hand",
+      "advance_change": 0
+    },
+    {
+      "feature": "calt",
+      "input": "މިނި at word end or continuing as މިނިސް",
+      "output": "existing normal Noonu",
+      "advance_change": 0
+    },
+    {
+      "feature": "kern",
+      "input": "މިނި with normal Meemu and normal Noonu",
+      "second_base_advance_change": 20
+    },
+    {
+      "feature": "kern",
+      "input": "މިނި or މަން with Meemu.hand and normal Noonu",
+      "second_base_advance_change": 6
+    },
+    {
+      "feature": "kern",
+      "input": "މައި with normal Meemu and normal Alifu",
+      "second_base_advance_change": 32
+    },
+    {
+      "feature": "kern",
+      "input": "މައި with normal Meemu and Alifu.hand",
+      "second_base_advance_change": 34
+    }
+  ],
+  "eligibility": "Exact supported fili/neighborhood list; extra marks and scoped controls block. Other valid fili and missing/ambiguous contexts retain prior behavior.",
+  "ss04": "Same four optional experimental pairs and existing bridge designs; off by default. New calt may select a different pre-existing connected variant. Ordinary spacing rules do not run inside a ligature.",
+  "unicode": "No character mappings or stored Unicode changed.",
+  "evidence": "work/research_v06/engineering/candidate-geometric-measurements.json",
+  "specimens": [
+    "ދިވެހިރާއްޖެގެ އެންމެ",
+    "މިނިސްޓްރީ",
+    "މައި",
+    "އެންވަޔަރްމަންޓް"
+  ],
+  "validation": {
+    "focused": {
+      "file": "validation.json",
+      "passed": 38645,
+      "failed": 0
+    },
+    "smart_regression": {
+      "file": "smart-validation.json",
+      "passed": 103979,
+      "failed": 0
+    },
+    "new_cross_cluster_contacts": 0,
+    "minimum_changed_base_gap_units": 28.284,
+    "scope": "Exact supported contexts, not a production or universal handwritten-joining standard."
+  }
+}

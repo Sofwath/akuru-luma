@@ -1,0 +1,55 @@
+{
+  "image": "Akuru-Luma-Handwriting-Evidence.png",
+  "source_url": "https://hassanhameed.com/wp-content/uploads/2024/08/hh_handwriting.jpg",
+  "attribution_url": "https://hassanhameed.com/thaana-fonts/",
+  "source_sha256": "4d33e0b2b1cace4b4a87117c7c70618c1359f82afd05e6b763824d5e17d093a5",
+  "source_dimensions": [
+    1304,
+    1600
+  ],
+  "panels": [
+    {
+      "box": [
+        664,
+        613,
+        701,
+        662
+      ],
+      "x": 138,
+      "y": 345,
+      "scale": 9,
+      "title": "1  Separate form",
+      "output_box": [
+        138,
+        345,
+        471,
+        786
+      ]
+    },
+    {
+      "box": [
+        734,
+        613,
+        812,
+        662
+      ],
+      "x": 650,
+      "y": 345,
+      "scale": 9,
+      "title": "2  Contact with a neighbor",
+      "output_box": [
+        650,
+        345,
+        1352,
+        786
+      ]
+    }
+  ],
+  "marked_point_original_xy": [
+    766,
+    652
+  ],
+  "annotation": "Hollow ring around observed contact; no source ink redrawn.",
+  "exact_pair": null,
+  "pen_order_confirmed": false
+}

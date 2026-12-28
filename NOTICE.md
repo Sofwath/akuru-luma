@@ -22,7 +22,7 @@ authorship. Adapted Wikipedia-derived aggregate tables retain
 The prior vocabulary also incorporated the user's Fili Lab 0.2 and
 [Thaana for ChatGPT v0.8.0](https://github.com/Sofwath/thaana-for-chatgpt/tree/v0.8.0)
 work. The earlier experiment was inspired by Tashkeel Kitab by ieasybooks; no
-Arabic model was imported. The recovered original notice is `../../handwriting_v05/source/editor/NOTICE.md`.
+Arabic model was imported. The recovered original notice is `source/editor/NOTICE.md`.
 
 Changes here include stronger ranking thresholds, frequency cutoffs, a bounded
 rule budget, two-missing-mark rules, ambiguity exclusions, exact word boundaries,

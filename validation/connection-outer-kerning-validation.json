@@ -1,0 +1,30 @@
+{
+  "file": "FiliManuscript-Regular.ttf",
+  "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "pass": true,
+  "checks": {
+    "left_edge_amount_pass": 55242,
+    "ligature_mark_coordinates_pass": 110858,
+    "ordinary_mark_coordinates_pass": 110858,
+    "right_edge_amount_pass": 55616,
+    "eligibility_pass": 48,
+    "ambiguous_context_no_outer_spacing_pass": 80,
+    "extra_neighbor_mark_no_outer_spacing_pass": 16,
+    "outer_control_no_adjustment_pass": 156,
+    "ligature_to_ligature_unchanged_pass": 16,
+    "three_base_prefix_preserved_pass": 192,
+    "three_base_guard_no_adjustment_pass": 448,
+    "three_base_blocked_pair_matches_off_pass": 704,
+    "positive_neighbor_advance_pass": 17024,
+    "added_stroke_left_clearance_pass": 34048,
+    "positive_ligature_advance_pass": 8848,
+    "added_stroke_right_clearance_pass": 35392
+  },
+  "total_pass": 429546,
+  "total_fail": 0,
+  "minimum_added_stroke_neighbor_bbox_gap": 25.0,
+  "minimum_adjusted_advance": 216,
+  "clearance_cases": 69440,
+  "errors": [],
+  "scope": "Measured ordinary-base↔fully-marked-ligature outer edges only. Exactly one regular fili per component and neighbor. Internal and ligature↔ligature spacing is unchanged. Conservative added-stroke/neighbor bounding-box checks cover normal/hand variants."
+}

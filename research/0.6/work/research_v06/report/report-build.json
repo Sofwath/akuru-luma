@@ -1,0 +1,74 @@
+{
+  "pdf": "output/akuru-luma-v06/Akuru-Luma-06-Handwriting-Study.pdf",
+  "editable_markdown": "work/research_v06/report/Akuru-Luma-06-Handwriting-Study.md",
+  "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+  "pages": 9,
+  "manual_page_boundaries": 8,
+  "page_layout": [
+    {
+      "page": 1,
+      "title": "Akuru Luma",
+      "scale": 1.0,
+      "content_height_pt": 715.38
+    },
+    {
+      "page": 2,
+      "title": "1. A real-handwriting contact",
+      "scale": 1.0,
+      "content_height_pt": 645.51
+    },
+    {
+      "page": 3,
+      "title": "2. What the wider survey added",
+      "scale": 1.0,
+      "content_height_pt": 484.48
+    },
+    {
+      "page": 4,
+      "title": "3. Evidence that needs qualification",
+      "scale": 1.0,
+      "content_height_pt": 497.8
+    },
+    {
+      "page": 5,
+      "title": "4. What the font audit revealed",
+      "scale": 1.0,
+      "content_height_pt": 617.6
+    },
+    {
+      "page": 6,
+      "title": "5. Actual-font comparison and checks",
+      "scale": 1.0,
+      "content_height_pt": 656.79
+    },
+    {
+      "page": 7,
+      "title": "6. Building authentic connected forms",
+      "scale": 1.0,
+      "content_height_pt": 558.6
+    },
+    {
+      "page": 8,
+      "title": "7. New sources",
+      "scale": 1.0,
+      "content_height_pt": 365.5
+    },
+    {
+      "page": 9,
+      "title": "8. Baseline evidence and reproducibility",
+      "scale": 1.0,
+      "content_height_pt": 522.7
+    }
+  ],
+  "link_annotations": 21,
+  "prose_source": "work/research_v06/report/research-report-template.md",
+  "fact_source": "Provided --facts JSON only",
+  "figures": [
+    "hameed-contact-candidate.png",
+    "prototype-comparison-report.png",
+    "avas-zuhudha-detail.png",
+    "avas-ukashath-detail.png",
+    "stencil-hand-detail.png",
+    "reference-passage.png"
+  ]
+}

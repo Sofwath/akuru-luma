@@ -1,0 +1,1428 @@
+{
+  "old_font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+  "new_font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+  "records": [
+    {
+      "font": "FiliManuscript-Regular.ttf",
+      "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+      "text": "ދިވެހިރާއްޖެގެ އެންމެ",
+      "right": 1500,
+      "baseline": 580,
+      "size": 305,
+      "ss04": false,
+      "bounds": [
+        479,
+        348,
+        1520,
+        609
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07AC",
+          "cluster": 19,
+          "x": 112,
+          "y": 508,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 19,
+          "x": 0,
+          "y": 0,
+          "advance": 216,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        },
+        {
+          "glyph": "uni07B0",
+          "cluster": 17,
+          "x": 450,
+          "y": 498,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            235,
+            200
+          ]
+        },
+        {
+          "glyph": "uni0782",
+          "cluster": 17,
+          "x": 216,
+          "y": 0,
+          "advance": 376,
+          "bbox": [
+            -10,
+            103,
+            473,
+            398
+          ]
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 15,
+          "x": 750,
+          "y": 469,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0787",
+          "cluster": 15,
+          "x": 592,
+          "y": 0,
+          "advance": 299,
+          "bbox": [
+            -10,
+            152,
+            340,
+            387
+          ]
+        },
+        {
+          "glyph": "space",
+          "cluster": 14,
+          "x": 891,
+          "y": 0,
+          "advance": 245,
+          "bbox": null
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 12,
+          "x": 1270,
+          "y": 479,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni078E",
+          "cluster": 12,
+          "x": 1136,
+          "y": 0,
+          "advance": 268,
+          "bbox": [
+            -10,
+            152,
+            308,
+            397
+          ]
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 10,
+          "x": 1555,
+          "y": 455,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0796",
+          "cluster": 10,
+          "x": 1404,
+          "y": 0,
+          "advance": 328,
+          "bbox": [
+            -10,
+            40,
+            330,
+            373
+          ]
+        },
+        {
+          "glyph": "uni07B0",
+          "cluster": 8,
+          "x": 1866,
+          "y": 487,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            235,
+            200
+          ]
+        },
+        {
+          "glyph": "uni0787",
+          "cluster": 8,
+          "x": 1732,
+          "y": 0,
+          "advance": 299,
+          "bbox": [
+            -10,
+            152,
+            340,
+            387
+          ]
+        },
+        {
+          "glyph": "uni07A7",
+          "cluster": 6,
+          "x": 2159,
+          "y": 505,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            335,
+            255
+          ]
+        },
+        {
+          "glyph": "uni0783.hand",
+          "cluster": 6,
+          "x": 2031,
+          "y": 0,
+          "advance": 376,
+          "bbox": [
+            -10,
+            170,
+            398,
+            460
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 4,
+          "x": 2344,
+          "y": 120,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0780",
+          "cluster": 4,
+          "x": 2407,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            150,
+            305,
+            365
+          ]
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 2,
+          "x": 2816,
+          "y": 490,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0788",
+          "cluster": 2,
+          "x": 2655,
+          "y": 0,
+          "advance": 260,
+          "bbox": [
+            -10,
+            146,
+            343,
+            408
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": 2971,
+          "y": 48,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni078B",
+          "cluster": 0,
+          "x": 2915,
+          "y": 0,
+          "advance": 418,
+          "bbox": [
+            -10,
+            78,
+            485,
+            403
+          ]
+        }
+      ],
+      "highlighted": [
+        {
+          "glyph": "uni0783.hand",
+          "box": [
+            1090.8400000000001,
+            430.70000000000005,
+            1233.2800000000002,
+            537.15
+          ]
+        }
+      ]
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "ދިވެހިރާއްޖެގެ އެންމެ",
+      "right": 1500,
+      "baseline": 890,
+      "size": 305,
+      "ss04": false,
+      "bounds": [
+        479,
+        668,
+        1520,
+        919
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07AC",
+          "cluster": 19,
+          "x": 112,
+          "y": 508,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 19,
+          "x": 0,
+          "y": 0,
+          "advance": 216,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        },
+        {
+          "glyph": "uni07B0",
+          "cluster": 17,
+          "x": 450,
+          "y": 498,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            235,
+            200
+          ]
+        },
+        {
+          "glyph": "uni0782",
+          "cluster": 17,
+          "x": 216,
+          "y": 0,
+          "advance": 376,
+          "bbox": [
+            -10,
+            103,
+            473,
+            398
+          ]
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 15,
+          "x": 750,
+          "y": 469,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0787",
+          "cluster": 15,
+          "x": 592,
+          "y": 0,
+          "advance": 299,
+          "bbox": [
+            -10,
+            152,
+            340,
+            387
+          ]
+        },
+        {
+          "glyph": "space",
+          "cluster": 14,
+          "x": 891,
+          "y": 0,
+          "advance": 245,
+          "bbox": null
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 12,
+          "x": 1270,
+          "y": 479,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni078E",
+          "cluster": 12,
+          "x": 1136,
+          "y": 0,
+          "advance": 268,
+          "bbox": [
+            -10,
+            152,
+            308,
+            397
+          ]
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 10,
+          "x": 1555,
+          "y": 455,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0796",
+          "cluster": 10,
+          "x": 1404,
+          "y": 0,
+          "advance": 328,
+          "bbox": [
+            -10,
+            40,
+            330,
+            373
+          ]
+        },
+        {
+          "glyph": "uni07B0",
+          "cluster": 8,
+          "x": 1866,
+          "y": 487,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            235,
+            200
+          ]
+        },
+        {
+          "glyph": "uni0787",
+          "cluster": 8,
+          "x": 1732,
+          "y": 0,
+          "advance": 299,
+          "bbox": [
+            -10,
+            152,
+            340,
+            387
+          ]
+        },
+        {
+          "glyph": "uni07A7",
+          "cluster": 6,
+          "x": 2185,
+          "y": 430,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            335,
+            255
+          ]
+        },
+        {
+          "glyph": "uni0783",
+          "cluster": 6,
+          "x": 2031,
+          "y": 0,
+          "advance": 376,
+          "bbox": [
+            -10,
+            110,
+            433,
+            385
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 4,
+          "x": 2344,
+          "y": 120,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0780",
+          "cluster": 4,
+          "x": 2407,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            150,
+            305,
+            365
+          ]
+        },
+        {
+          "glyph": "uni07AC",
+          "cluster": 2,
+          "x": 2816,
+          "y": 490,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            188,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0788",
+          "cluster": 2,
+          "x": 2655,
+          "y": 0,
+          "advance": 260,
+          "bbox": [
+            -10,
+            146,
+            343,
+            408
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": 2971,
+          "y": 48,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni078B",
+          "cluster": 0,
+          "x": 2915,
+          "y": 0,
+          "advance": 418,
+          "bbox": [
+            -10,
+            78,
+            485,
+            403
+          ]
+        }
+      ],
+      "highlighted": [
+        {
+          "glyph": "uni0783",
+          "box": [
+            1090.8400000000001,
+            763.575,
+            1243.955,
+            865.45
+          ]
+        }
+      ]
+    },
+    {
+      "font": "FiliManuscript-Regular.ttf",
+      "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+      "text": "މިނި",
+      "right": 710,
+      "baseline": 1460,
+      "size": 440,
+      "ss04": false,
+      "bounds": [
+        416,
+        1266,
+        724,
+        1486
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 2,
+          "x": 34,
+          "y": 85,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0782.hand",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 408,
+          "bbox": [
+            -10,
+            115,
+            550,
+            440
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": 371,
+          "y": 171,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 0,
+          "x": 408,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        }
+      ],
+      "highlighted": [
+        {
+          "glyph": "uni0782.hand",
+          "box": [
+            407.96000000000004,
+            1257.4,
+            672.36,
+            1418.4
+          ]
+        }
+      ]
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މިނި",
+      "right": 710,
+      "baseline": 1850,
+      "size": 440,
+      "ss04": false,
+      "bounds": [
+        408,
+        1662,
+        724,
+        1881
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 2,
+          "x": 14,
+          "y": 73,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0782",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 428,
+          "bbox": [
+            -10,
+            103,
+            473,
+            398
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": 391,
+          "y": 171,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 0,
+          "x": 428,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        }
+      ],
+      "highlighted": [
+        {
+          "glyph": "uni0782",
+          "box": [
+            399.16,
+            1665.88,
+            629.6800000000001,
+            1813.68
+          ]
+        }
+      ]
+    },
+    {
+      "font": "FiliManuscript-Regular.ttf",
+      "font_sha256": "822231c0e70800c7b20ed38b7521cc15fe626d2d2d186d23ba78134acfc7ed8e",
+      "text": "މައި",
+      "right": 1485,
+      "baseline": 1460,
+      "size": 440,
+      "ss04": false,
+      "bounds": [
+        1234,
+        1140,
+        1540,
+        1471
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 2,
+          "x": -23,
+          "y": 118,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0787.hand",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 299,
+          "bbox": [
+            -10,
+            148,
+            333,
+            375
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 339,
+          "y": 508,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 0,
+          "x": 299,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        }
+      ],
+      "highlighted": [
+        {
+          "glyph": "uni0789",
+          "box": [
+            1362.48,
+            1263.56,
+            1507.1999999999998,
+            1380.56
+          ]
+        }
+      ]
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މައި",
+      "right": 1485,
+      "baseline": 1850,
+      "size": 440,
+      "ss04": false,
+      "bounds": [
+        1234,
+        1549,
+        1546,
+        1861
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 2,
+          "x": -23,
+          "y": 118,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0787.hand",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 299,
+          "bbox": [
+            -10,
+            148,
+            333,
+            375
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 352,
+          "y": 465,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0789.hand",
+          "cluster": 0,
+          "x": 299,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            133,
+            295,
+            383
+          ]
+        }
+      ],
+      "highlighted": [
+        {
+          "glyph": "uni0789.hand",
+          "box": [
+            1362.48,
+            1672.48,
+            1514.6799999999998,
+            1800.48
+          ]
+        }
+      ]
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މިނި",
+      "right": 715,
+      "baseline": 670,
+      "size": 360,
+      "ss04": false,
+      "bounds": [
+        468,
+        516,
+        727,
+        696
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 2,
+          "x": 14,
+          "y": 73,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0782",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 428,
+          "bbox": [
+            -10,
+            103,
+            473,
+            398
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": 391,
+          "y": 171,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 0,
+          "x": 428,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        }
+      ],
+      "highlighted": []
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މިނި",
+      "right": 1460,
+      "baseline": 670,
+      "size": 360,
+      "ss04": true,
+      "bounds": [
+        1220,
+        516,
+        1471,
+        696
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": 14,
+          "y": 73,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": 371,
+          "y": 171,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "conn.lig.0789_0782.00f",
+          "cluster": 0,
+          "x": 0,
+          "y": 0,
+          "advance": 656,
+          "bbox": [
+            -10,
+            103,
+            686,
+            426
+          ]
+        }
+      ],
+      "highlighted": []
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މައި",
+      "right": 715,
+      "baseline": 1025,
+      "size": 360,
+      "ss04": false,
+      "bounds": [
+        510,
+        779,
+        765,
+        1035
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 2,
+          "x": -23,
+          "y": 118,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni0787.hand",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 299,
+          "bbox": [
+            -10,
+            148,
+            333,
+            375
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 352,
+          "y": 465,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0789.hand",
+          "cluster": 0,
+          "x": 299,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            133,
+            295,
+            383
+          ]
+        }
+      ],
+      "highlighted": []
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މައި",
+      "right": 1460,
+      "baseline": 1025,
+      "size": 360,
+      "ss04": true,
+      "bounds": [
+        1255,
+        779,
+        1510,
+        1035
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A8",
+          "cluster": 0,
+          "x": -23,
+          "y": 118,
+          "advance": 0,
+          "bbox": [
+            0,
+            -142,
+            205,
+            0
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 352,
+          "y": 465,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "conn.lig.0789_0787.11f",
+          "cluster": 0,
+          "x": 0,
+          "y": 0,
+          "advance": 547,
+          "bbox": [
+            -10,
+            133,
+            594,
+            383
+          ]
+        }
+      ],
+      "highlighted": []
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މަގު",
+      "right": 715,
+      "baseline": 1380,
+      "size": 360,
+      "ss04": false,
+      "bounds": [
+        522,
+        1118,
+        760,
+        1380
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07AA",
+          "cluster": 2,
+          "x": 91,
+          "y": 499,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            255,
+            203
+          ]
+        },
+        {
+          "glyph": "uni078E.hand",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 276,
+          "bbox": [
+            -10,
+            149,
+            295,
+            402
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 316,
+          "y": 508,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 0,
+          "x": 276,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        }
+      ],
+      "highlighted": []
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މަގު",
+      "right": 1460,
+      "baseline": 1380,
+      "size": 360,
+      "ss04": true,
+      "bounds": [
+        1259,
+        1118,
+        1505,
+        1380
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07AA",
+          "cluster": 0,
+          "x": 91,
+          "y": 499,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            255,
+            203
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 340,
+          "y": 508,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "conn.lig.0789_078E.01f",
+          "cluster": 0,
+          "x": 0,
+          "y": 0,
+          "advance": 548,
+          "bbox": [
+            -10,
+            149,
+            578,
+            426
+          ]
+        }
+      ],
+      "highlighted": []
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މަހަ",
+      "right": 715,
+      "baseline": 1735,
+      "size": 360,
+      "ss04": false,
+      "bounds": [
+        521,
+        1473,
+        760,
+        1735
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A6",
+          "cluster": 2,
+          "x": 48,
+          "y": 453,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0780.hand",
+          "cluster": 2,
+          "x": 0,
+          "y": 0,
+          "advance": 280,
+          "bbox": [
+            -10,
+            174,
+            288,
+            371
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 320,
+          "y": 508,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "uni0789",
+          "cluster": 0,
+          "x": 280,
+          "y": 0,
+          "advance": 248,
+          "bbox": [
+            -10,
+            201,
+            278,
+            426
+          ]
+        }
+      ],
+      "highlighted": []
+    },
+    {
+      "font": "FiliManuscriptResearch06-Regular.ttf",
+      "font_sha256": "e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9",
+      "text": "މަހަ",
+      "right": 1460,
+      "baseline": 1735,
+      "size": 360,
+      "ss04": true,
+      "bounds": [
+        1266,
+        1473,
+        1505,
+        1735
+      ],
+      "glyphs": [
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 48,
+          "y": 453,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "uni07A6",
+          "cluster": 0,
+          "x": 320,
+          "y": 508,
+          "advance": 0,
+          "bbox": [
+            0,
+            0,
+            333,
+            218
+          ]
+        },
+        {
+          "glyph": "conn.lig.0789_0780.01f",
+          "cluster": 0,
+          "x": 0,
+          "y": 0,
+          "advance": 528,
+          "bbox": [
+            -10,
+            174,
+            558,
+            426
+          ]
+        }
+      ],
+      "highlighted": []
+    }
+  ],
+  "renderer": "Pillow/Raqm plus HarfBuzz annotation coordinates",
+  "no_source_text_modified": true
+}

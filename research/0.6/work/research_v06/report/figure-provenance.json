@@ -1,0 +1,117 @@
+[
+  {
+    "filename": "reference-passage.png",
+    "source_id": "P01",
+    "source_path": "handwriting_v05/source/reference.jpeg",
+    "source_sha256": "5035a6e30637c9d78625052d3ae2d265f1bb5a725ba4df90fc4a9f063372effc",
+    "original_dimensions": [
+      1254,
+      1254
+    ],
+    "original_crop_box": [
+      893,
+      42,
+      1092,
+      91
+    ],
+    "output_dimensions": [
+      1393,
+      343
+    ],
+    "resampling": "nearest if enlarged",
+    "caption": "User reference, previously mapped passage; enlarged original pixels.",
+    "ink_modified": false
+  },
+  {
+    "filename": "hameed-contact-candidate.png",
+    "source_id": "N02",
+    "source_path": "work/research_v06/history/hh_handwriting.jpg",
+    "source_sha256": "4d33e0b2b1cace4b4a87117c7c70618c1359f82afd05e6b763824d5e17d093a5",
+    "original_dimensions": [
+      1304,
+      1600
+    ],
+    "original_crop_box": [
+      728,
+      615,
+      821,
+      663
+    ],
+    "output_dimensions": [
+      744,
+      384
+    ],
+    "resampling": "nearest if enlarged",
+    "caption": "A contact candidate in Hassan Hameed's school handwriting; exact letters and pen movement remain unverified.",
+    "ink_modified": false
+  },
+  {
+    "filename": "stencil-hand-detail.png",
+    "source_id": "N01",
+    "source_path": "work/research_v06/ductus/viyafaari-miadhu-1968.jpg",
+    "source_sha256": "66ee4502fa2d7fdb1bd11918c5d95ec991dee44029ebe58aaa4419604f244b02",
+    "original_dimensions": [
+      1200,
+      742
+    ],
+    "original_crop_box": [
+      600,
+      12,
+      911,
+      87
+    ],
+    "output_dimensions": [
+      1244,
+      300
+    ],
+    "resampling": "nearest if enlarged",
+    "caption": "Stencil-hand detail reproduced by Hassan Hameed. The displayed sample itself is not securely dated.",
+    "ink_modified": false
+  },
+  {
+    "filename": "avas-ukashath-detail.png",
+    "source_id": "N03",
+    "source_path": "work/research_v06/root_sources/ukashath.jpg",
+    "source_sha256": "250c6128f8644313b3bb14f57b4815ce439334c1ab9fd7e6ae278b3ddddc1fc3",
+    "original_dimensions": [
+      942,
+      944
+    ],
+    "original_crop_box": [
+      382,
+      259,
+      706,
+      286
+    ],
+    "output_dimensions": [
+      1296,
+      108
+    ],
+    "resampling": "nearest if enlarged",
+    "caption": "Detail from Ukashath's 2024 Avas entry, Academy gallery published in 2025.",
+    "ink_modified": false
+  },
+  {
+    "filename": "avas-zuhudha-detail.png",
+    "source_id": "N03",
+    "source_path": "work/research_v06/root_sources/zuhudha.jpg",
+    "source_sha256": "b817665e4f9bf86be50bf972f003ae7f52dafb46b86a4e1fbb27d7577cdd4d95",
+    "original_dimensions": [
+      938,
+      937
+    ],
+    "original_crop_box": [
+      385,
+      258,
+      705,
+      292
+    ],
+    "output_dimensions": [
+      1280,
+      136
+    ],
+    "resampling": "nearest if enlarged",
+    "caption": "Detail from Zuhudha's 2024 Avas entry; low-resolution source limits exact contact readings.",
+    "ink_modified": false
+  }
+]
