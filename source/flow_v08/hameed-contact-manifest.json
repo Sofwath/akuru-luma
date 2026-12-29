@@ -1,0 +1,12 @@
+{
+  "source_url": "https://hassanhameed.com/wp-content/uploads/2024/08/hh_handwriting.jpg",
+  "source_sha256": "4d33e0b2b1cace4b4a87117c7c70618c1359f82afd05e6b763824d5e17d093a5",
+  "source_dimensions": [1304, 1600],
+  "roi": [740, 633, 810, 660],
+  "body_seeds": [[750, 654], [786, 643]],
+  "seed_radius": 1,
+  "thresholds": [50, 70, 90, 100, 110, 120, 130, 150, 170, 190, 210],
+  "text": null,
+  "letter_identity_verified": false,
+  "purpose": "Sensitivity reinspection of the previously recorded static contact, not a newly transcribed pair or production joining rule."
+}

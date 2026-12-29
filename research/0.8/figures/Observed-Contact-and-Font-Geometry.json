@@ -1,0 +1,67 @@
+{
+  "title": "Observed contact and current font construction",
+  "date": "2026-12-29",
+  "purpose": "Compare observed lower contact geometry with an existing designed upper bridge; different hands and no exact letter-pair correspondence.",
+  "handwriting": {
+    "source_page": "https://hassanhameed.com/thaana-fonts/",
+    "source_url": "https://hassanhameed.com/wp-content/uploads/2024/08/hh_handwriting.jpg",
+    "source_file": "research/0.8/work/hh_handwriting.jpg",
+    "sha256": "4d33e0b2b1cace4b4a87117c7c70618c1359f82afd05e6b763824d5e17d093a5",
+    "dimensions": [
+      1304,
+      1600
+    ],
+    "context_crop_ltrb": [
+      600,
+      600,
+      930,
+      675
+    ],
+    "context_scale": 3,
+    "detail_crop_ltrb": [
+      734,
+      613,
+      812,
+      662
+    ],
+    "detail_scale": 8,
+    "resampling": "nearest-neighbor, exact integer enlargement",
+    "transcription": null,
+    "writing_date": "school years according to creator; exact year unconfirmed"
+  },
+  "font": {
+    "file": "fonts/0.7.1/AkuruLuma071Joined-Regular.ttf",
+    "sha256": "adb5c3a3e4306fc7aea1bbd23be2255bc15275b12c6276f418376a75631c6229",
+    "text": "މަގު",
+    "font_size_px": 900,
+    "renderer": "Pillow RAQM FreeType",
+    "features": "untouched defaults",
+    "rendered_ink_bbox": [
+      153,
+      349,
+      764,
+      866
+    ]
+  },
+  "annotations": "Outline rectangle/circles are annotation overlays; no ink is added, traced or removed.",
+  "topology_result": "research/0.8/engineering/hameed-contact-native-analysis.json",
+  "thresholds": {
+    "eight_connected_first": 104,
+    "four_connected_first": 117,
+    "meaning": "image topology sensitivity only; not certainty, ink pressure or pen order"
+  },
+  "limits": [
+    "Different handwriting and different letter groups: not a before/after reconstruction.",
+    "No Unicode pair is assigned to the handwritten contact.",
+    "A static contact does not establish pen movement or a general joining rule."
+  ],
+  "output": {
+    "file": "research/0.8/figures/Observed-Contact-and-Font-Geometry.png",
+    "dimensions": [
+      2400,
+      1590
+    ],
+    "sha256": "eca9c213d6de31601ea964072062511b2fd05cfb67da4384103f00ea7bf7c2c8",
+    "bytes": 262757
+  }
+}

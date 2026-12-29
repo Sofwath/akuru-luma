@@ -1,0 +1,73 @@
+{
+  "schema": "akuru-luma.joining-research-policy.v1",
+  "date": "2026-12-29",
+  "status": "Research specification only; not wired into the existing font builder.",
+  "purpose": "Admit historically grounded joins while retaining provenance and word/fili context.",
+  "new_historically_authenticated_pairs": [],
+  "existing_experimental_pairs": [
+    {
+      "label": "meemu-noonu",
+      "bases": [
+        "U+0789",
+        "U+0782"
+      ],
+      "historical_rule_attested": false,
+      "existing_release_changed": false
+    },
+    {
+      "label": "meemu-alifu",
+      "bases": [
+        "U+0789",
+        "U+0787"
+      ],
+      "historical_rule_attested": false,
+      "existing_release_changed": false
+    },
+    {
+      "label": "meemu-gaafu",
+      "bases": [
+        "U+0789",
+        "U+078E"
+      ],
+      "historical_rule_attested": false,
+      "existing_release_changed": false
+    },
+    {
+      "label": "meemu-haa",
+      "bases": [
+        "U+0789",
+        "U+0780"
+      ],
+      "historical_rule_attested": false,
+      "existing_release_changed": false
+    }
+  ],
+  "gate": {
+    "minimum_identified_occurrences_per_hand": 3,
+    "minimum_word_contexts": 2,
+    "detached_counterexample_search_required": true,
+    "independent_reading_required": true,
+    "independent_hands_required_for_broader_style_claim": true,
+    "threshold_status": "Proposed project review threshold, not a statistical law or guarantee of tradition."
+  },
+  "requirements": [
+    "Declared target style",
+    "Whole-word fitting including detached forms",
+    "Coordinated contours for both letters",
+    "Preserve typed fili and logical component ownership",
+    "Distinguish gaps, underpasses and true contacts",
+    "Limit eligibility to observed contexts",
+    "Respect word/script boundaries and explicit non-join controls",
+    "Use purposeful finite contextual variants",
+    "Review unannotated body text as well as enlarged words",
+    "Separate historical evidence from mechanical font validation"
+  ],
+  "hameed_candidate": {
+    "evidence_state": "visual-observation",
+    "full_word": null,
+    "unicode_pair": null,
+    "automatic_activation_allowed": false,
+    "reason": "Static lower-body contact measured; full word and left base unconfirmed."
+  },
+  "build_outcome": "No font binaries or GSUB/GPOS rules changed by this paper."
+}

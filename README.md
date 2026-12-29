@@ -1,5 +1,7 @@
 # Akuru Luma · handwritten Thaana
 
+**New research foundation, 29 December 2026:** [Handwritten Thaana: Evidence and Rules for Akuru Luma](research/0.8/Handwritten-Thaana-Joining-Paper.md) documents the inspected manuscripts/facsimiles, actual contact measurements and the criteria for future joins. [Research files and illustrations](research/0.8/). This is a research update; the released font remains 0.710. The four existing pairs remain experimental, and no new historical joining rule is claimed.
+
 **Akuru joining is the focus of this update.** Version 0.710 refines four selected pair designs and adds a **Joined** family that requests its connections by default. Install the font, select it in your writing application, and type. The rules live inside the TTF; no helper app, extension or network service is required.
 
 An application must apply OpenType shaping. **Apple Pages GUI remains unverified.** Browser and Core Text checks are separate from testing Pages itself. This is a research build with four experimental designs, not a universal Thaana joining system.

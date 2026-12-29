@@ -1,0 +1,268 @@
+{
+  "source": "fonts/0.7.1/AkuruLuma071-Regular.ttf",
+  "measurement": "Vertical bbox band of connector relative to union of its two unchanged component body bboxes:0top1bottom. Font anatomy only; not a manuscript rule.",
+  "rows": [
+    {
+      "pair": "Meemu-Noonu",
+      "variant": "00",
+      "body_y_min_max": [
+        103,
+        426
+      ],
+      "stroke_y_min_max": [
+        342,
+        393
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.102,
+        0.26
+      ]
+    },
+    {
+      "pair": "Meemu-Noonu",
+      "variant": "01",
+      "body_y_min_max": [
+        103,
+        426
+      ],
+      "stroke_y_min_max": [
+        342,
+        393
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.102,
+        0.26
+      ]
+    },
+    {
+      "pair": "Meemu-Noonu",
+      "variant": "10",
+      "body_y_min_max": [
+        103,
+        398
+      ],
+      "stroke_y_min_max": [
+        318,
+        377
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.071,
+        0.271
+      ]
+    },
+    {
+      "pair": "Meemu-Noonu",
+      "variant": "11",
+      "body_y_min_max": [
+        103,
+        398
+      ],
+      "stroke_y_min_max": [
+        318,
+        377
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.071,
+        0.271
+      ]
+    },
+    {
+      "pair": "Meemu-Alifu",
+      "variant": "00",
+      "body_y_min_max": [
+        152,
+        426
+      ],
+      "stroke_y_min_max": [
+        327,
+        395
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.113,
+        0.361
+      ]
+    },
+    {
+      "pair": "Meemu-Alifu",
+      "variant": "01",
+      "body_y_min_max": [
+        148,
+        426
+      ],
+      "stroke_y_min_max": [
+        312,
+        395
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.112,
+        0.41
+      ]
+    },
+    {
+      "pair": "Meemu-Alifu",
+      "variant": "10",
+      "body_y_min_max": [
+        133,
+        387
+      ],
+      "stroke_y_min_max": [
+        311,
+        362
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.098,
+        0.299
+      ]
+    },
+    {
+      "pair": "Meemu-Alifu",
+      "variant": "11",
+      "body_y_min_max": [
+        133,
+        383
+      ],
+      "stroke_y_min_max": [
+        304,
+        356
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.108,
+        0.316
+      ]
+    },
+    {
+      "pair": "Meemu-Gaafu",
+      "variant": "00",
+      "body_y_min_max": [
+        152,
+        426
+      ],
+      "stroke_y_min_max": [
+        342,
+        397
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.106,
+        0.307
+      ]
+    },
+    {
+      "pair": "Meemu-Gaafu",
+      "variant": "01",
+      "body_y_min_max": [
+        149,
+        426
+      ],
+      "stroke_y_min_max": [
+        339,
+        397
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.105,
+        0.314
+      ]
+    },
+    {
+      "pair": "Meemu-Gaafu",
+      "variant": "10",
+      "body_y_min_max": [
+        133,
+        397
+      ],
+      "stroke_y_min_max": [
+        317,
+        386
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.042,
+        0.303
+      ]
+    },
+    {
+      "pair": "Meemu-Gaafu",
+      "variant": "11",
+      "body_y_min_max": [
+        133,
+        402
+      ],
+      "stroke_y_min_max": [
+        315,
+        381
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.078,
+        0.323
+      ]
+    },
+    {
+      "pair": "Meemu-Haa",
+      "variant": "00",
+      "body_y_min_max": [
+        150,
+        426
+      ],
+      "stroke_y_min_max": [
+        315,
+        394
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.116,
+        0.402
+      ]
+    },
+    {
+      "pair": "Meemu-Haa",
+      "variant": "01",
+      "body_y_min_max": [
+        174,
+        426
+      ],
+      "stroke_y_min_max": [
+        323,
+        396
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.119,
+        0.409
+      ]
+    },
+    {
+      "pair": "Meemu-Haa",
+      "variant": "10",
+      "body_y_min_max": [
+        133,
+        383
+      ],
+      "stroke_y_min_max": [
+        307,
+        358
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.1,
+        0.304
+      ]
+    },
+    {
+      "pair": "Meemu-Haa",
+      "variant": "11",
+      "body_y_min_max": [
+        133,
+        383
+      ],
+      "stroke_y_min_max": [
+        311,
+        359
+      ],
+      "stroke_vertical_band_top_fraction": [
+        0.096,
+        0.288
+      ]
+    }
+  ],
+  "range": [
+    0.042,
+    0.41
+  ],
+  "source_sha256": "8076d96c9afdae0a4aa9ac8a1c9f89aa8cf101177cf4ec0a484804e7a0cc0eb7",
+  "formula": "[(maxBodyY-maxStrokeY)/(maxBodyY-minBodyY), (maxBodyY-minStrokeY)/(maxBodyY-minBodyY)]"
+}

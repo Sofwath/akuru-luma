@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-29",
+  "method": "Crops and integer nearest-neighbour enlargement; no retouching, reconstruction, smoothing or tracing. Annotations are separate.",
+  "inputs": [
+    {
+      "id": "user-reference-existing-detail",
+      "input_path": "research/0.6/work/research_v06/report/figures/reference-passage.png",
+      "source_url": null,
+      "input_kind": "Existing 7x nearest-neighbour crop; original not reacquired",
+      "input_sha256": "a28f7dbdfa530089edb9d8965a4cd996a44297051f0c83522ef082a0a377e97d",
+      "input_dimensions": [
+        1393,
+        343
+      ],
+      "crop": [
+        0,
+        0,
+        1393,
+        343
+      ],
+      "coordinate_convention": "LTRB, exclusive right/bottom, exact input raster pixels"
+    },
+    {
+      "id": "raadhavalhi-c-first-two-lines",
+      "input_path": "build/manuscript-study/raadhavalhi-gippert-p25.jpg",
+      "source_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111380544-002/pdf",
+      "input_kind": "Web PDF screenshot p25 / printed37 Fig15; same specimen as Mohamed2004 Fig5",
+      "input_sha256": "7c69f04d758786990892be8ffdcebb5e989112db7f71822623549fbcb8e63c8d",
+      "input_dimensions": [
+        878,
+        1304
+      ],
+      "crop": [
+        108,
+        130,
+        685,
+        296
+      ],
+      "coordinate_convention": "LTRB, exclusive right/bottom, exact input raster pixels"
+    },
+    {
+      "id": "1841-letter-first-two-lines",
+      "input_path": "research/0.8/work/wilson-christopher-1841-p2.png",
+      "source_url": "https://www.hassanhameed.com/wp-content/uploads/2025/11/Wilson-VocabularyMaldivianLanguage-1841.pdf",
+      "input_kind": "Locally rendered PDF p2; printed facsimile; publication1841; original date unknown",
+      "input_sha256": "27402548b6825452ce4fb5cdc8e617ad7b34a7c31568dca0b298b315dd02bec8",
+      "input_dimensions": [
+        732,
+        1216
+      ],
+      "crop": [
+        65,
+        175,
+        680,
+        322
+      ],
+      "coordinate_convention": "LTRB, exclusive right/bottom, exact input raster pixels"
+    },
+    {
+      "id": "majlis-1942-script-control",
+      "input_path": "research/0.8/validation/majlis-crops/1942-p9-mixed-script.png",
+      "source_url": "https://archive.majlis.gov.mv/handle/123456789/742",
+      "input_kind": "Documented 2x crop; majlis-observations.json M42-03",
+      "input_sha256": "2968772c1cd0de1fb27602b0fb444fa615f4c97f3a7065ae1bee3ca6b577bfc5",
+      "input_dimensions": [
+        1530,
+        186
+      ],
+      "crop": [
+        0,
+        0,
+        1530,
+        186
+      ],
+      "coordinate_convention": "LTRB, exclusive right/bottom, exact input raster pixels"
+    },
+    {
+      "id": "majlis-1932-ruling-control",
+      "input_path": "research/0.8/validation/majlis-crops/1932-p6-tail-endpoints.png",
+      "source_url": "https://archive.majlis.gov.mv/handle/123456789/504",
+      "input_kind": "Documented 4x crop; majlis-observations.json M32-03",
+      "input_sha256": "c65668c2e42bb1e8cbc1a6d98793b7c8aae269439af4c97a1cf1dce3967cd6c9",
+      "input_dimensions": [
+        760,
+        180
+      ],
+      "crop": [
+        0,
+        0,
+        760,
+        180
+      ],
+      "coordinate_convention": "LTRB, exclusive right/bottom, exact input raster pixels"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/0.8/figures/Reference-Passage-Evidence.png",
+      "sha256": "ecb5653a0ba115ebe31d8cdc5b3a10d8e5d3da50a4ff259a0d72bb917788ad27",
+      "dimensions": [
+        1800,
+        720
+      ]
+    },
+    {
+      "path": "research/0.8/figures/Historical-Forms-Comparison.png",
+      "sha256": "7b6f07d32b2b2b8f4871a96c30d327e8656efe1d364c9358c76a715aaf46aec7",
+      "dimensions": [
+        1800,
+        1250
+      ]
+    },
+    {
+      "path": "research/0.8/figures/Archival-Script-and-Ruling-Controls.png",
+      "sha256": "93be045a00a3be86de2edaae1d83e03dff98982bf0c2f9700353fd7c1501cd60",
+      "dimensions": [
+        1800,
+        1120
+      ]
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "method_version": 1,
+  "source_file": "hh_handwriting.jpg",
+  "source_sha256": "4d33e0b2b1cace4b4a87117c7c70618c1359f82afd05e6b763824d5e17d093a5",
+  "source_dimensions": [
+    1304,
+    1600
+  ],
+  "source_url": "https://hassanhameed.com/wp-content/uploads/2024/08/hh_handwriting.jpg",
+  "roi_native_pixels": [
+    740,
+    633,
+    810,
+    660
+  ],
+  "seed_method": "Fixed darkest pixel within each supplied native seed neighborhood; ties choose nearest seed centre.",
+  "requested_seeds": [
+    [
+      750,
+      654
+    ],
+    [
+      786,
+      643
+    ]
+  ],
+  "selected_native_seed_pixels": [
+    [
+      750,
+      654
+    ],
+    [
+      785,
+      644
+    ]
+  ],
+  "seed_grayscale_values": [
+    2,
+    49
+  ],
+  "measurements": [
+    {
+      "threshold_strictly_below": 50,
+      "connectivity": 4,
+      "seed_component_ids": [
+        17,
+        12
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 20
+    },
+    {
+      "threshold_strictly_below": 50,
+      "connectivity": 8,
+      "seed_component_ids": [
+        11,
+        9
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 13
+    },
+    {
+      "threshold_strictly_below": 70,
+      "connectivity": 4,
+      "seed_component_ids": [
+        18,
+        13
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 21
+    },
+    {
+      "threshold_strictly_below": 70,
+      "connectivity": 8,
+      "seed_component_ids": [
+        11,
+        8
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 14
+    },
+    {
+      "threshold_strictly_below": 90,
+      "connectivity": 4,
+      "seed_component_ids": [
+        12,
+        11
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 19
+    },
+    {
+      "threshold_strictly_below": 90,
+      "connectivity": 8,
+      "seed_component_ids": [
+        8,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 9
+    },
+    {
+      "threshold_strictly_below": 100,
+      "connectivity": 4,
+      "seed_component_ids": [
+        13,
+        11
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 23
+    },
+    {
+      "threshold_strictly_below": 100,
+      "connectivity": 8,
+      "seed_component_ids": [
+        7,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 11
+    },
+    {
+      "threshold_strictly_below": 110,
+      "connectivity": 4,
+      "seed_component_ids": [
+        9,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": false,
+      "component_count": 13
+    },
+    {
+      "threshold_strictly_below": 110,
+      "connectivity": 8,
+      "seed_component_ids": [
+        3,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 7,
+      "component_pixels": 131,
+      "component_bbox_local": [
+        4,
+        4,
+        58,
+        23
+      ],
+      "component_reaches_roi_edge": false
+    },
+    {
+      "threshold_strictly_below": 120,
+      "connectivity": 4,
+      "seed_component_ids": [
+        3,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 9,
+      "component_pixels": 144,
+      "component_bbox_local": [
+        4,
+        4,
+        58,
+        24
+      ],
+      "component_reaches_roi_edge": false
+    },
+    {
+      "threshold_strictly_below": 120,
+      "connectivity": 8,
+      "seed_component_ids": [
+        3,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 5,
+      "component_pixels": 169,
+      "component_bbox_local": [
+        4,
+        4,
+        58,
+        24
+      ],
+      "component_reaches_roi_edge": false
+    },
+    {
+      "threshold_strictly_below": 130,
+      "connectivity": 4,
+      "seed_component_ids": [
+        3,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 9,
+      "component_pixels": 158,
+      "component_bbox_local": [
+        4,
+        4,
+        58,
+        24
+      ],
+      "component_reaches_roi_edge": false
+    },
+    {
+      "threshold_strictly_below": 130,
+      "connectivity": 8,
+      "seed_component_ids": [
+        3,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 5,
+      "component_pixels": 185,
+      "component_bbox_local": [
+        4,
+        4,
+        58,
+        24
+      ],
+      "component_reaches_roi_edge": false
+    },
+    {
+      "threshold_strictly_below": 150,
+      "connectivity": 4,
+      "seed_component_ids": [
+        4,
+        4
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 6,
+      "component_pixels": 216,
+      "component_bbox_local": [
+        4,
+        4,
+        58,
+        24
+      ],
+      "component_reaches_roi_edge": false
+    },
+    {
+      "threshold_strictly_below": 150,
+      "connectivity": 8,
+      "seed_component_ids": [
+        3,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 5,
+      "component_pixels": 216,
+      "component_bbox_local": [
+        4,
+        4,
+        58,
+        24
+      ],
+      "component_reaches_roi_edge": false
+    },
+    {
+      "threshold_strictly_below": 170,
+      "connectivity": 4,
+      "seed_component_ids": [
+        1,
+        1
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 10,
+      "component_pixels": 328,
+      "component_bbox_local": [
+        3,
+        0,
+        59,
+        24
+      ],
+      "component_reaches_roi_edge": true
+    },
+    {
+      "threshold_strictly_below": 170,
+      "connectivity": 8,
+      "seed_component_ids": [
+        1,
+        1
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 9,
+      "component_pixels": 329,
+      "component_bbox_local": [
+        3,
+        0,
+        59,
+        24
+      ],
+      "component_reaches_roi_edge": true
+    },
+    {
+      "threshold_strictly_below": 190,
+      "connectivity": 4,
+      "seed_component_ids": [
+        3,
+        3
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 37,
+      "component_pixels": 369,
+      "component_bbox_local": [
+        3,
+        0,
+        59,
+        24
+      ],
+      "component_reaches_roi_edge": true
+    },
+    {
+      "threshold_strictly_below": 190,
+      "connectivity": 8,
+      "seed_component_ids": [
+        2,
+        2
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 28,
+      "component_pixels": 420,
+      "component_bbox_local": [
+        3,
+        0,
+        67,
+        24
+      ],
+      "component_reaches_roi_edge": true
+    },
+    {
+      "threshold_strictly_below": 210,
+      "connectivity": 4,
+      "seed_component_ids": [
+        1,
+        1
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 37,
+      "component_pixels": 699,
+      "component_bbox_local": [
+        0,
+        0,
+        68,
+        24
+      ],
+      "component_reaches_roi_edge": true
+    },
+    {
+      "threshold_strictly_below": 210,
+      "connectivity": 8,
+      "seed_component_ids": [
+        1,
+        1
+      ],
+      "both_seeds_dark": true,
+      "same_component": true,
+      "component_count": 19,
+      "component_pixels": 748,
+      "component_bbox_local": [
+        0,
+        0,
+        68,
+        24
+      ],
+      "component_reaches_roi_edge": true
+    }
+  ],
+  "transitions": [
+    {
+      "connectivity": 4,
+      "first_connected_threshold": 117,
+      "first_path_native_coordinates": [
+        [
+          750,
+          654
+        ],
+        [
+          751,
+          654
+        ],
+        [
+          752,
+          654
+        ],
+        [
+          753,
+          654
+        ],
+        [
+          754,
+          654
+        ],
+        [
+          755,
+          654
+        ],
+        [
+          755,
+          655
+        ],
+        [
+          756,
+          655
+        ],
+        [
+          757,
+          655
+        ],
+        [
+          758,
+          655
+        ],
+        [
+          759,
+          655
+        ],
+        [
+          760,
+          655
+        ],
+        [
+          761,
+          655
+        ],
+        [
+          762,
+          655
+        ],
+        [
+          763,
+          655
+        ],
+        [
+          764,
+          655
+        ],
+        [
+          765,
+          655
+        ],
+        [
+          766,
+          655
+        ],
+        [
+          766,
+          654
+        ],
+        [
+          767,
+          654
+        ],
+        [
+          768,
+          654
+        ],
+        [
+          768,
+          653
+        ],
+        [
+          769,
+          653
+        ],
+        [
+          770,
+          653
+        ],
+        [
+          771,
+          653
+        ],
+        [
+          771,
+          652
+        ],
+        [
+          772,
+          652
+        ],
+        [
+          773,
+          652
+        ],
+        [
+          773,
+          651
+        ],
+        [
+          774,
+          651
+        ],
+        [
+          775,
+          651
+        ],
+        [
+          775,
+          650
+        ],
+        [
+          776,
+          650
+        ],
+        [
+          777,
+          650
+        ],
+        [
+          777,
+          649
+        ],
+        [
+          778,
+          649
+        ],
+        [
+          779,
+          649
+        ],
+        [
+          779,
+          648
+        ],
+        [
+          780,
+          648
+        ],
+        [
+          781,
+          648
+        ],
+        [
+          781,
+          647
+        ],
+        [
+          782,
+          647
+        ],
+        [
+          782,
+          646
+        ],
+        [
+          783,
+          646
+        ],
+        [
+          783,
+          645
+        ],
+        [
+          784,
+          645
+        ],
+        [
+          785,
+          645
+        ],
+        [
+          785,
+          644
+        ]
+      ],
+      "weakest_path_gray": 116,
+      "weakest_path_pixel_centres": [
+        [
+          771,
+          653
+        ]
+      ],
+      "first_path_steps": 47
+    },
+    {
+      "connectivity": 8,
+      "first_connected_threshold": 104,
+      "first_path_native_coordinates": [
+        [
+          750,
+          654
+        ],
+        [
+          751,
+          654
+        ],
+        [
+          752,
+          654
+        ],
+        [
+          753,
+          654
+        ],
+        [
+          754,
+          654
+        ],
+        [
+          755,
+          655
+        ],
+        [
+          756,
+          655
+        ],
+        [
+          757,
+          655
+        ],
+        [
+          758,
+          655
+        ],
+        [
+          759,
+          655
+        ],
+        [
+          760,
+          655
+        ],
+        [
+          761,
+          655
+        ],
+        [
+          762,
+          655
+        ],
+        [
+          763,
+          655
+        ],
+        [
+          764,
+          655
+        ],
+        [
+          765,
+          654
+        ],
+        [
+          766,
+          654
+        ],
+        [
+          767,
+          654
+        ],
+        [
+          768,
+          654
+        ],
+        [
+          769,
+          653
+        ],
+        [
+          770,
+          653
+        ],
+        [
+          771,
+          652
+        ],
+        [
+          772,
+          652
+        ],
+        [
+          773,
+          652
+        ],
+        [
+          774,
+          651
+        ],
+        [
+          775,
+          651
+        ],
+        [
+          776,
+          650
+        ],
+        [
+          777,
+          649
+        ],
+        [
+          778,
+          649
+        ],
+        [
+          779,
+          649
+        ],
+        [
+          780,
+          648
+        ],
+        [
+          781,
+          647
+        ],
+        [
+          782,
+          647
+        ],
+        [
+          783,
+          646
+        ],
+        [
+          784,
+          645
+        ],
+        [
+          785,
+          644
+        ]
+      ],
+      "weakest_path_gray": 103,
+      "weakest_path_pixel_centres": [
+        [
+          767,
+          654
+        ],
+        [
+          773,
+          652
+        ]
+      ],
+      "first_path_steps": 35
+    }
+  ],
+  "text": null,
+  "letter_identity_verified": false,
+  "processing": "Native Pillow L conversion; strict grayscale threshold; connected components and pixel path only. No pixel modification, enlargement or morphological operation.",
+  "limits": [
+    "Static contact does not establish stroke order, pen lifts or a reusable letter-pair permission.",
+    "JPEG artifacts, scanning, ruled paper and touching strokes can affect connectivity.",
+    "The ROI and seeds are human annotations. Geometry does not validate their transcription.",
+    "A component reaching the ROI boundary can be clipped or connected to excluded content; inspect the full word.",
+    "A first connected threshold is a sensitivity measurement, not a truth score."
+  ]
+}

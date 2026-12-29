@@ -1,0 +1,12 @@
+{
+  "schema": "akuru-luma-pair-observation-v1",
+  "record_id": null,
+  "source_record_id": null,
+  "hand_id": null,
+  "locator": {"folio_or_page": null, "side": null, "line": null, "crop_xyxy_original_pixels": null},
+  "transcription": {"full_word_diplomatic": null, "full_line_context": null, "normalized_modern_form": null, "logical_pair_codepoints": null, "fili_codepoints_by_base": null, "uncertainties": [], "reviewers": [], "review_status": "unreviewed"},
+  "appearance": {"classification": "unresolved", "contact_zone": null, "image_resolution": null, "original_body_height_px": null, "gap_px": null, "gap_to_body_height_ratio": null, "threshold_sensitive": null, "compression_or_ink_spread_risk": null, "page_ruling_or_damage_excluded": null, "separate_marks_visible": null},
+  "pen_movement": {"demonstration_source": null, "direction_verified": false, "pen_lifts_verified": false},
+  "comparisons": {"same_hand_matching_occurrences": [], "same_hand_detached_counterexamples": [], "independent_hand_occurrences": [], "different_fili_contexts": []},
+  "decision": {"evidence_state": "lead", "historical_pair_rule": null, "font_interpretation": null, "allowed_claim": null, "limitations": []}
+}
