@@ -1,0 +1,18 @@
+{
+  "version": "0.800",
+  "candidate_commit": "7509f3165b1cbbc3e5e02f2e461177ddc8168d66",
+  "workflow_run_id": 52538451785,
+  "workflow_url": "https://github.com/Sofwath/akuru-luma/actions/runs/52538451785",
+  "job_id": 162549701883,
+  "job_name": "0.800 Core Text shaping (not Pages GUI)",
+  "job_status": "completed",
+  "job_conclusion": "cancelled",
+  "test_steps_executed": 0,
+  "native_test_result": "not executed",
+  "native_passed": null,
+  "native_assertion_count": null,
+  "native_artifact_available": false,
+  "pages_gui_tested": false,
+  "font_sha256": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+  "note": "The workflow job was cancelled before a runner executed the tests. This is neither a native font pass nor evidence of a font regression. The published Linux shaping and raster report is separate."
+}
