@@ -164,7 +164,8 @@ def compile_font(input_path, output_path, rules_path):
             '} ss02;',
             'feature ss03 { featureNames { name "Proofing hints"; }; lookup proofFili; } ss03;']
     fea_text='\n'.join(fea)
-    addOpenTypeFeaturesFromString(f,fea_text,tables=['GSUB'])
+    # Stylistic-set featureNames require the name table as well as GSUB.
+    addOpenTypeFeaturesFromString(f,fea_text,tables=['GSUB','name'])
     look=f['GSUB'].table.LookupList.Lookup
     indices={m:next(i for i,l in enumerate(look) if l.LookupType==1 and l.SubTable[0].mapping==mp) for m,mp in units.items()}
     indices['HOLD']=next(i for i,l in enumerate(look) if l.LookupType==1 and l.SubTable[0].mapping==holdmap)

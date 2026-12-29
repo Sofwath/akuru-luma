@@ -1,0 +1,1110 @@
+[
+  {
+    "glyph": "conn.lig.0789_0782.00",
+    "pair": "0789_0782",
+    "label": "Meemu-Noonu",
+    "variant": "00",
+    "first": "uni0789",
+    "second": "uni0782",
+    "original_receiver": "uni0782",
+    "second_anchor_source": "uni0782",
+    "first_x": 418,
+    "advance": 666,
+    "spacing_delta": 10,
+    "start": [
+      519,
+      381
+    ],
+    "end": [
+      444,
+      365
+    ],
+    "centerline": [
+      [
+        519,
+        381
+      ],
+      [
+        498.5900463789514,
+        354.15082426533195
+      ],
+      [
+        472.67203710316113,
+        353.1206594122655
+      ],
+      [
+        444,
+        365
+      ]
+    ],
+    "chord_length": 76.688,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 22,
+    "quadratic_offcurve_points": 10,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1008,
+      "bridge_contact_second_px": 970,
+      "added_ink_px": 599,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 76561
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 911,
+      "bridge_contact_second_px": 901,
+      "added_ink_px": 965,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 76927
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0782.01",
+    "pair": "0789_0782",
+    "label": "Meemu-Noonu",
+    "variant": "01",
+    "first": "uni0789",
+    "second": "uni0782",
+    "original_receiver": "uni0782.hand",
+    "second_anchor_source": "uni0782.hand",
+    "first_x": 418,
+    "advance": 666,
+    "spacing_delta": 10,
+    "start": [
+      519,
+      381
+    ],
+    "end": [
+      444,
+      365
+    ],
+    "centerline": [
+      [
+        519,
+        381
+      ],
+      [
+        498.5900463789514,
+        354.15082426533195
+      ],
+      [
+        472.67203710316113,
+        353.1206594122655
+      ],
+      [
+        444,
+        365
+      ]
+    ],
+    "chord_length": 76.688,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 22,
+    "quadratic_offcurve_points": 10,
+    "before": {
+      "base_components": 1,
+      "full_components": 1,
+      "base_overlap_px": 3002,
+      "bridge_contact_first_px": 0,
+      "bridge_contact_second_px": 0,
+      "added_ink_px": 0,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 74799
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 911,
+      "bridge_contact_second_px": 901,
+      "added_ink_px": 965,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 76927
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0782.10",
+    "pair": "0789_0782",
+    "label": "Meemu-Noonu",
+    "variant": "10",
+    "first": "uni0789.hand",
+    "second": "uni0782",
+    "original_receiver": "uni0782",
+    "second_anchor_source": "uni0782",
+    "first_x": 408,
+    "advance": 656,
+    "spacing_delta": 0,
+    "start": [
+      522,
+      340
+    ],
+    "end": [
+      444,
+      365
+    ],
+    "centerline": [
+      [
+        522,
+        340
+      ],
+      [
+        489.28518899457515,
+        327.3831229964077
+      ],
+      [
+        464.6281511956601,
+        339.9064983971262
+      ],
+      [
+        444,
+        365
+      ]
+    ],
+    "chord_length": 81.908,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 22,
+    "quadratic_offcurve_points": 10,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1038,
+      "bridge_contact_second_px": 1006,
+      "added_ink_px": 1085,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 79665
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1046,
+      "bridge_contact_second_px": 950,
+      "added_ink_px": 948,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 79528
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0782.11",
+    "pair": "0789_0782",
+    "label": "Meemu-Noonu",
+    "variant": "11",
+    "first": "uni0789.hand",
+    "second": "uni0782",
+    "original_receiver": "uni0782.hand",
+    "second_anchor_source": "uni0782.hand",
+    "first_x": 408,
+    "advance": 656,
+    "spacing_delta": 0,
+    "start": [
+      522,
+      340
+    ],
+    "end": [
+      444,
+      365
+    ],
+    "centerline": [
+      [
+        522,
+        340
+      ],
+      [
+        489.28518899457515,
+        327.3831229964077
+      ],
+      [
+        464.6281511956601,
+        339.9064983971262
+      ],
+      [
+        444,
+        365
+      ]
+    ],
+    "chord_length": 81.908,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 22,
+    "quadratic_offcurve_points": 10,
+    "before": {
+      "base_components": 1,
+      "full_components": 1,
+      "base_overlap_px": 514,
+      "bridge_contact_first_px": 0,
+      "bridge_contact_second_px": 0,
+      "added_ink_px": 0,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 79905
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1046,
+      "bridge_contact_second_px": 950,
+      "added_ink_px": 948,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 79528
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0787.00",
+    "pair": "0789_0787",
+    "label": "Meemu-Alifu",
+    "variant": "00",
+    "first": "uni0789",
+    "second": "uni0787",
+    "original_receiver": "uni0787",
+    "second_anchor_source": "uni0787",
+    "first_x": 333,
+    "advance": 581,
+    "spacing_delta": 34,
+    "start": [
+      434,
+      381
+    ],
+    "end": [
+      311,
+      346
+    ],
+    "centerline": [
+      [
+        434,
+        381
+      ],
+      [
+        399.56851641173944,
+        346.24968994350616
+      ],
+      [
+        357.25481312939155,
+        339.199751954805
+      ],
+      [
+        311,
+        346
+      ]
+    ],
+    "chord_length": 127.883,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 24,
+    "quadratic_offcurve_points": 11,
+    "before": {
+      "base_components": 1,
+      "full_components": 1,
+      "base_overlap_px": 4,
+      "bridge_contact_first_px": 1012,
+      "bridge_contact_second_px": 993,
+      "added_ink_px": 1646,
+      "holes": 1,
+      "hole_areas": [
+        9190
+      ],
+      "ink_px": 64163
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 948,
+      "bridge_contact_second_px": 972,
+      "added_ink_px": 2499,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 65019
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0787.01",
+    "pair": "0789_0787",
+    "label": "Meemu-Alifu",
+    "variant": "01",
+    "first": "uni0789",
+    "second": "uni0787.hand",
+    "original_receiver": "uni0787.hand",
+    "second_anchor_source": "uni0787.hand",
+    "first_x": 333,
+    "advance": 581,
+    "spacing_delta": 34,
+    "start": [
+      434,
+      381
+    ],
+    "end": [
+      300,
+      331
+    ],
+    "centerline": [
+      [
+        434,
+        381
+      ],
+      [
+        397.72350580675425,
+        341.84767110456517
+      ],
+      [
+        351.3788046454034,
+        329.6781368836522
+      ],
+      [
+        300,
+        331
+      ]
+    ],
+    "chord_length": 143.024,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 24,
+    "quadratic_offcurve_points": 12,
+    "before": {
+      "base_components": 1,
+      "full_components": 1,
+      "base_overlap_px": 32,
+      "bridge_contact_first_px": 1012,
+      "bridge_contact_second_px": 1019,
+      "added_ink_px": 2228,
+      "holes": 1,
+      "hole_areas": [
+        9177
+      ],
+      "ink_px": 63367
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 950,
+      "bridge_contact_second_px": 985,
+      "added_ink_px": 2955,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 64125
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0787.10",
+    "pair": "0789_0787",
+    "label": "Meemu-Alifu",
+    "variant": "10",
+    "first": "uni0789.hand",
+    "second": "uni0787",
+    "original_receiver": "uni0787",
+    "second_anchor_source": "uni0787",
+    "first_x": 305,
+    "advance": 553,
+    "spacing_delta": 6,
+    "start": [
+      419,
+      340
+    ],
+    "end": [
+      311,
+      346
+    ],
+    "centerline": [
+      [
+        419,
+        340
+      ],
+      [
+        381.66871952905944,
+        318.0369515230701
+      ],
+      [
+        345.93497562324757,
+        324.8295612184561
+      ],
+      [
+        311,
+        346
+      ]
+    ],
+    "chord_length": 108.167,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 24,
+    "quadratic_offcurve_points": 11,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1091,
+      "bridge_contact_second_px": 1084,
+      "added_ink_px": 1720,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 66858
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1087,
+      "bridge_contact_second_px": 1085,
+      "added_ink_px": 1618,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 66758
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0787.11",
+    "pair": "0789_0787",
+    "label": "Meemu-Alifu",
+    "variant": "11",
+    "first": "uni0789.hand",
+    "second": "uni0787.hand",
+    "original_receiver": "uni0787.hand",
+    "second_anchor_source": "uni0787.hand",
+    "first_x": 305,
+    "advance": 553,
+    "spacing_delta": 6,
+    "start": [
+      419,
+      340
+    ],
+    "end": [
+      300,
+      331
+    ],
+    "centerline": [
+      [
+        419,
+        340
+      ],
+      [
+        381.14329034658886,
+        313.06834615806576
+      ],
+      [
+        341.1146322772711,
+        314.8546769264526
+      ],
+      [
+        300,
+        331
+      ]
+    ],
+    "chord_length": 119.34,
+    "neck": 30,
+    "end_widths": [
+      40,
+      38
+    ],
+    "bend_control": 24,
+    "quadratic_offcurve_points": 11,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1124,
+      "bridge_contact_second_px": 1097,
+      "added_ink_px": 2102,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 65890
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1106,
+      "bridge_contact_second_px": 1091,
+      "added_ink_px": 1945,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 65733
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_078E.00",
+    "pair": "0789_078E",
+    "label": "Meemu-Gaafu",
+    "variant": "00",
+    "first": "uni0789",
+    "second": "uni078E",
+    "original_receiver": "uni078E",
+    "second_anchor_source": "uni078E",
+    "first_x": 300,
+    "advance": 548,
+    "spacing_delta": 0,
+    "start": [
+      401,
+      381
+    ],
+    "end": [
+      276,
+      372
+    ],
+    "centerline": [
+      [
+        401,
+        381
+      ],
+      [
+        361.3441280905968,
+        350.0722950380064
+      ],
+      [
+        319.2753024724775,
+        352.6578360304051
+      ],
+      [
+        276,
+        372
+      ]
+    ],
+    "chord_length": 125.324,
+    "neck": 30,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 28,
+    "quadratic_offcurve_points": 11,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1023,
+      "bridge_contact_second_px": 1107,
+      "added_ink_px": 2648,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 57703
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 951,
+      "bridge_contact_second_px": 934,
+      "added_ink_px": 2433,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 57489
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_078E.01",
+    "pair": "0789_078E",
+    "label": "Meemu-Gaafu",
+    "variant": "01",
+    "first": "uni0789",
+    "second": "uni078E.hand",
+    "original_receiver": "uni078E.hand",
+    "second_anchor_source": "uni078E.hand",
+    "first_x": 300,
+    "advance": 548,
+    "spacing_delta": 0,
+    "start": [
+      401,
+      381
+    ],
+    "end": [
+      266,
+      366
+    ],
+    "centerline": [
+      [
+        401,
+        381
+      ],
+      [
+        359.0920827300957,
+        348.1712554291387
+      ],
+      [
+        313.47366618407654,
+        348.73700434331096
+      ],
+      [
+        266,
+        366
+      ]
+    ],
+    "chord_length": 135.831,
+    "neck": 30,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 28,
+    "quadratic_offcurve_points": 11,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1032,
+      "bridge_contact_second_px": 1011,
+      "added_ink_px": 3134,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 60225
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 953,
+      "bridge_contact_second_px": 904,
+      "added_ink_px": 2821,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 59912
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_078E.10",
+    "pair": "0789_078E",
+    "label": "Meemu-Gaafu",
+    "variant": "10",
+    "first": "uni0789.hand",
+    "second": "uni078E",
+    "original_receiver": "uni078E",
+    "second_anchor_source": "uni078E",
+    "first_x": 300,
+    "advance": 548,
+    "spacing_delta": 0,
+    "start": [
+      414,
+      340
+    ],
+    "end": [
+      276,
+      372
+    ],
+    "centerline": [
+      [
+        414,
+        340
+      ],
+      [
+        361.675066503488,
+        323.3903909629585
+      ],
+      [
+        316.94005320279035,
+        339.5123127703668
+      ],
+      [
+        276,
+        372
+      ]
+    ],
+    "chord_length": 141.662,
+    "neck": 30,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 28,
+    "quadratic_offcurve_points": 12,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1066,
+      "bridge_contact_second_px": 1092,
+      "added_ink_px": 3232,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 60906
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1069,
+      "bridge_contact_second_px": 925,
+      "added_ink_px": 2839,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 60514
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_078E.11",
+    "pair": "0789_078E",
+    "label": "Meemu-Gaafu",
+    "variant": "11",
+    "first": "uni0789.hand",
+    "second": "uni078E.hand",
+    "original_receiver": "uni078E.hand",
+    "second_anchor_source": "uni078E.hand",
+    "first_x": 300,
+    "advance": 548,
+    "spacing_delta": 0,
+    "start": [
+      414,
+      340
+    ],
+    "end": [
+      266,
+      366
+    ],
+    "centerline": [
+      [
+        414,
+        340
+      ],
+      [
+        359.82193854104804,
+        321.08898349006824
+      ],
+      [
+        311.4575508328384,
+        335.27118679205455
+      ],
+      [
+        266,
+        366
+      ]
+    ],
+    "chord_length": 150.266,
+    "neck": 30,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 28,
+    "quadratic_offcurve_points": 12,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1086,
+      "bridge_contact_second_px": 1016,
+      "added_ink_px": 3626,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 63336
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1091,
+      "bridge_contact_second_px": 897,
+      "added_ink_px": 3121,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 62831
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0780.00",
+    "pair": "0789_0780",
+    "label": "Meemu-Haa",
+    "variant": "00",
+    "first": "uni0789",
+    "second": "uni0780",
+    "original_receiver": "uni0780",
+    "second_anchor_source": "uni0780",
+    "first_x": 280,
+    "advance": 528,
+    "spacing_delta": 0,
+    "start": [
+      381,
+      381
+    ],
+    "end": [
+      277,
+      333
+    ],
+    "centerline": [
+      [
+        381,
+        381
+      ],
+      [
+        353.87638052764476,
+        348.65673107899187
+      ],
+      [
+        317.70110442211586,
+        335.92538486319347
+      ],
+      [
+        277,
+        333
+      ]
+    ],
+    "chord_length": 114.543,
+    "neck": 34,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 18,
+    "quadratic_offcurve_points": 9,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1011,
+      "bridge_contact_second_px": 963,
+      "added_ink_px": 2395,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 52343
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 959,
+      "bridge_contact_second_px": 871,
+      "added_ink_px": 2386,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 52336
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0780.01",
+    "pair": "0789_0780",
+    "label": "Meemu-Haa",
+    "variant": "01",
+    "first": "uni0789",
+    "second": "uni0780.hand",
+    "original_receiver": "uni0780.hand",
+    "second_anchor_source": "uni0780.hand",
+    "first_x": 280,
+    "advance": 528,
+    "spacing_delta": 0,
+    "start": [
+      381,
+      381
+    ],
+    "end": [
+      255,
+      341
+    ],
+    "centerline": [
+      [
+        381,
+        381
+      ],
+      [
+        344.4464243836831,
+        350.5104298580649
+      ],
+      [
+        301.3571395069465,
+        340.6083438864519
+      ],
+      [
+        255,
+        341
+      ]
+    ],
+    "chord_length": 132.197,
+    "neck": 34,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 18,
+    "quadratic_offcurve_points": 11,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1028,
+      "bridge_contact_second_px": 1104,
+      "added_ink_px": 2911,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 49767
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 974,
+      "bridge_contact_second_px": 1024,
+      "added_ink_px": 2805,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 49660
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0780.10",
+    "pair": "0789_0780",
+    "label": "Meemu-Haa",
+    "variant": "10",
+    "first": "uni0789.hand",
+    "second": "uni0780",
+    "original_receiver": "uni0780",
+    "second_anchor_source": "uni0780",
+    "first_x": 280,
+    "advance": 528,
+    "spacing_delta": 0,
+    "start": [
+      394,
+      340
+    ],
+    "end": [
+      277,
+      333
+    ],
+    "centerline": [
+      [
+        394,
+        340
+      ],
+      [
+        356.0750008040841,
+        319.698796084118
+      ],
+      [
+        316.8600006432673,
+        320.95903686729434
+      ],
+      [
+        277,
+        333
+      ]
+    ],
+    "chord_length": 117.209,
+    "neck": 34,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 18,
+    "quadratic_offcurve_points": 9,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1119,
+      "bridge_contact_second_px": 974,
+      "added_ink_px": 2372,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 54938
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1133,
+      "bridge_contact_second_px": 882,
+      "added_ink_px": 2259,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 54826
+    }
+  },
+  {
+    "glyph": "conn.lig.0789_0780.11",
+    "pair": "0789_0780",
+    "label": "Meemu-Haa",
+    "variant": "11",
+    "first": "uni0789.hand",
+    "second": "uni0780.hand",
+    "original_receiver": "uni0780.hand",
+    "second_anchor_source": "uni0780.hand",
+    "first_x": 280,
+    "advance": 528,
+    "spacing_delta": 0,
+    "start": [
+      394,
+      340
+    ],
+    "end": [
+      255,
+      341
+    ],
+    "centerline": [
+      [
+        394,
+        340
+      ],
+      [
+        347.5371736148416,
+        322.333799129651
+      ],
+      [
+        301.2297388918733,
+        326.2670393037208
+      ],
+      [
+        255,
+        341
+      ]
+    ],
+    "chord_length": 139.004,
+    "neck": 34,
+    "end_widths": [
+      40,
+      36
+    ],
+    "bend_control": 18,
+    "quadratic_offcurve_points": 11,
+    "before": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1114,
+      "bridge_contact_second_px": 1119,
+      "added_ink_px": 3060,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 52533
+    },
+    "after": {
+      "base_components": 2,
+      "full_components": 1,
+      "base_overlap_px": 0,
+      "bridge_contact_first_px": 1114,
+      "bridge_contact_second_px": 1007,
+      "added_ink_px": 2874,
+      "holes": 0,
+      "hole_areas": [],
+      "ink_px": 52347
+    }
+  }
+]

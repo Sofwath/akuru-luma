@@ -1,0 +1,857 @@
+{
+  "version": "0.710",
+  "status": "experimental stylistic joining",
+  "source": "fonts/0.7/AkuruLuma07-Regular.ttf",
+  "source_sha256": "f0a1ceaa0040f1e35022ac8e3547f995d7664bcf4b7407fefb4b65d8c6cc68c6",
+  "fonts": [
+    {
+      "ttf": "AkuruLuma071-Regular.ttf",
+      "ttf_bytes": 9659412,
+      "ttf_sha256": "8076d96c9afdae0a4aa9ac8a1c9f89aa8cf101177cf4ec0a484804e7a0cc0eb7",
+      "woff2": "AkuruLuma071-Regular.woff2",
+      "woff2_bytes": 1744080,
+      "woff2_sha256": "3259148009baa6126c3600d9872bd0de76edee99a7aa9b5c1ea10bb00b5e3e48",
+      "family": "Akuru Luma 071",
+      "postscript": "AkuruLuma071-Regular",
+      "default_joining": false
+    },
+    {
+      "ttf": "AkuruLuma071Joined-Regular.ttf",
+      "ttf_bytes": 9659580,
+      "ttf_sha256": "adb5c3a3e4306fc7aea1bbd23be2255bc15275b12c6276f418376a75631c6229",
+      "woff2": "AkuruLuma071Joined-Regular.woff2",
+      "woff2_bytes": 1745276,
+      "woff2_sha256": "132062ccc32354c3ae807ec0a7e4d5896f4783e06642291422428864d271e655",
+      "family": "Akuru Luma 071 Joined",
+      "postscript": "AkuruLuma071Joined-Regular",
+      "default_joining": true
+    }
+  ],
+  "glyphs": 843,
+  "pair_count": 4,
+  "input_form_combinations": 16,
+  "distinct_drawings": 14,
+  "eligibility_copies": 16,
+  "modified_glyphs": [
+    "conn.lig.0789_0782.00",
+    "conn.lig.0789_0782.00f",
+    "conn.stroke.0789_0782.00",
+    "conn.lig.0789_0782.01",
+    "conn.lig.0789_0782.01f",
+    "conn.stroke.0789_0782.01",
+    "conn.lig.0789_0782.10",
+    "conn.lig.0789_0782.10f",
+    "conn.stroke.0789_0782.10",
+    "conn.lig.0789_0782.11",
+    "conn.lig.0789_0782.11f",
+    "conn.stroke.0789_0782.11",
+    "conn.lig.0789_0787.00",
+    "conn.lig.0789_0787.00f",
+    "conn.stroke.0789_0787.00",
+    "conn.lig.0789_0787.01",
+    "conn.lig.0789_0787.01f",
+    "conn.stroke.0789_0787.01",
+    "conn.lig.0789_0787.10",
+    "conn.lig.0789_0787.10f",
+    "conn.stroke.0789_0787.10",
+    "conn.lig.0789_0787.11",
+    "conn.lig.0789_0787.11f",
+    "conn.stroke.0789_0787.11",
+    "conn.lig.0789_078E.00",
+    "conn.lig.0789_078E.00f",
+    "conn.stroke.0789_078E.00",
+    "conn.lig.0789_078E.01",
+    "conn.lig.0789_078E.01f",
+    "conn.stroke.0789_078E.01",
+    "conn.lig.0789_078E.10",
+    "conn.lig.0789_078E.10f",
+    "conn.stroke.0789_078E.10",
+    "conn.lig.0789_078E.11",
+    "conn.lig.0789_078E.11f",
+    "conn.stroke.0789_078E.11",
+    "conn.lig.0789_0780.00",
+    "conn.lig.0789_0780.00f",
+    "conn.stroke.0789_0780.00",
+    "conn.lig.0789_0780.01",
+    "conn.lig.0789_0780.01f",
+    "conn.stroke.0789_0780.01",
+    "conn.lig.0789_0780.10",
+    "conn.lig.0789_0780.10f",
+    "conn.stroke.0789_0780.10",
+    "conn.lig.0789_0780.11",
+    "conn.lig.0789_0780.11f",
+    "conn.stroke.0789_0780.11"
+  ],
+  "designs": [
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni0782",
+      "original_receiver": "uni0782",
+      "second_anchor_source": "uni0782",
+      "first_x": 418,
+      "advance": 666,
+      "spacing_delta": 10,
+      "start": [
+        519,
+        381
+      ],
+      "end": [
+        444,
+        365
+      ],
+      "centerline": [
+        [
+          519,
+          381
+        ],
+        [
+          498.5900463789514,
+          354.15082426533195
+        ],
+        [
+          472.67203710316113,
+          353.1206594122655
+        ],
+        [
+          444,
+          365
+        ]
+      ],
+      "chord_length": 76.688,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 22,
+      "quadratic_offcurve_points": 10
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni0782",
+      "original_receiver": "uni0782.hand",
+      "second_anchor_source": "uni0782.hand",
+      "first_x": 418,
+      "advance": 666,
+      "spacing_delta": 10,
+      "start": [
+        519,
+        381
+      ],
+      "end": [
+        444,
+        365
+      ],
+      "centerline": [
+        [
+          519,
+          381
+        ],
+        [
+          498.5900463789514,
+          354.15082426533195
+        ],
+        [
+          472.67203710316113,
+          353.1206594122655
+        ],
+        [
+          444,
+          365
+        ]
+      ],
+      "chord_length": 76.688,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 22,
+      "quadratic_offcurve_points": 10
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni0782",
+      "original_receiver": "uni0782",
+      "second_anchor_source": "uni0782",
+      "first_x": 408,
+      "advance": 656,
+      "spacing_delta": 0,
+      "start": [
+        522,
+        340
+      ],
+      "end": [
+        444,
+        365
+      ],
+      "centerline": [
+        [
+          522,
+          340
+        ],
+        [
+          489.28518899457515,
+          327.3831229964077
+        ],
+        [
+          464.6281511956601,
+          339.9064983971262
+        ],
+        [
+          444,
+          365
+        ]
+      ],
+      "chord_length": 81.908,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 22,
+      "quadratic_offcurve_points": 10
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni0782",
+      "original_receiver": "uni0782.hand",
+      "second_anchor_source": "uni0782.hand",
+      "first_x": 408,
+      "advance": 656,
+      "spacing_delta": 0,
+      "start": [
+        522,
+        340
+      ],
+      "end": [
+        444,
+        365
+      ],
+      "centerline": [
+        [
+          522,
+          340
+        ],
+        [
+          489.28518899457515,
+          327.3831229964077
+        ],
+        [
+          464.6281511956601,
+          339.9064983971262
+        ],
+        [
+          444,
+          365
+        ]
+      ],
+      "chord_length": 81.908,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 22,
+      "quadratic_offcurve_points": 10
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni0787",
+      "original_receiver": "uni0787",
+      "second_anchor_source": "uni0787",
+      "first_x": 333,
+      "advance": 581,
+      "spacing_delta": 34,
+      "start": [
+        434,
+        381
+      ],
+      "end": [
+        311,
+        346
+      ],
+      "centerline": [
+        [
+          434,
+          381
+        ],
+        [
+          399.56851641173944,
+          346.24968994350616
+        ],
+        [
+          357.25481312939155,
+          339.199751954805
+        ],
+        [
+          311,
+          346
+        ]
+      ],
+      "chord_length": 127.883,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 24,
+      "quadratic_offcurve_points": 11
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni0787.hand",
+      "original_receiver": "uni0787.hand",
+      "second_anchor_source": "uni0787.hand",
+      "first_x": 333,
+      "advance": 581,
+      "spacing_delta": 34,
+      "start": [
+        434,
+        381
+      ],
+      "end": [
+        300,
+        331
+      ],
+      "centerline": [
+        [
+          434,
+          381
+        ],
+        [
+          397.72350580675425,
+          341.84767110456517
+        ],
+        [
+          351.3788046454034,
+          329.6781368836522
+        ],
+        [
+          300,
+          331
+        ]
+      ],
+      "chord_length": 143.024,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 24,
+      "quadratic_offcurve_points": 12
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni0787",
+      "original_receiver": "uni0787",
+      "second_anchor_source": "uni0787",
+      "first_x": 305,
+      "advance": 553,
+      "spacing_delta": 6,
+      "start": [
+        419,
+        340
+      ],
+      "end": [
+        311,
+        346
+      ],
+      "centerline": [
+        [
+          419,
+          340
+        ],
+        [
+          381.66871952905944,
+          318.0369515230701
+        ],
+        [
+          345.93497562324757,
+          324.8295612184561
+        ],
+        [
+          311,
+          346
+        ]
+      ],
+      "chord_length": 108.167,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 24,
+      "quadratic_offcurve_points": 11
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni0787.hand",
+      "original_receiver": "uni0787.hand",
+      "second_anchor_source": "uni0787.hand",
+      "first_x": 305,
+      "advance": 553,
+      "spacing_delta": 6,
+      "start": [
+        419,
+        340
+      ],
+      "end": [
+        300,
+        331
+      ],
+      "centerline": [
+        [
+          419,
+          340
+        ],
+        [
+          381.14329034658886,
+          313.06834615806576
+        ],
+        [
+          341.1146322772711,
+          314.8546769264526
+        ],
+        [
+          300,
+          331
+        ]
+      ],
+      "chord_length": 119.34,
+      "neck": 30,
+      "end_widths": [
+        40,
+        38
+      ],
+      "bend_control": 24,
+      "quadratic_offcurve_points": 11
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni078E",
+      "original_receiver": "uni078E",
+      "second_anchor_source": "uni078E",
+      "first_x": 300,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        401,
+        381
+      ],
+      "end": [
+        276,
+        372
+      ],
+      "centerline": [
+        [
+          401,
+          381
+        ],
+        [
+          361.3441280905968,
+          350.0722950380064
+        ],
+        [
+          319.2753024724775,
+          352.6578360304051
+        ],
+        [
+          276,
+          372
+        ]
+      ],
+      "chord_length": 125.324,
+      "neck": 30,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 28,
+      "quadratic_offcurve_points": 11
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni078E.hand",
+      "original_receiver": "uni078E.hand",
+      "second_anchor_source": "uni078E.hand",
+      "first_x": 300,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        401,
+        381
+      ],
+      "end": [
+        266,
+        366
+      ],
+      "centerline": [
+        [
+          401,
+          381
+        ],
+        [
+          359.0920827300957,
+          348.1712554291387
+        ],
+        [
+          313.47366618407654,
+          348.73700434331096
+        ],
+        [
+          266,
+          366
+        ]
+      ],
+      "chord_length": 135.831,
+      "neck": 30,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 28,
+      "quadratic_offcurve_points": 11
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni078E",
+      "original_receiver": "uni078E",
+      "second_anchor_source": "uni078E",
+      "first_x": 300,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        414,
+        340
+      ],
+      "end": [
+        276,
+        372
+      ],
+      "centerline": [
+        [
+          414,
+          340
+        ],
+        [
+          361.675066503488,
+          323.3903909629585
+        ],
+        [
+          316.94005320279035,
+          339.5123127703668
+        ],
+        [
+          276,
+          372
+        ]
+      ],
+      "chord_length": 141.662,
+      "neck": 30,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 28,
+      "quadratic_offcurve_points": 12
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni078E.hand",
+      "original_receiver": "uni078E.hand",
+      "second_anchor_source": "uni078E.hand",
+      "first_x": 300,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        414,
+        340
+      ],
+      "end": [
+        266,
+        366
+      ],
+      "centerline": [
+        [
+          414,
+          340
+        ],
+        [
+          359.82193854104804,
+          321.08898349006824
+        ],
+        [
+          311.4575508328384,
+          335.27118679205455
+        ],
+        [
+          266,
+          366
+        ]
+      ],
+      "chord_length": 150.266,
+      "neck": 30,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 28,
+      "quadratic_offcurve_points": 12
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni0780",
+      "original_receiver": "uni0780",
+      "second_anchor_source": "uni0780",
+      "first_x": 280,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        381,
+        381
+      ],
+      "end": [
+        277,
+        333
+      ],
+      "centerline": [
+        [
+          381,
+          381
+        ],
+        [
+          353.87638052764476,
+          348.65673107899187
+        ],
+        [
+          317.70110442211586,
+          335.92538486319347
+        ],
+        [
+          277,
+          333
+        ]
+      ],
+      "chord_length": 114.543,
+      "neck": 34,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 18,
+      "quadratic_offcurve_points": 9
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni0780.hand",
+      "original_receiver": "uni0780.hand",
+      "second_anchor_source": "uni0780.hand",
+      "first_x": 280,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        381,
+        381
+      ],
+      "end": [
+        255,
+        341
+      ],
+      "centerline": [
+        [
+          381,
+          381
+        ],
+        [
+          344.4464243836831,
+          350.5104298580649
+        ],
+        [
+          301.3571395069465,
+          340.6083438864519
+        ],
+        [
+          255,
+          341
+        ]
+      ],
+      "chord_length": 132.197,
+      "neck": 34,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 18,
+      "quadratic_offcurve_points": 11
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni0780",
+      "original_receiver": "uni0780",
+      "second_anchor_source": "uni0780",
+      "first_x": 280,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        394,
+        340
+      ],
+      "end": [
+        277,
+        333
+      ],
+      "centerline": [
+        [
+          394,
+          340
+        ],
+        [
+          356.0750008040841,
+          319.698796084118
+        ],
+        [
+          316.8600006432673,
+          320.95903686729434
+        ],
+        [
+          277,
+          333
+        ]
+      ],
+      "chord_length": 117.209,
+      "neck": 34,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 18,
+      "quadratic_offcurve_points": 9
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni0780.hand",
+      "original_receiver": "uni0780.hand",
+      "second_anchor_source": "uni0780.hand",
+      "first_x": 280,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        394,
+        340
+      ],
+      "end": [
+        255,
+        341
+      ],
+      "centerline": [
+        [
+          394,
+          340
+        ],
+        [
+          347.5371736148416,
+          322.333799129651
+        ],
+        [
+          301.2297388918733,
+          326.2670393037208
+        ],
+        [
+          255,
+          341
+        ]
+      ],
+      "chord_length": 139.004,
+      "neck": 34,
+      "end_widths": [
+        40,
+        36
+      ],
+      "bend_control": 18,
+      "quadratic_offcurve_points": 11
+    }
+  ],
+  "default_routes": {
+    "regular": "ss04 optional; default off",
+    "joined": "same guarded lookups via calt and liga; default on"
+  },
+  "notes": [
+    "All original base-letter and fili outlines are preserved.",
+    "Spacing and component-specific anchors change only inside selected ligatures.",
+    "Normal Noonu replaces the wide Noonu.hand receiving form only within these ligatures.",
+    "The receiver retains its original fili anchors to preserve neighbouring mark clearance.",
+    "Existing control, whitespace and unsupported-pair guards are retained.",
+    "Select regular Akuru Luma 071 for an explicit no-joining profile.",
+    "There are sixteen input-form combinations and fourteen distinct drawings after the Noonu normalization.",
+    "Turning off ss04 alone does not disable the Joined family's default calt/liga routes.",
+    "Turning off both calt and liga disables default joins; ss04 remains an explicit option.",
+    "Completion, proofing, focus and tabular figures remain optional.",
+    "These are designed ligatures, not authenticated pen-motion or traditional joining rules.",
+    "All behavior remains visual; the font never rewrites stored Unicode."
+  ]
+}

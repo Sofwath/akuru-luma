@@ -1,0 +1,1169 @@
+{
+  "pass": true,
+  "font_sha256": {
+    "AkuruLuma071-Regular.ttf": "8076d96c9afdae0a4aa9ac8a1c9f89aa8cf101177cf4ec0a484804e7a0cc0eb7",
+    "AkuruLuma071Joined-Regular.ttf": "adb5c3a3e4306fc7aea1bbd23be2255bc15275b12c6276f418376a75631c6229"
+  },
+  "source_design_sha256": "9313b37a5ee1bc0120f9afc6cba4c13c62a921424ec5fdbe50defc6d49f99b8f",
+  "final_font_geometry_matches_reviewed_candidate": {
+    "AkuruLuma071-Regular.ttf": {
+      "glyf": true,
+      "hmtx": true,
+      "GPOS": true,
+      "GDEF": true
+    },
+    "AkuruLuma071Joined-Regular.ttf": {
+      "glyf": true,
+      "hmtx": true,
+      "GPOS": true,
+      "GDEF": true
+    }
+  },
+  "final_noonu_review": {
+    "old_sha256": "f0a1ceaa0040f1e35022ac8e3547f995d7664bcf4b7407fefb4b65d8c6cc68c6",
+    "new_sha256": "7e78e88a43a785d400fbbe6bb49b33fdb501750c22b969acda9bb4b7e4ca7e1f",
+    "internal_texts": 242,
+    "outer_texts": 207636,
+    "comparisons": 1038906,
+    "seconds": 55.44369843599998,
+    "unique_geometry_counts": [
+      35533,
+      36919
+    ],
+    "unique_new_collisions": 0,
+    "unique_resolved_collisions": 26,
+    "groups": {
+      "internal/mark_mark/0x782": {
+        "comparisons": 242,
+        "old_overlap": 111,
+        "new_overlap": 97,
+        "resolved_collisions": 14,
+        "increased_overlap": 13
+      },
+      "internal/mark_body/0x782": {
+        "comparisons": 484
+      },
+      "outer_before/outer_mark_ligature/0x782": {
+        "comparisons": 103818,
+        "old_overlap": 1936,
+        "new_overlap": 1936,
+        "increased_overlap": 480
+      },
+      "outer_before/outer_mark_mark/0x782": {
+        "comparisons": 207636,
+        "old_overlap": 18693,
+        "new_overlap": 18570,
+        "resolved_collisions": 123
+      },
+      "outer_before/internal_mark_outer_body/0x782": {
+        "comparisons": 207636
+      },
+      "outer_after/outer_mark_ligature/0x782": {
+        "comparisons": 103818
+      },
+      "outer_after/outer_mark_mark/0x782": {
+        "comparisons": 207636,
+        "old_overlap": 3377,
+        "new_overlap": 3377
+      },
+      "outer_after/internal_mark_outer_body/0x782": {
+        "comparisons": 207636
+      }
+    },
+    "examples": {
+      "resolved": [
+        [
+          "internal",
+          "mark_mark",
+          "މަނާ",
+          1,
+          334,
+          0,
+          [
+            "uni07A7",
+            "uni07A6",
+            206,
+            23
+          ],
+          [
+            "uni07A7",
+            "uni07A6",
+            216,
+            23
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މާނަ",
+          0,
+          132,
+          0,
+          [
+            "uni07A6",
+            "uni07A7",
+            260,
+            -9
+          ],
+          [
+            "uni07A6",
+            "uni07A7",
+            270,
+            -9
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މާނު",
+          0,
+          17,
+          0,
+          [
+            "uni07AA",
+            "uni07A7",
+            222,
+            -24
+          ],
+          [
+            "uni07AA",
+            "uni07A7",
+            232,
+            -24
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މުނަ",
+          1,
+          16,
+          0,
+          [
+            "uni07A6",
+            "uni07AA",
+            242,
+            1
+          ],
+          [
+            "uni07A6",
+            "uni07AA",
+            252,
+            1
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މުނާ",
+          1,
+          9,
+          0,
+          [
+            "uni07A7",
+            "uni07AA",
+            244,
+            38
+          ],
+          [
+            "uni07A7",
+            "uni07AA",
+            254,
+            38
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޭނޯ",
+          1,
+          27,
+          0,
+          [
+            "uni07AF",
+            "uni07AD",
+            302,
+            13
+          ],
+          [
+            "uni07AF",
+            "uni07AD",
+            312,
+            13
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޮނަ",
+          1,
+          36,
+          0,
+          [
+            "uni07A6",
+            "uni07AE",
+            196,
+            -49
+          ],
+          [
+            "uni07A6",
+            "uni07AE",
+            206,
+            -49
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޮނާ",
+          0,
+          83,
+          0,
+          [
+            "uni07A7",
+            "uni07AE",
+            256,
+            30
+          ],
+          [
+            "uni07A7",
+            "uni07AE",
+            266,
+            30
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޮނޭ",
+          0,
+          15,
+          0,
+          [
+            "uni07AD",
+            "uni07AE",
+            254,
+            -47
+          ],
+          [
+            "uni07AD",
+            "uni07AE",
+            264,
+            -47
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޮން",
+          1,
+          194,
+          0,
+          [
+            "uni07B0",
+            "uni07AE",
+            148,
+            -67
+          ],
+          [
+            "uni07B0",
+            "uni07AE",
+            158,
+            -67
+          ]
+        ]
+      ],
+      "increased": [
+        [
+          "internal",
+          "mark_mark",
+          "މޫނޫ",
+          0,
+          5755,
+          5819,
+          [
+            "uni07AB",
+            "uni07AB",
+            262,
+            28
+          ],
+          [
+            "uni07AB",
+            "uni07AB",
+            272,
+            28
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޫނޫ",
+          1,
+          4512,
+          5185,
+          [
+            "uni07AB",
+            "uni07AB",
+            204,
+            -14
+          ],
+          [
+            "uni07AB",
+            "uni07AB",
+            214,
+            -14
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޫނޭ",
+          0,
+          7516,
+          7670,
+          [
+            "uni07AD",
+            "uni07AB",
+            146,
+            -52
+          ],
+          [
+            "uni07AD",
+            "uni07AB",
+            156,
+            -52
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޫނޭ",
+          1,
+          10161,
+          10332,
+          [
+            "uni07AD",
+            "uni07AB",
+            88,
+            -94
+          ],
+          [
+            "uni07AD",
+            "uni07AB",
+            98,
+            -94
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޭނޫ",
+          1,
+          12993,
+          13324,
+          [
+            "uni07AB",
+            "uni07AD",
+            320,
+            66
+          ],
+          [
+            "uni07AB",
+            "uni07AD",
+            330,
+            66
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނަ",
+          0,
+          8693,
+          8873,
+          [
+            "uni07A6",
+            "uni07AF",
+            164,
+            41
+          ],
+          [
+            "uni07A6",
+            "uni07AF",
+            174,
+            41
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނަ",
+          1,
+          8966,
+          9528,
+          [
+            "uni07A6",
+            "uni07AF",
+            106,
+            -1
+          ],
+          [
+            "uni07A6",
+            "uni07AF",
+            116,
+            -1
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނޫ",
+          0,
+          538,
+          966,
+          [
+            "uni07AB",
+            "uni07AF",
+            280,
+            81
+          ],
+          [
+            "uni07AB",
+            "uni07AF",
+            290,
+            81
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނޫ",
+          1,
+          5710,
+          5788,
+          [
+            "uni07AB",
+            "uni07AF",
+            222,
+            39
+          ],
+          [
+            "uni07AB",
+            "uni07AF",
+            232,
+            39
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނޭ",
+          1,
+          9505,
+          10614,
+          [
+            "uni07AD",
+            "uni07AF",
+            106,
+            -41
+          ],
+          [
+            "uni07AD",
+            "uni07AF",
+            116,
+            -41
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނޮ",
+          0,
+          13659,
+          13766,
+          [
+            "uni07AE",
+            "uni07AF",
+            172,
+            76
+          ],
+          [
+            "uni07AE",
+            "uni07AF",
+            182,
+            76
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނޮ",
+          1,
+          11348,
+          11756,
+          [
+            "uni07AE",
+            "uni07AF",
+            114,
+            34
+          ],
+          [
+            "uni07AE",
+            "uni07AF",
+            124,
+            34
+          ]
+        ],
+        [
+          "internal",
+          "mark_mark",
+          "މޯނޯ",
+          1,
+          17821,
+          18629,
+          [
+            "uni07AF",
+            "uni07AF",
+            204,
+            -14
+          ],
+          [
+            "uni07AF",
+            "uni07AF",
+            214,
+            -14
+          ]
+        ],
+        [
+          "outer_before",
+          "outer_mark_ligature",
+          "ޑަމަނަ",
+          1,
+          2526,
+          2527,
+          [
+            "uni07A6",
+            "conn.lig.0789_0782.01f",
+            -625,
+            -350
+          ],
+          [
+            "uni07A6",
+            "conn.lig.0789_0782.01f",
+            -635,
+            -350
+          ]
+        ],
+        [
+          "outer_before",
+          "outer_mark_ligature",
+          "ޑާމަނަ",
+          1,
+          723,
+          725,
+          [
+            "uni07A7",
+            "conn.lig.0789_0782.01f",
+            -623,
+            -313
+          ],
+          [
+            "uni07A7",
+            "conn.lig.0789_0782.01f",
+            -633,
+            -313
+          ]
+        ],
+        [
+          "outer_before",
+          "outer_mark_ligature",
+          "ޑޫމަނަ",
+          1,
+          6296,
+          6298,
+          [
+            "uni07AB",
+            "conn.lig.0789_0782.01f",
+            -509,
+            -310
+          ],
+          [
+            "uni07AB",
+            "conn.lig.0789_0782.01f",
+            -519,
+            -310
+          ]
+        ],
+        [
+          "outer_before",
+          "outer_mark_ligature",
+          "ޑަމަނާ",
+          1,
+          2526,
+          2527,
+          [
+            "uni07A6",
+            "conn.lig.0789_0782.01f",
+            -625,
+            -350
+          ],
+          [
+            "uni07A6",
+            "conn.lig.0789_0782.01f",
+            -635,
+            -350
+          ]
+        ],
+        [
+          "outer_before",
+          "outer_mark_ligature",
+          "ޑާމަނާ",
+          1,
+          723,
+          725,
+          [
+            "uni07A7",
+            "conn.lig.0789_0782.01f",
+            -623,
+            -313
+          ],
+          [
+            "uni07A7",
+            "conn.lig.0789_0782.01f",
+            -633,
+            -313
+          ]
+        ],
+        [
+          "outer_before",
+          "outer_mark_ligature",
+          "ޑޫމަނާ",
+          1,
+          6296,
+          6298,
+          [
+            "uni07AB",
+            "conn.lig.0789_0782.01f",
+            -509,
+            -310
+          ],
+          [
+            "uni07AB",
+            "conn.lig.0789_0782.01f",
+            -519,
+            -310
+          ]
+        ],
+        [
+          "outer_before",
+          "outer_mark_ligature",
+          "ޑަމަނި",
+          1,
+          2526,
+          2527,
+          [
+            "uni07A6",
+            "conn.lig.0789_0782.01f",
+            -625,
+            -350
+          ],
+          [
+            "uni07A6",
+            "conn.lig.0789_0782.01f",
+            -635,
+            -350
+          ]
+        ]
+      ]
+    },
+    "unique_regression_examples": [],
+    "in_memory_designs": {
+      "0789_0782": {
+        "label": "Meemu-Noonu",
+        "delta": [
+          10,
+          0
+        ],
+        "bend": 22,
+        "neck": 30,
+        "ends": [
+          40,
+          38
+        ],
+        "receiver_normal": true,
+        "end": [
+          [
+            444,
+            365
+          ],
+          [
+            444,
+            365
+          ]
+        ]
+      },
+      "0789_0787": {
+        "label": "Meemu-Alifu",
+        "delta": [
+          34,
+          6
+        ],
+        "bend": 24,
+        "neck": 30,
+        "ends": [
+          40,
+          38
+        ],
+        "receiver_normal": false,
+        "end": [
+          [
+            311,
+            346
+          ],
+          [
+            300,
+            331
+          ]
+        ]
+      },
+      "0789_078E": {
+        "label": "Meemu-Gaafu",
+        "delta": [
+          0,
+          0
+        ],
+        "bend": 28,
+        "neck": 30,
+        "ends": [
+          40,
+          36
+        ],
+        "receiver_normal": false,
+        "end": [
+          [
+            276,
+            372
+          ],
+          [
+            266,
+            366
+          ]
+        ]
+      },
+      "0789_0780": {
+        "label": "Meemu-Haa",
+        "delta": [
+          0,
+          0
+        ],
+        "bend": 18,
+        "neck": 34,
+        "ends": [
+          40,
+          36
+        ],
+        "receiver_normal": false,
+        "end": [
+          [
+            277,
+            333
+          ],
+          [
+            255,
+            341
+          ]
+        ]
+      }
+    },
+    "minimum_positive_bbox_gap": {
+      "(('internal', 'mark_body'), 'old')": [
+        14.0,
+        "މަނޫ",
+        0,
+        [
+          "uni07AB",
+          "conn.lig.0789_0782.00f",
+          -70,
+          -440
+        ]
+      ],
+      "(('internal', 'mark_body'), 'new')": [
+        14.0,
+        "މަނޫ",
+        0,
+        [
+          "uni07AB",
+          "conn.lig.0789_0782.00f",
+          -70,
+          -440
+        ]
+      ],
+      "(('internal', 'mark_mark'), 'old')": [
+        1.0,
+        "މެނަ",
+        0,
+        [
+          "uni07A6",
+          "uni07AC",
+          334,
+          28
+        ]
+      ],
+      "(('internal', 'mark_mark'), 'new')": [
+        2.0,
+        "މްނެ",
+        1,
+        [
+          "uni07AC",
+          "uni07B0",
+          190,
+          4
+        ]
+      ],
+      "(('outer_before', 'outer_mark_ligature'), 'old')": [
+        3.0,
+        "އޫމަނަ",
+        0,
+        [
+          "uni07AB",
+          "conn.lig.0789_0782.00f",
+          -626,
+          -429
+        ]
+      ],
+      "(('outer_before', 'outer_mark_ligature'), 'new')": [
+        3.0,
+        "އޫމަނަ",
+        0,
+        [
+          "uni07AB",
+          "conn.lig.0789_0782.00f",
+          -636,
+          -429
+        ]
+      ],
+      "(('outer_before', 'outer_mark_mark'), 'old')": [
+        1.0,
+        "ނޫމިނޫ",
+        1,
+        [
+          "uni07AB",
+          "uni07AB",
+          566,
+          -42
+        ]
+      ],
+      "(('outer_before', 'outer_mark_mark'), 'new')": [
+        1.0,
+        "އޫމަނޫ",
+        0,
+        [
+          "uni07AB",
+          "uni07AB",
+          566,
+          -11
+        ]
+      ],
+      "(('outer_before', 'internal_mark_outer_body'), 'old')": [
+        1.0,
+        "ޕަމޫނަ",
+        1,
+        [
+          "uni07AB",
+          "uni0795",
+          311,
+          -425
+        ]
+      ],
+      "(('outer_before', 'internal_mark_outer_body'), 'new')": [
+        1.0,
+        "ޕަމޫނަ",
+        1,
+        [
+          "uni07AB",
+          "uni0795",
+          311,
+          -425
+        ]
+      ],
+      "(('outer_after', 'outer_mark_ligature'), 'old')": [
+        1.0,
+        "މަނަރޫ",
+        0,
+        [
+          "uni07AB",
+          "conn.lig.0789_0782.00f",
+          352,
+          -427
+        ]
+      ],
+      "(('outer_after', 'outer_mark_ligature'), 'new')": [
+        1.0,
+        "މަނަރޫ",
+        0,
+        [
+          "uni07AB",
+          "conn.lig.0789_0782.00f",
+          352,
+          -427
+        ]
+      ],
+      "(('outer_after', 'outer_mark_mark'), 'old')": [
+        1.0,
+        "މަނަށޯ",
+        1,
+        [
+          "uni07A6",
+          "uni07AF",
+          -529,
+          -18
+        ]
+      ],
+      "(('outer_after', 'outer_mark_mark'), 'new')": [
+        1.0,
+        "މަނަށޯ",
+        1,
+        [
+          "uni07A6",
+          "uni07AF",
+          -529,
+          -18
+        ]
+      ],
+      "(('outer_after', 'internal_mark_outer_body'), 'old')": [
+        1.0,
+        "މަނިޓަ",
+        0,
+        [
+          "uni07A8",
+          "uni0793",
+          -445,
+          -73
+        ]
+      ],
+      "(('outer_after', 'internal_mark_outer_body'), 'new')": [
+        1.0,
+        "މަނިޓަ",
+        0,
+        [
+          "uni07A8",
+          "uni0793",
+          -445,
+          -73
+        ]
+      ]
+    },
+    "maximum_raster_overlap": {
+      "(('internal', 'mark_mark'), 'old')": [
+        18867,
+        "މޯނޯ",
+        0,
+        [
+          "uni07AF",
+          "uni07AF",
+          262,
+          28
+        ]
+      ],
+      "(('internal', 'mark_mark'), 'new')": [
+        18629,
+        "މޯނޯ",
+        1,
+        [
+          "uni07AF",
+          "uni07AF",
+          214,
+          -14
+        ]
+      ],
+      "(('outer_before', 'outer_mark_mark'), 'old')": [
+        23657,
+        "ޒޫމޫނަ",
+        1,
+        [
+          "uni07AB",
+          "uni07AB",
+          308,
+          -33
+        ]
+      ],
+      "(('outer_before', 'outer_mark_mark'), 'new')": [
+        23657,
+        "ޒޫމޫނަ",
+        1,
+        [
+          "uni07AB",
+          "uni07AB",
+          308,
+          -33
+        ]
+      ],
+      "(('outer_before', 'outer_mark_ligature'), 'old')": [
+        7117,
+        "ޑޯމަނަ",
+        1,
+        [
+          "uni07AF",
+          "conn.lig.0789_0782.01f",
+          -527,
+          -363
+        ]
+      ],
+      "(('outer_before', 'outer_mark_ligature'), 'new')": [
+        6880,
+        "ޑޯމަނަ",
+        0,
+        [
+          "uni07AF",
+          "conn.lig.0789_0782.00f",
+          -537,
+          -363
+        ]
+      ],
+      "(('outer_after', 'outer_mark_mark'), 'old')": [
+        15996,
+        "މަނޫވޫ",
+        0,
+        [
+          "uni07AB",
+          "uni07AB",
+          -357,
+          10
+        ]
+      ],
+      "(('outer_after', 'outer_mark_mark'), 'new')": [
+        15996,
+        "މަނޫވޫ",
+        0,
+        [
+          "uni07AB",
+          "uni07AB",
+          -357,
+          10
+        ]
+      ]
+    },
+    "method": "HarfBuzz actual positioned glyphs, 1000-unit scale; conservative bounding-box disjointness or separate outlined alpha masks at 1000 ppem and alpha>=128 for bbox-overlap cases. Fully marked pairs only, exactly one fili on each base. calt 0 and 1; old/new ss04 1, default kern. No native Pages claim.",
+    "source_design_sha256": "9313b37a5ee1bc0120f9afc6cba4c13c62a921424ec5fdbe50defc6d49f99b8f",
+    "candidate_note": "In-memory refine of the pinned 0.700 TTF using current design.py; this hash is not an installable 0.710 release hash."
+  },
+  "other_three_pairs_review": {
+    "groups": {
+      "internal/mark_mark/0x787": {
+        "comparisons": 242,
+        "old_overlap": 106,
+        "new_overlap": 74,
+        "resolved_collisions": 32,
+        "increased_overlap": 10
+      },
+      "internal/mark_body/0x787": {
+        "comparisons": 484
+      },
+      "internal/mark_mark/0x78e": {
+        "comparisons": 242,
+        "old_overlap": 75,
+        "new_overlap": 75
+      },
+      "internal/mark_body/0x78e": {
+        "comparisons": 484
+      },
+      "internal/mark_mark/0x780": {
+        "comparisons": 242,
+        "old_overlap": 102,
+        "new_overlap": 102
+      },
+      "internal/mark_body/0x780": {
+        "comparisons": 484
+      },
+      "outer_before/outer_mark_ligature/0x787": {
+        "comparisons": 103818,
+        "old_overlap": 1936,
+        "new_overlap": 1936
+      },
+      "outer_before/outer_mark_mark/0x787": {
+        "comparisons": 207636,
+        "old_overlap": 18642,
+        "new_overlap": 18392,
+        "resolved_collisions": 250
+      },
+      "outer_before/internal_mark_outer_body/0x787": {
+        "comparisons": 207636
+      },
+      "outer_before/outer_mark_ligature/0x78e": {
+        "comparisons": 103818,
+        "old_overlap": 1936,
+        "new_overlap": 1936
+      },
+      "outer_before/outer_mark_mark/0x78e": {
+        "comparisons": 207636,
+        "old_overlap": 18392,
+        "new_overlap": 18392
+      },
+      "outer_before/internal_mark_outer_body/0x78e": {
+        "comparisons": 207636
+      },
+      "outer_before/outer_mark_ligature/0x780": {
+        "comparisons": 103818,
+        "old_overlap": 1936,
+        "new_overlap": 1936
+      },
+      "outer_before/outer_mark_mark/0x780": {
+        "comparisons": 207636,
+        "old_overlap": 18572,
+        "new_overlap": 18572
+      },
+      "outer_before/internal_mark_outer_body/0x780": {
+        "comparisons": 207636
+      },
+      "outer_after/outer_mark_ligature/0x787": {
+        "comparisons": 103818
+      },
+      "outer_after/outer_mark_mark/0x787": {
+        "comparisons": 207636,
+        "old_overlap": 19345,
+        "new_overlap": 19261,
+        "resolved_collisions": 84
+      },
+      "outer_after/internal_mark_outer_body/0x787": {
+        "comparisons": 207636,
+        "old_overlap": 3146,
+        "new_overlap": 3146
+      },
+      "outer_after/outer_mark_ligature/0x78e": {
+        "comparisons": 103818
+      },
+      "outer_after/outer_mark_mark/0x78e": {
+        "comparisons": 207636,
+        "old_overlap": 25960,
+        "new_overlap": 25960
+      },
+      "outer_after/internal_mark_outer_body/0x78e": {
+        "comparisons": 207636,
+        "old_overlap": 1936,
+        "new_overlap": 1936
+      },
+      "outer_after/outer_mark_ligature/0x780": {
+        "comparisons": 103818
+      },
+      "outer_after/outer_mark_mark/0x780": {
+        "comparisons": 207636,
+        "old_overlap": 23347,
+        "new_overlap": 23347
+      },
+      "outer_after/internal_mark_outer_body/0x780": {
+        "comparisons": 207636,
+        "old_overlap": 5687,
+        "new_overlap": 5687
+      }
+    },
+    "outer_texts": 622908,
+    "internal_texts": 726,
+    "source_report_sha256": "8a892e25d880ff46c74bbe941949a256f3ba26d9df9ee6cc6994a126523deafe",
+    "scope": "The zero-delta full sweep covered all four pairs; these retained groups exclude Noonu, which was rerun after anchor preservation. The Noonu-only anchor correction leaves these three pairs unchanged."
+  },
+  "limitations": [
+    "No new collisions relative to v0.700 in the specified sweep. Existing source-font overlaps remain.",
+    "Reviews use HarfBuzz and exact outline masks, not native Pages.",
+    "The reviewed in-memory font hash differs from release identity metadata; exact glyf, hmtx, GPOS and GDEF bytes were compared against both final installable TTFs here."
+  ]
+}

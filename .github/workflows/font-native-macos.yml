@@ -8,6 +8,7 @@ on:
       - 'feature/**'
     paths:
       - 'fonts/0.7/**'
+      - 'fonts/0.7.1/**'
       - 'source/**'
       - 'tools/**'
       - 'validation/native_coretext_v07.swift'
@@ -15,6 +16,7 @@ on:
   pull_request:
     paths:
       - 'fonts/0.7/**'
+      - 'fonts/0.7.1/**'
       - 'source/**'
       - 'tools/**'
       - 'validation/native_coretext_v07.swift'
@@ -49,6 +51,8 @@ jobs:
           "$RUNNER_TEMP/akuru-luma-coretext" \
             --normal-font fonts/0.7/AkuruLuma07-Regular.ttf \
             --careful-font fonts/0.7/AkuruLuma07Careful-Regular.ttf \
+            --joined-font fonts/0.7.1/AkuruLuma071Joined-Regular.ttf \
+            --joined-reference-font fonts/0.7.1/AkuruLuma071-Regular.ttf \
             --output-dir build/native-coretext-v07
 
       - name: Summarize the scope and result
@@ -73,8 +77,12 @@ jobs:
                   f"Result: **{'PASS' if data['passed'] else 'FAIL'}**",
                   f"Assertions: {data['assertion_count']}; failed: {data['failed_assertion_count']}.",
                   f"Runner: {data['operating_system']} ({data['architecture']}).",
+                  f"Joined profile tested with untouched defaults: **{data.get('joined_profile_tested', False)}**.",
                   '',
               ]
+              for role, font in data.get('fonts', {}).items():
+                  lines.append(f"- {role}: `{font['postscript_name']}`, {font['version']}; SHA-256 `{font['file_sha256']}`.")
+              lines.append('')
               for check in data['assertions']:
                   if not check['passed']:
                       lines.append(f"- `{check['name']}`: {check['detail']}")

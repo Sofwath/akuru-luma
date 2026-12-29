@@ -1,88 +1,78 @@
-# Akuru Luma · 0.6 research prototype
+# Akuru Luma · handwritten Thaana
 
-A handwritten Unicode Thaana font for Dhivehi, developed from Chopey's reference image. The latest build is **Fili Manuscript Research 06**, version **0.600**. It can be installed beside the earlier **Fili Manuscript** 0.5 font.
+**Akuru joining is the focus of this update.** Version 0.710 refines four selected pair designs and adds a **Joined** family that requests its connections by default. Install the font, select it in your writing application, and type. The rules live inside the TTF; no helper app, extension or network service is required.
 
-The font contains OpenType rules for contextual letter forms, fili positioning and selected spacing adjustments. Optional fili suggestions and proofing hints also live inside the font. They work through a compatible application's text renderer and affect appearance; they do not change the saved Unicode text or provide general spelling and grammar correction.
+An application must apply OpenType shaping. **Apple Pages GUI remains unverified.** Browser and Core Text checks are separate from testing Pages itself. This is a research build with four experimental designs, not a universal Thaana joining system.
 
-**This is a research prototype.** The four connected pair designs remain optional experiments. This revision does not establish new traditional joining rules, certify every application or claim native-reader accuracy.
+## Download and use
 
-## Download the latest font
+- **[AkuruLuma071Joined-Regular.ttf](fonts/0.7.1/AkuruLuma071Joined-Regular.ttf)** — select **Akuru Luma 071 Joined**. Connections are requested by default.
+- [AkuruLuma071-Regular.ttf](fonts/0.7.1/AkuruLuma071-Regular.ttf) — select **Akuru Luma 071** for separate forms; optional `ss04` enables the refined joins.
+- [Akuru-Luma-071-Pages-Test.rtf](examples/smart-font/Akuru-Luma-071-Pages-Test.rtf) — install both fonts, then open this editable comparison in Pages. It is a test fixture, not evidence of a passing Pages test.
+- [Akuru-Luma-071-Joining.png](examples/smart-font/Akuru-Luma-071-Joining.png) — actual-font comparison of separate forms, previous joins and refined joins.
+- [Akuru-Luma-071-Joining-Tester.html](examples/smart-font/Akuru-Luma-071-Joining-Tester.html) — optional offline comparison with the exact webfonts embedded. Download and open in a browser. This page is not required to use the font.
 
-- [Installable TTF — Fili Manuscript Research 06](FiliManuscriptResearch06-Regular.ttf)
-- [Matching WOFF2 webfont](FiliManuscriptResearch06-Regular.woff2)
-- [Smart-feature tester](examples/smart-font/Akuru-Luma-06-Smart-Font-Tester.html) — download the HTML and open it locally in Safari or Chrome; the current font is embedded.
-- [Updated one-page news specimen](research/0.6/output/akuru-luma-v06/Akuru-Luma-06-Mihaaru-Page.png)
-- [Interactive 0.5 / 0.6 comparison](research/0.6/output/akuru-luma-v06/Akuru-Luma-06-Comparison.html) — download the HTML and open it locally; both fonts are embedded.
-- [Nine-page handwriting study](research/0.6/output/akuru-luma-v06/Akuru-Luma-06-Handwriting-Study.pdf)
-- [Exact supported contexts and validation notes](research/0.6/work/prototype_v06/README.md)
+On a Mac, install the TTF through Font Book, reopen your writing application if necessary, select the new family and try:
 
-The TTF's SHA-256 is `e239306a8db5054df1d015720f96d3658ff47b293da0be8232dffa01953606c9`.
-
-For a visible smart-feature check, open the downloaded tester, select **Missing final fili**, and switch **Careful** on and off. The two panes retain identical input text; only OpenType rendering changes. Supported examples and limitations are described in the [tester guide](examples/smart-font/README.md).
-
-## Latest news-page preview
-
-This page uses the same five-paragraph original Dhivehi summary based on [Mihaaru report 164188](https://mihaaru.com/news/164188). It is not the full article or a verbatim reproduction. Contextual forms and spacing are enabled, along with the optional experimental joining feature. The image is 2480 × 3508 pixels at 300 DPI.
-
-![Akuru Luma 0.6 news summary with experimental joining enabled](research/0.6/output/akuru-luma-v06/Akuru-Luma-06-Mihaaru-Page.png)
-
-## What changed in 0.6
-
-The revision improves the fit of existing forms in a narrow, documented set of letter-and-fili contexts:
-
-- Raa before Alifu in the supported photographed-passage sequence.
-- Meemu before Alifu in the supported word-initial sequence.
-- Noonu after Meemu in the supported word-ending and continuation sequences.
-- Small spacing adjustments in the qualified Meemu–Noonu and Meemu–Alifu cases.
-
-No glyph outlines were added or redrawn. Other valid combinations retain the earlier behavior. The four existing Meemu-leading pair designs are unchanged and remain off by default. Their authenticity as traditional joins has not been established.
-
-[Before / after font image](research/0.6/output/akuru-luma-v06/Akuru-Luma-06-Font-Comparison.png) · [Joining off / on image](research/0.6/output/akuru-luma-v06/Akuru-Luma-06-Optional-Joins.png) · [Handwriting contact evidence](research/0.6/output/akuru-luma-v06/Akuru-Luma-Handwriting-Evidence.png)
-
-## Smart features
-
-| Feature | Behavior | Setting |
-| --- | --- | --- |
-| `calt` | Contextual handwriting forms and the bounded 0.6 form-selection rules | Normally enabled |
-| `kern` | Selected contextual spacing adjustments | Normally enabled |
-| `mark`, `mkmk` | Fili attachment and mark positioning | Applied by supporting renderers |
-| `ss01` | Careful visual missing-fili and selected-context suggestions | Optional, initially off |
-| `ss02` | Broader visual suggestions, including supported bare words | Optional, initially off |
-| `ss03` | Hints for certain orphan or consecutive fili | Optional, initially off |
-| `ss04` | Four experimental Meemu-leading connected pair styles | Optional, initially off |
-
-Choose either `ss01` or `ss02`. A writing or design application must expose and support the optional features to use them. No companion app or network request is needed for the font features. Copying and searching still use the original text. The earlier optional editor handles reviewed changes to actual stored spelling; it is separate from these rendering rules.
-
-## Validation and remaining work
-
-The reports identify the exact TTF hash above:
-
-- Focused shaping, boundaries, geometry and preservation: **38,645 passed, 0 failed**.
-- Preserved smart-rule regression: **103,979 passed, 0 failed**.
-
-These are engineering checks within the documented scope. They do not establish language accuracy, handwriting authenticity or interoperability across all applications. Broader authentic joining, native-reader review, five provisional rare-letter forms and everyday app testing remain open work.
-
-## Rebuild the research font
-
-The `research/0.6/` directory preserves the standalone bundle layout, including its pinned 0.5 input font and required validation data. From the repository root:
-
-```sh
-python prepare_sources.py
-cd research/0.6
-python -m pip install -r work/research_v06/requirements-research.txt
-python work/prototype_v06/build_prototype.py --source-font handwriting_v05/FiliManuscript-Regular.ttf --output-dir work/prototype_v06
-python work/prototype_v06/validate_prototype.py
-python work/prototype_v06/check_smart_regression.py
+```text
+މަންޒަރު މިއަދު މަގު މީހުން
 ```
 
-The generated rule dataset is stored as deterministic gzip to keep individual uploads manageable. `prepare_sources.py` restores the exact pinned JSON bytes for both source layouts, verifies their size and SHA-256, and refuses to overwrite differing existing data. Font installation does not need this step.
+At 48 pt, switch the same text between **Akuru Luma 071** and **Akuru Luma 071 Joined**. If the application reports a missing font, resolve that first: a fallback font cannot demonstrate these features. [Apple's font-selection guide](https://support.apple.com/guide/pages/tane4dc5cd05/mac) explains changing and replacing the selected family.
 
-Build-tool versions and timestamps may affect exact output bytes. The published validation records apply to the distributed binary; rerun checks for a rebuilt font. See the [research bundle guide](research/0.6/README.md) for renderer dependencies and excluded source artwork.
+## What changed
 
-## Earlier version and provenance
+The old connections used nearly uniform short bridges. The new designs use curved, tapered junctions and pair-specific component spacing. The original standalone letter drawings remain intact. Component-specific fili anchors and caret positions follow the new internal spacing.
 
-The repository-root `FiliManuscript-Regular.ttf`, its editable vector sources, playground, earlier report and validation records are **version 0.5**. They are retained as the documented baseline. See [README-0.5.md](README-0.5.md) and [RELEASE-0.5.md](RELEASE-0.5.md). The root `SHA256SUMS.txt` covers this publication tree. The current research bundle also has its own manifest and font checksums.
+| Selected pair | Example | Design focus |
+| --- | --- | --- |
+| Meemu–Noonu | މަންޒަރު | Keep both heads readable and reduce a heavy junction. |
+| Meemu–Alifu | މިއަދު | Preserve open space and avoid a second bulky contact. |
+| Meemu–Gaafu | މަގު | Fit a curved, tapered transition to the pair. |
+| Meemu–Haa | މީހުން | Retain Haa's angled body and fili attachment. |
 
-Keep [NOTICE.md](NOTICE.md), [LICENSE-Noto.txt](LICENSE-Noto.txt), the [research notices](research/0.6/NOTICE.md) and the supplied data attributions. Noto-derived outlines use SIL OFL 1.1; aggregate corpus data carries additional CC BY / CC BY-SA notices. The reference's original lettering author has not been independently identified. The mixed font, code, data and reference bundle is not assigned a new blanket license here.
+Other pairs retain separate forms. The existing word-boundary guards remain. These are original typeface experiments; research has not established the pairs as mandatory traditional joins. The [joining study](research/0.7/HANDWRITTEN-JOINING.md) separates observed evidence from design choices.
 
-Full source photographs, external manuscripts and raw news articles are excluded. Small attributed details are included in the research materials for visual analysis.
+![Actual-font joining comparison](examples/smart-font/Akuru-Luma-071-Joining.png)
+
+## Automatic and optional behavior
+
+| Behavior | Activation |
+| --- | --- |
+| Handwriting forms and normal spacing | Default contextual alternates and kerning in supporting apps. |
+| Fili positioning | Marks you type attach to their logical letter or ligature component. |
+| Selected akuru joining | Default in Joined; optional `ss04` in Regular. |
+| Careful missing-fili suggestions | Optional `ss01`; existing supported contexts only. The separate 0.700 Careful family requests these by default. |
+| Broader Explore suggestions | Optional `ss02`; select either Careful or Explore. |
+| Structural fili warnings | Optional `ss03`, for certain orphan or consecutive marks. |
+| Coloured fili | Optional `ss05`; colors all fili, including typed marks. |
+| Shared numeral widths | Optional `tnum`; European and Arabic-Indic digits share a 560-unit cell. European digits were already equal-width in the older font. |
+
+The font changes appearance, not saved Unicode. A suggested fili is not permanently inserted into the document. Copy, search and accessibility text still use the original input. This is not a general spelling or grammar checker, and it does not infer every vowel in bare words such as `ވދނ ސލމ`.
+
+A TTF can contain OpenType substitution, positioning and color tables. The app decides which optional controls it exposes. Choosing Joined avoids a hidden stylistic-set menu for the main joining feature.
+
+## Research, source and validation
+
+- [Release notes](RELEASE-0.7.1.md)
+- [Handwritten joining study](research/0.7/HANDWRITTEN-JOINING.md)
+- [Recent smart-font research](research/0.7/SMART-FONTS-RESEARCH.md)
+- [0.710 build and validation source](source/smart_v071/)
+- [0.710 validation](fonts/0.7.1/validation.json): **19,057 checks passed, zero failed**, bound to the four final font hashes.
+- [Component collision audit](fonts/0.7.1/collision-component-validation.json): 1,936 cases with no newly introduced collisions; earlier source-font overlaps can remain. [Neighbour review](fonts/0.7.1/collision-neighbour-review.json).
+- [0.700 validation](fonts/0.7/validation.json): 28,358 focused checks passed; [byte-identical rebuild](fonts/0.7/reproducibility.json).
+- [Native Mac workflow](.github/workflows/font-native-macos.yml) and [Core Text diagnostic](validation/native_coretext_v07.swift).
+
+Mechanical checks are not a linguistic accuracy score, traditional-authenticity finding or Pages certification. Read the exact-font report and current workflow result for their scope.
+
+## Other profiles and earlier versions
+
+The separate 0.700 feature build is preserved: [Regular](fonts/0.7/AkuruLuma07-Regular.ttf), [Careful](fonts/0.7/AkuruLuma07Careful-Regular.ttf), [feature image](examples/smart-font/Akuru-Luma-07-Features.png) and [offline comparison](examples/smart-font/Akuru-Luma-07-Tester.html). Use 0.710 for the refined joining contours.
+
+The root **Fili Manuscript Research 06** files remain the earlier build. See [the 0.6 guide](README-0.6.md), [news-summary specimen](research/0.6/output/akuru-luma-v06/Akuru-Luma-06-Mihaaru-Page.png), and [research bundle](research/0.6/README.md). The root **Fili Manuscript** files remain the 0.5 baseline, documented in [README-0.5.md](README-0.5.md).
+
+## Provenance
+
+Keep [NOTICE.md](NOTICE.md), [LICENSE-Noto.txt](LICENSE-Noto.txt), [research notices](research/0.6/NOTICE.md) and data attributions. Noto-derived outlines use SIL OFL 1.1; aggregate corpus data has additional CC BY / CC BY-SA notices. The reference lettering's original author has not been independently identified. This mixed bundle is not assigned a new blanket license.
+
+No external typeface contours were imported for the new joins. Full source photographs, external manuscripts and raw news articles remain excluded. Earlier research contains small attributed details for analysis. `SHA256SUMS.txt` identifies the publication tree's file bytes.

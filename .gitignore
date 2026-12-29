@@ -3,6 +3,7 @@ __pycache__/
 .DS_Store
 .venv/
 rebuilt/
+/build/
 
 # Restored from the checked, compressed rule dataset.
 /source/data/smart-rules.json
