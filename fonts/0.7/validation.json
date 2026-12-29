@@ -1,0 +1,133 @@
+{
+  "version": "0.700",
+  "pass": true,
+  "groups": {
+    "identity": {
+      "pass": 6
+    },
+    "cmap_preserved": {
+      "pass": 2
+    },
+    "friendly_feature_names": {
+      "pass": 20
+    },
+    "old_glyphs_preserved": {
+      "pass": 1602
+    },
+    "old_metrics_preserved": {
+      "pass": 1602
+    },
+    "old_gsub_lookups_preserved": {
+      "pass": 68
+    },
+    "explicit_old_behavior": {
+      "pass": 91
+    },
+    "webfont_parity": {
+      "pass": 91
+    },
+    "focus_keeps_positioning": {
+      "pass": 91
+    },
+    "webfont_focus_parity": {
+      "pass": 91
+    },
+    "old_careful_rule_parity": {
+      "pass": 3000
+    },
+    "focus_careful_rule_parity": {
+      "pass": 3000
+    },
+    "careful_profile_default": {
+      "pass": 3000
+    },
+    "fully_typed_preserved": {
+      "pass": 6000
+    },
+    "old_explore_rule_parity": {
+      "pass": 3000
+    },
+    "focus_explore_rule_parity": {
+      "pass": 3000
+    },
+    "focus_mark_matrix": {
+      "pass": 3432
+    },
+    "focus_duplicate_proof": {
+      "pass": 121
+    },
+    "unsupported_unchanged": {
+      "pass": 4
+    },
+    "known_demo_default_careful": {
+      "pass": 9
+    },
+    "careful_with_ss01_off": {
+      "pass": 9
+    },
+    "careful_webfont_default": {
+      "pass": 9
+    },
+    "careful_can_be_disabled": {
+      "pass": 9
+    },
+    "tabular_figures_equal": {
+      "pass": 2
+    },
+    "tabular_order": {
+      "pass": 2
+    },
+    "tabular_individual": {
+      "pass": 20
+    },
+    "tabular_feature_off": {
+      "pass": 2
+    },
+    "webfont_tnum_parity": {
+      "pass": 2
+    },
+    "tnum_leaves_thaana": {
+      "pass": 1
+    },
+    "focus_activates": {
+      "pass": 1
+    },
+    "focus_default_off": {
+      "pass": 1
+    },
+    "focus_retains_consonants": {
+      "pass": 1
+    },
+    "focus_activates_on_warning": {
+      "pass": 1
+    },
+    "webfont_new_features_together": {
+      "pass": 1
+    },
+    "focus_fallback_outline": {
+      "pass": 22
+    },
+    "focus_color_layer": {
+      "pass": 22
+    },
+    "focus_mark_class": {
+      "pass": 22
+    },
+    "palette_version": {
+      "pass": 1
+    }
+  },
+  "total_pass": 28358,
+  "total_fail": 0,
+  "failure_examples": [],
+  "seconds": 48.54,
+  "engine": "HarfBuzz 15.0.0",
+  "sample_rules_per_completion_mode": 3000,
+  "scope": [
+    "Font table structure and original glyph/lookup preservation.",
+    "Known examples and deterministic sampled existing rule parity.",
+    "All supported base/fili cells with focus/proofing/joins; not all are valid words.",
+    "WOFF2 parity, visual-only focus positioning, tabular advances.",
+    "This is not native Pages testing or linguistic accuracy certification."
+  ]
+}

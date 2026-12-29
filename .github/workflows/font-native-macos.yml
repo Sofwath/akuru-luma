@@ -1,0 +1,94 @@
+name: Font native macOS
+
+on:
+  push:
+    branches:
+      - main
+      - 'codex/**'
+      - 'feature/**'
+    paths:
+      - 'fonts/0.7/**'
+      - 'source/**'
+      - 'tools/**'
+      - 'validation/native_coretext_v07.swift'
+      - '.github/workflows/font-native-macos.yml'
+  pull_request:
+    paths:
+      - 'fonts/0.7/**'
+      - 'source/**'
+      - 'tools/**'
+      - 'validation/native_coretext_v07.swift'
+      - '.github/workflows/font-native-macos.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: font-native-macos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  coretext:
+    name: Core Text shaping (not Pages GUI)
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the tested commit
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Compile and run the native diagnostic
+        shell: bash
+        run: |
+          mkdir -p build/native-coretext-v07
+          swift --version > build/native-coretext-v07/swift-version.txt
+          sw_vers > build/native-coretext-v07/macos-version.txt
+          swiftc -swift-version 5 -O validation/native_coretext_v07.swift -o "$RUNNER_TEMP/akuru-luma-coretext"
+          "$RUNNER_TEMP/akuru-luma-coretext" \
+            --normal-font fonts/0.7/AkuruLuma07-Regular.ttf \
+            --careful-font fonts/0.7/AkuruLuma07Careful-Regular.ttf \
+            --output-dir build/native-coretext-v07
+
+      - name: Summarize the scope and result
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          lines = [
+              '## Native Core Text diagnostic',
+              '',
+              'This job tests the checked-in fonts through Apple Core Text. **Apple Pages GUI was not tested.**',
+              '',
+          ]
+          report = Path('build/native-coretext-v07/native-coretext-v07.json')
+          if report.exists():
+              data = json.loads(report.read_text())
+              lines += [
+                  f"Result: **{'PASS' if data['passed'] else 'FAIL'}**",
+                  f"Assertions: {data['assertion_count']}; failed: {data['failed_assertion_count']}.",
+                  f"Runner: {data['operating_system']} ({data['architecture']}).",
+                  '',
+              ]
+              for check in data['assertions']:
+                  if not check['passed']:
+                      lines.append(f"- `{check['name']}`: {check['detail']}")
+          else:
+              lines.append('No JSON report was produced. Inspect the compilation or setup error above.')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as stream:
+              stream.write('\n'.join(lines) + '\n')
+          PY
+
+      - name: Upload native report and actual Core Text proof
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: akuru-luma-native-coretext-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/native-coretext-v07/
+          if-no-files-found: warn
+          retention-days: 30

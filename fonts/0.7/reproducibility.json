@@ -1,0 +1,16 @@
+{
+  "pass": true,
+  "method": "Clean rebuild in a fresh temporary directory, same pinned source and dependency versions",
+  "checks": {
+    "AkuruLuma07-Regular.ttf": true,
+    "AkuruLuma07-Regular.woff2": true,
+    "AkuruLuma07Careful-Regular.ttf": true,
+    "AkuruLuma07Careful-Regular.woff2": true
+  },
+  "sha256": {
+    "AkuruLuma07-Regular.ttf": "f0a1ceaa0040f1e35022ac8e3547f995d7664bcf4b7407fefb4b65d8c6cc68c6",
+    "AkuruLuma07-Regular.woff2": "9d133a283b0ef113f839641d3fd0340e3c99cdd24803a6b72aa75d9776a6466b",
+    "AkuruLuma07Careful-Regular.ttf": "2296342c2eb7a80fb18272133190105f6a1ffe624ef11d33602cd59008c33877",
+    "AkuruLuma07Careful-Regular.woff2": "7f9f0327961f858820b227c880be4d2484ce944f4f76aeb7b27133730c25d381"
+  }
+}
