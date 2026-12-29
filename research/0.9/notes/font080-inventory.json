@@ -1,0 +1,237 @@
+{
+  "font_file": "fonts/0.8/AkuruLuma080-Regular.ttf",
+  "font_sha256": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+  "size_bytes": 9666008,
+  "glyph_count": 875,
+  "table_bytes": {
+    "head": 54,
+    "hhea": 36,
+    "maxp": 32,
+    "OS/2": 96,
+    "hmtx": 3500,
+    "cmap": 212,
+    "loca": 1752,
+    "glyf": 63050,
+    "name": 2885,
+    "post": 11881,
+    "COLR": 234,
+    "CPAL": 42,
+    "GDEF": 362,
+    "GPOS": 151588,
+    "GSUB": 9430016
+  },
+  "names": {
+    "1": "Akuru Luma 080",
+    "2": "Regular",
+    "4": "Akuru Luma 080 Regular",
+    "5": "Version 0.800; experimental low-contact handwriting",
+    "6": "AkuruLuma080-Regular",
+    "16": "Akuru Luma 080",
+    "17": "Regular"
+  },
+  "fonttools_version": "4.61.1",
+  "GSUB": {
+    "version": 65536,
+    "features": {
+      "calt": [
+        24,
+        28,
+        31,
+        33
+      ],
+      "liga": [
+        31,
+        33
+      ],
+      "ss01": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        21
+      ],
+      "ss02": [
+        12,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "ss03": [
+        22
+      ],
+      "ss04": [
+        31,
+        33
+      ],
+      "ss05": [
+        34
+      ],
+      "tnum": [
+        35
+      ]
+    },
+    "scripts": {
+      "DFLT": {
+        "default": {
+          "features": [
+            "calt",
+            "liga",
+            "ss01",
+            "ss02",
+            "ss03",
+            "ss04",
+            "ss05",
+            "tnum"
+          ],
+          "required_feature_index": 65535
+        }
+      },
+      "latn": {
+        "default": {
+          "features": [
+            "calt",
+            "liga",
+            "ss01",
+            "ss02",
+            "ss03",
+            "ss04",
+            "ss05",
+            "tnum"
+          ],
+          "required_feature_index": 65535
+        }
+      },
+      "thaa": {
+        "default": {
+          "features": [
+            "calt",
+            "liga",
+            "ss01",
+            "ss02",
+            "ss03",
+            "ss04",
+            "ss05",
+            "tnum"
+          ],
+          "required_feature_index": 65535
+        }
+      }
+    },
+    "lookup_count": 36,
+    "lookup_types": {
+      "1": 21,
+      "6": 6,
+      "7": 6,
+      "2": 1,
+      "4": 2
+    },
+    "has_feature_variations": false
+  },
+  "GPOS": {
+    "version": 65536,
+    "features": {
+      "kern": [
+        7,
+        15,
+        20
+      ],
+      "mark": [
+        21,
+        22
+      ],
+      "mkmk": [
+        23
+      ]
+    },
+    "scripts": {
+      "DFLT": {
+        "default": {
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "required_feature_index": 65535
+        }
+      },
+      "latn": {
+        "default": {
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "required_feature_index": 65535
+        }
+      },
+      "thaa": {
+        "default": {
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "required_feature_index": 65535
+        }
+      }
+    },
+    "lookup_count": 24,
+    "lookup_types": {
+      "1": 18,
+      "9": 2,
+      "8": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+    },
+    "has_feature_variations": false
+  },
+  "hand_alternates": [
+    "uni0780.hand",
+    "uni0781.hand",
+    "uni0782.hand",
+    "uni0783.hand",
+    "uni0784.hand",
+    "uni0785.hand",
+    "uni0786.hand",
+    "uni0787.hand",
+    "uni0788.hand",
+    "uni0789.hand",
+    "uni078A.hand",
+    "uni078B.hand",
+    "uni078C.hand",
+    "uni078D.hand",
+    "uni078E.hand",
+    "uni078F.hand",
+    "uni0790.hand",
+    "uni0791.hand",
+    "uni0792.hand",
+    "uni0793.hand",
+    "uni0794.hand",
+    "uni0795.hand",
+    "uni0796.hand",
+    "uni0797.hand"
+  ],
+  "variation_axes": [],
+  "color": {
+    "COLR_version": 0,
+    "color_glyphs": 22,
+    "palettes": 2,
+    "palette_entries": 1
+  },
+  "GDEF": {
+    "version": 65536,
+    "classes": {
+      "1": 462,
+      "3": 55,
+      "2": 32
+    },
+    "has_ligature_carets": true
+  },
+  "GSUB_percentage_of_file": 97.5585
+}

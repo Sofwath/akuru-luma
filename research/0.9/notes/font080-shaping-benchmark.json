@@ -1,0 +1,124 @@
+{
+  "font_file": "fonts/0.8/AkuruLuma080-Regular.ttf",
+  "font_sha256": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+  "sample_file": "examples/news/news-summary.json",
+  "sample_sha256": "2bd9d44d29bbae2ec89de4d15d4ddc22203fce904761baba238331741dc4e9bb",
+  "sample_type": "Existing original selective Dhivehi news summary, repeated to page-like length",
+  "base_body_word_count": 89,
+  "page_repetition_count": 4,
+  "environment": {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.16",
+    "uharfbuzz": "0.57.0",
+    "harfbuzz": "15.0.0"
+  },
+  "results": [
+    {
+      "case": "summary",
+      "mode": "default",
+      "features": {},
+      "words": 89,
+      "characters": 856,
+      "paragraph_runs": 5,
+      "glyphs": 841,
+      "warm": {
+        "runs": 50,
+        "median_ms": 8.33068099996126,
+        "p95_ms": 10.403828000107751,
+        "min_ms": 4.974998999841773,
+        "max_ms": 11.905920000117476
+      },
+      "fresh_face_from_memory": {
+        "runs": 10,
+        "median_ms": 14.347916499900748,
+        "p95_ms": 27.136230999985855,
+        "min_ms": 12.861478000104398,
+        "max_ms": 27.136230999985855
+      }
+    },
+    {
+      "case": "summary",
+      "mode": "fili_warnings_ss03",
+      "features": {
+        "ss03": 1
+      },
+      "words": 89,
+      "characters": 856,
+      "paragraph_runs": 5,
+      "glyphs": 841,
+      "warm": {
+        "runs": 50,
+        "median_ms": 9.406668000110585,
+        "p95_ms": 17.628091000005952,
+        "min_ms": 5.033875999743032,
+        "max_ms": 42.292795999856025
+      },
+      "fresh_face_from_memory": {
+        "runs": 10,
+        "median_ms": 11.2192070000674,
+        "p95_ms": 14.765277999686077,
+        "min_ms": 8.79991500005417,
+        "max_ms": 14.765277999686077
+      }
+    },
+    {
+      "case": "page_length_repetition",
+      "mode": "default",
+      "features": {},
+      "words": 356,
+      "characters": 3424,
+      "paragraph_runs": 20,
+      "glyphs": 3364,
+      "warm": {
+        "runs": 50,
+        "median_ms": 36.03757499990934,
+        "p95_ms": 62.140326000189816,
+        "min_ms": 23.169782999957533,
+        "max_ms": 179.1929959999834
+      },
+      "fresh_face_from_memory": {
+        "runs": 10,
+        "median_ms": 36.082415999999284,
+        "p95_ms": 52.600279999751365,
+        "min_ms": 27.58324700016601,
+        "max_ms": 52.600279999751365
+      }
+    },
+    {
+      "case": "page_length_repetition",
+      "mode": "fili_warnings_ss03",
+      "features": {
+        "ss03": 1
+      },
+      "words": 356,
+      "characters": 3424,
+      "paragraph_runs": 20,
+      "glyphs": 3364,
+      "warm": {
+        "runs": 50,
+        "median_ms": 27.645882000115307,
+        "p95_ms": 36.98465800016493,
+        "min_ms": 19.887041999936628,
+        "max_ms": 106.96556200036866
+      },
+      "fresh_face_from_memory": {
+        "runs": 10,
+        "median_ms": 31.748800499826757,
+        "p95_ms": 38.69451599985041,
+        "min_ms": 25.45540000028268,
+        "max_ms": 38.69451599985041
+      }
+    }
+  ],
+  "limitations": [
+    "Local single-process shaping measurements, not Mac Pages or browser timings.",
+    "No isolated CPU reservation; host load can affect timings.",
+    "Fresh face uses already resident bytes; this is not a cold disk or OS font-cache benchmark.",
+    "Paragraphs are explicit RTL Thaana runs; no bidirectional segmentation or line breaking is timed.",
+    "European digits in the sample are not a bidirectional rendering test.",
+    "Buffer creation is timed; painting, selection, edits, export, and accessibility are not.",
+    "Only default and structural fili-warning modes are measured; no spelling-accuracy or historical-authenticity claim.",
+    "One repeated source sample is not a representative performance corpus."
+  ]
+}

@@ -55,6 +55,7 @@ The font changes appearance, not stored Unicode. A suggested fili is not permane
 
 ## Research and validation
 
+- [Smart-font research, 30 December 2026](research/0.9/): recent X-linked experiments, handwriting design precedents, a measured audit of 0.800, and priorities for the next build. Research only; no 0.900 font release is claimed.
 - [0.800 release notes](RELEASE-0.8.md)
 - [Handwritten Thaana research paper](research/0.8/Handwritten-Thaana-Joining-Paper.md)
 - [Implementation review](research/0.8/implementation-review.md)
