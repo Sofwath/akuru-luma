@@ -1,0 +1,312 @@
+{
+  "font_sha256": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+  "comparison_sha256": "8076d96c9afdae0a4aa9ac8a1c9f89aa8cf101177cf4ec0a484804e7a0cc0eb7",
+  "threshold_alpha": 128,
+  "raster_scale": "1 pixel per font unit",
+  "observations": [
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 901,
+        "contact_to_meemu_px": 911,
+        "holes": [],
+        "ink_area_px": 76927
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 822,
+        "contact_to_meemu_px": 839,
+        "holes": [],
+        "ink_area_px": 78621
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 901,
+        "contact_to_meemu_px": 911,
+        "holes": [],
+        "ink_area_px": 76927
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 822,
+        "contact_to_meemu_px": 839,
+        "holes": [],
+        "ink_area_px": 78621
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 950,
+        "contact_to_meemu_px": 1046,
+        "holes": [],
+        "ink_area_px": 79528
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 789,
+        "contact_to_meemu_px": 536,
+        "holes": [],
+        "ink_area_px": 81118
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 950,
+        "contact_to_meemu_px": 1046,
+        "holes": [],
+        "ink_area_px": 79528
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 789,
+        "contact_to_meemu_px": 536,
+        "holes": [],
+        "ink_area_px": 81118
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 972,
+        "contact_to_meemu_px": 948,
+        "holes": [],
+        "ink_area_px": 65019
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 1020,
+        "contact_to_meemu_px": 748,
+        "holes": [],
+        "ink_area_px": 64435
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 985,
+        "contact_to_meemu_px": 950,
+        "holes": [],
+        "ink_area_px": 64125
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 1012,
+        "contact_to_meemu_px": 762,
+        "holes": [],
+        "ink_area_px": 62816
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 1085,
+        "contact_to_meemu_px": 1087,
+        "holes": [],
+        "ink_area_px": 66758
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 970,
+        "contact_to_meemu_px": 839,
+        "holes": [],
+        "ink_area_px": 65801
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 1091,
+        "contact_to_meemu_px": 1106,
+        "holes": [],
+        "ink_area_px": 65733
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 927,
+        "contact_to_meemu_px": 785,
+        "holes": [],
+        "ink_area_px": 64315
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 934,
+        "contact_to_meemu_px": 951,
+        "holes": [],
+        "ink_area_px": 57489
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 421,
+        "contact_to_meemu_px": 806,
+        "holes": [],
+        "ink_area_px": 58140
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 904,
+        "contact_to_meemu_px": 953,
+        "holes": [],
+        "ink_area_px": 59912
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 355,
+        "contact_to_meemu_px": 794,
+        "holes": [],
+        "ink_area_px": 60023
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 925,
+        "contact_to_meemu_px": 1069,
+        "holes": [],
+        "ink_area_px": 60514
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 411,
+        "contact_to_meemu_px": 716,
+        "holes": [],
+        "ink_area_px": 60506
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 897,
+        "contact_to_meemu_px": 1091,
+        "holes": [],
+        "ink_area_px": 62831
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 352,
+        "contact_to_meemu_px": 763,
+        "holes": [],
+        "ink_area_px": 62299
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 871,
+        "contact_to_meemu_px": 959,
+        "holes": [],
+        "ink_area_px": 52336
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 521,
+        "contact_to_meemu_px": 803,
+        "holes": [],
+        "ink_area_px": 52700
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 1024,
+        "contact_to_meemu_px": 974,
+        "holes": [],
+        "ink_area_px": 49660
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 542,
+        "contact_to_meemu_px": 817,
+        "holes": [],
+        "ink_area_px": 49900
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 882,
+        "contact_to_meemu_px": 1133,
+        "holes": [],
+        "ink_area_px": 54826
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 516,
+        "contact_to_meemu_px": 651,
+        "holes": [],
+        "ink_area_px": 55202
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "before": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 1007,
+        "contact_to_meemu_px": 1114,
+        "holes": [],
+        "ink_area_px": 52347
+      },
+      "after": {
+        "ink_components": 1,
+        "base_overlap_px": 0,
+        "contact_to_receiver_px": 538,
+        "contact_to_meemu_px": 586,
+        "holes": [],
+        "ink_area_px": 52483
+      }
+    }
+  ]
+}

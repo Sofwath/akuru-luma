@@ -1,0 +1,1485 @@
+{
+  "version": "0.800",
+  "status": "experimental research-informed typeface design",
+  "source": "fonts/0.7.1/AkuruLuma071-Regular.ttf",
+  "source_sha256": "8076d96c9afdae0a4aa9ac8a1c9f89aa8cf101177cf4ec0a484804e7a0cc0eb7",
+  "fonts": [
+    {
+      "ttf": "AkuruLuma080-Regular.ttf",
+      "ttf_bytes": 9666008,
+      "ttf_sha256": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+      "woff2": "AkuruLuma080-Regular.woff2",
+      "woff2_bytes": 1745908,
+      "woff2_sha256": "770e682a4671ff2546a19a99dd58f9dd689b3bed52e8fbbbd5cbc5936407fe10",
+      "family": "Akuru Luma 080",
+      "postscript": "AkuruLuma080-Regular",
+      "default_joining": true
+    },
+    {
+      "ttf": "AkuruLuma080Separate-Regular.ttf",
+      "ttf_bytes": 9665996,
+      "ttf_sha256": "aa9e8efb43b88eb1f37ed4b17dcdac088c02fd359c87d2298a8f8d08d43bbefd",
+      "woff2": "AkuruLuma080Separate-Regular.woff2",
+      "woff2_bytes": 1744712,
+      "woff2_sha256": "12b9dc411df14069fd9590b72f4f1b4de327f7da52ef17bdf444b277dd78d0e4",
+      "family": "Akuru Luma 080 Separate",
+      "postscript": "AkuruLuma080Separate-Regular",
+      "default_joining": false
+    }
+  ],
+  "glyphs": 875,
+  "pair_count": 4,
+  "input_form_combinations": 16,
+  "new_historically_authenticated_pairs": 0,
+  "new_component_glyphs": [
+    "flow.part.0789_0782.00.a",
+    "flow.part.0789_0782.00.b",
+    "flow.part.0789_0782.01.a",
+    "flow.part.0789_0782.01.b",
+    "flow.part.0789_0782.10.a",
+    "flow.part.0789_0782.10.b",
+    "flow.part.0789_0782.11.a",
+    "flow.part.0789_0782.11.b",
+    "flow.part.0789_0787.00.a",
+    "flow.part.0789_0787.00.b",
+    "flow.part.0789_0787.01.a",
+    "flow.part.0789_0787.01.b",
+    "flow.part.0789_0787.10.a",
+    "flow.part.0789_0787.10.b",
+    "flow.part.0789_0787.11.a",
+    "flow.part.0789_0787.11.b",
+    "flow.part.0789_078E.00.a",
+    "flow.part.0789_078E.00.b",
+    "flow.part.0789_078E.01.a",
+    "flow.part.0789_078E.01.b",
+    "flow.part.0789_078E.10.a",
+    "flow.part.0789_078E.10.b",
+    "flow.part.0789_078E.11.a",
+    "flow.part.0789_078E.11.b",
+    "flow.part.0789_0780.00.a",
+    "flow.part.0789_0780.00.b",
+    "flow.part.0789_0780.01.a",
+    "flow.part.0789_0780.01.b",
+    "flow.part.0789_0780.10.a",
+    "flow.part.0789_0780.10.b",
+    "flow.part.0789_0780.11.a",
+    "flow.part.0789_0780.11.b"
+  ],
+  "modified_existing_glyphs": [
+    "conn.lig.0789_0782.00",
+    "conn.lig.0789_0782.00f",
+    "conn.stroke.0789_0782.00",
+    "conn.lig.0789_0782.01",
+    "conn.lig.0789_0782.01f",
+    "conn.stroke.0789_0782.01",
+    "conn.lig.0789_0782.10",
+    "conn.lig.0789_0782.10f",
+    "conn.stroke.0789_0782.10",
+    "conn.lig.0789_0782.11",
+    "conn.lig.0789_0782.11f",
+    "conn.stroke.0789_0782.11",
+    "conn.lig.0789_0787.00",
+    "conn.lig.0789_0787.00f",
+    "conn.stroke.0789_0787.00",
+    "conn.lig.0789_0787.01",
+    "conn.lig.0789_0787.01f",
+    "conn.stroke.0789_0787.01",
+    "conn.lig.0789_0787.10",
+    "conn.lig.0789_0787.10f",
+    "conn.stroke.0789_0787.10",
+    "conn.lig.0789_0787.11",
+    "conn.lig.0789_0787.11f",
+    "conn.stroke.0789_0787.11",
+    "conn.lig.0789_078E.00",
+    "conn.lig.0789_078E.00f",
+    "conn.stroke.0789_078E.00",
+    "conn.lig.0789_078E.01",
+    "conn.lig.0789_078E.01f",
+    "conn.stroke.0789_078E.01",
+    "conn.lig.0789_078E.10",
+    "conn.lig.0789_078E.10f",
+    "conn.stroke.0789_078E.10",
+    "conn.lig.0789_078E.11",
+    "conn.lig.0789_078E.11f",
+    "conn.stroke.0789_078E.11",
+    "conn.lig.0789_0780.00",
+    "conn.lig.0789_0780.00f",
+    "conn.stroke.0789_0780.00",
+    "conn.lig.0789_0780.01",
+    "conn.lig.0789_0780.01f",
+    "conn.stroke.0789_0780.01",
+    "conn.lig.0789_0780.10",
+    "conn.lig.0789_0780.10f",
+    "conn.stroke.0789_0780.10",
+    "conn.lig.0789_0780.11",
+    "conn.lig.0789_0780.11f",
+    "conn.stroke.0789_0780.11"
+  ],
+  "designs": [
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni0782",
+      "first_part": "flow.part.0789_0782.00.a",
+      "second_part": "flow.part.0789_0782.00.b",
+      "first_x": 418,
+      "first_y": 0,
+      "advance": 666,
+      "spacing_delta": 10,
+      "start": [
+        426,
+        219
+      ],
+      "end": [
+        333,
+        283
+      ],
+      "contact_bbox": [
+        321,
+        202,
+        426,
+        294
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          323,
+          287
+        ],
+        "radii": [
+          80,
+          55
+        ],
+        "delta": [
+          10,
+          -4
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          426,
+          219
+        ],
+        [
+          395.31,
+          219.8
+        ],
+        [
+          359.04,
+          255.0
+        ],
+        [
+          333,
+          283
+        ]
+      ],
+      "neck": 28,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni0782",
+      "first_part": "flow.part.0789_0782.01.a",
+      "second_part": "flow.part.0789_0782.01.b",
+      "first_x": 418,
+      "first_y": 0,
+      "advance": 666,
+      "spacing_delta": 10,
+      "start": [
+        426,
+        219
+      ],
+      "end": [
+        333,
+        283
+      ],
+      "contact_bbox": [
+        321,
+        202,
+        426,
+        294
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          323,
+          287
+        ],
+        "radii": [
+          80,
+          55
+        ],
+        "delta": [
+          10,
+          -4
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          426,
+          219
+        ],
+        [
+          395.31,
+          219.8
+        ],
+        [
+          359.04,
+          255.0
+        ],
+        [
+          333,
+          283
+        ]
+      ],
+      "neck": 28,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni0782",
+      "first_part": "flow.part.0789_0782.10.a",
+      "second_part": "flow.part.0789_0782.10.b",
+      "first_x": 408,
+      "first_y": 0,
+      "advance": 656,
+      "spacing_delta": 0,
+      "start": [
+        416,
+        209
+      ],
+      "end": [
+        333,
+        283
+      ],
+      "contact_bbox": [
+        320,
+        192,
+        418,
+        293
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          323,
+          287
+        ],
+        "radii": [
+          80,
+          55
+        ],
+        "delta": [
+          10,
+          -4
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          416,
+          209
+        ],
+        [
+          388.61,
+          211.8
+        ],
+        [
+          356.24,
+          252.5
+        ],
+        [
+          333,
+          283
+        ]
+      ],
+      "neck": 28,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "pair": "0789_0782",
+      "label": "Meemu-Noonu",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni0782",
+      "first_part": "flow.part.0789_0782.11.a",
+      "second_part": "flow.part.0789_0782.11.b",
+      "first_x": 408,
+      "first_y": 0,
+      "advance": 656,
+      "spacing_delta": 0,
+      "start": [
+        416,
+        209
+      ],
+      "end": [
+        333,
+        283
+      ],
+      "contact_bbox": [
+        320,
+        192,
+        418,
+        293
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          323,
+          287
+        ],
+        "radii": [
+          80,
+          55
+        ],
+        "delta": [
+          10,
+          -4
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          416,
+          209
+        ],
+        [
+          388.61,
+          211.8
+        ],
+        [
+          356.24,
+          252.5
+        ],
+        [
+          333,
+          283
+        ]
+      ],
+      "neck": 28,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni0787",
+      "first_part": "flow.part.0789_0787.00.a",
+      "second_part": "flow.part.0789_0787.00.b",
+      "first_x": 333,
+      "first_y": 0,
+      "advance": 581,
+      "spacing_delta": 34,
+      "start": [
+        341,
+        219
+      ],
+      "end": [
+        231,
+        187
+      ],
+      "contact_bbox": [
+        230,
+        171,
+        348,
+        234
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          222,
+          190
+        ],
+        "radii": [
+          55,
+          55
+        ],
+        "delta": [
+          9,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          341,
+          219
+        ],
+        [
+          304.7,
+          202.6
+        ],
+        [
+          261.8,
+          185.0
+        ],
+        [
+          231,
+          187
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 10,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni0787.hand",
+      "first_part": "flow.part.0789_0787.01.a",
+      "second_part": "flow.part.0789_0787.01.b",
+      "first_x": 333,
+      "first_y": 0,
+      "advance": 581,
+      "spacing_delta": 34,
+      "start": [
+        341,
+        219
+      ],
+      "end": [
+        238,
+        202
+      ],
+      "contact_bbox": [
+        235,
+        186,
+        347,
+        235
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          229,
+          205
+        ],
+        "radii": [
+          55,
+          55
+        ],
+        "delta": [
+          9,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          341,
+          219
+        ],
+        [
+          307.01,
+          205.6
+        ],
+        [
+          266.84000000000003,
+          196.25
+        ],
+        [
+          238,
+          202
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 10,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni0787",
+      "first_part": "flow.part.0789_0787.10.a",
+      "second_part": "flow.part.0789_0787.10.b",
+      "first_x": 305,
+      "first_y": 0,
+      "advance": 553,
+      "spacing_delta": 6,
+      "start": [
+        313,
+        209
+      ],
+      "end": [
+        231,
+        187
+      ],
+      "contact_bbox": [
+        228,
+        171,
+        321,
+        224
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          222,
+          190
+        ],
+        "radii": [
+          55,
+          55
+        ],
+        "delta": [
+          9,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          313,
+          209
+        ],
+        [
+          285.94,
+          194.6
+        ],
+        [
+          253.96,
+          182.5
+        ],
+        [
+          231,
+          187
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 10,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "pair": "0789_0787",
+      "label": "Meemu-Alifu",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni0787.hand",
+      "first_part": "flow.part.0789_0787.11.a",
+      "second_part": "flow.part.0789_0787.11.b",
+      "first_x": 305,
+      "first_y": 0,
+      "advance": 553,
+      "spacing_delta": 6,
+      "start": [
+        313,
+        209
+      ],
+      "end": [
+        238,
+        202
+      ],
+      "contact_bbox": [
+        232,
+        184,
+        320,
+        224
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          229,
+          205
+        ],
+        "radii": [
+          55,
+          55
+        ],
+        "delta": [
+          9,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          313,
+          209
+        ],
+        [
+          288.25,
+          197.6
+        ],
+        [
+          259.0,
+          193.75
+        ],
+        [
+          238,
+          202
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 10,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni078E",
+      "first_part": "flow.part.0789_078E.00.a",
+      "second_part": "flow.part.0789_078E.00.b",
+      "first_x": 300,
+      "first_y": 0,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        308,
+        219
+      ],
+      "end": [
+        208,
+        233
+      ],
+      "contact_bbox": [
+        200,
+        199,
+        313,
+        247
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          198,
+          236
+        ],
+        "radii": [
+          65,
+          55
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          308,
+          219
+        ],
+        [
+          275.0,
+          208.8
+        ],
+        [
+          236.0,
+          216.5
+        ],
+        [
+          208,
+          233
+        ]
+      ],
+      "neck": 30,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 13,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni078E.hand",
+      "first_part": "flow.part.0789_078E.01.a",
+      "second_part": "flow.part.0789_078E.01.b",
+      "first_x": 300,
+      "first_y": 0,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        308,
+        219
+      ],
+      "end": [
+        216,
+        221
+      ],
+      "contact_bbox": [
+        209,
+        195,
+        315,
+        235
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          206,
+          224
+        ],
+        "radii": [
+          65,
+          55
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          308,
+          219
+        ],
+        [
+          277.64,
+          206.4
+        ],
+        [
+          241.76,
+          207.5
+        ],
+        [
+          216,
+          221
+        ]
+      ],
+      "neck": 30,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 13,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni078E",
+      "first_part": "flow.part.0789_078E.10.a",
+      "second_part": "flow.part.0789_078E.10.b",
+      "first_x": 300,
+      "first_y": 0,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        308,
+        209
+      ],
+      "end": [
+        208,
+        233
+      ],
+      "contact_bbox": [
+        199,
+        191,
+        312,
+        246
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          198,
+          236
+        ],
+        "radii": [
+          65,
+          55
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          308,
+          209
+        ],
+        [
+          275.0,
+          200.8
+        ],
+        [
+          236.0,
+          214.0
+        ],
+        [
+          208,
+          233
+        ]
+      ],
+      "neck": 30,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 13,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "pair": "0789_078E",
+      "label": "Meemu-Gaafu",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni078E.hand",
+      "first_part": "flow.part.0789_078E.11.a",
+      "second_part": "flow.part.0789_078E.11.b",
+      "first_x": 300,
+      "first_y": 0,
+      "advance": 548,
+      "spacing_delta": 0,
+      "start": [
+        308,
+        209
+      ],
+      "end": [
+        216,
+        221
+      ],
+      "contact_bbox": [
+        208,
+        188,
+        314,
+        235
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          206,
+          224
+        ],
+        "radii": [
+          65,
+          55
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          308,
+          209
+        ],
+        [
+          277.64,
+          198.4
+        ],
+        [
+          241.76,
+          205.0
+        ],
+        [
+          216,
+          221
+        ]
+      ],
+      "neck": 30,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 13,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "00",
+      "first": "uni0789",
+      "second": "uni0780",
+      "first_part": "flow.part.0789_0780.00.a",
+      "second_part": "flow.part.0789_0780.00.b",
+      "first_x": 280,
+      "first_y": 0,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        288,
+        219
+      ],
+      "end": [
+        188,
+        246
+      ],
+      "contact_bbox": [
+        179,
+        202,
+        291,
+        259
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          178,
+          249
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          288,
+          219
+        ],
+        [
+          255.0,
+          212.4
+        ],
+        [
+          216.0,
+          227.25
+        ],
+        [
+          188,
+          246
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "01",
+      "first": "uni0789",
+      "second": "uni0780.hand",
+      "first_part": "flow.part.0789_0780.01.a",
+      "second_part": "flow.part.0789_0780.01.b",
+      "first_x": 280,
+      "first_y": 0,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        288,
+        219
+      ],
+      "end": [
+        184,
+        273
+      ],
+      "contact_bbox": [
+        173,
+        202,
+        289,
+        285
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          223
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          -4
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          174,
+          276
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          288,
+          219
+        ],
+        [
+          253.68,
+          217.8
+        ],
+        [
+          213.12,
+          247.5
+        ],
+        [
+          184,
+          273
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "10",
+      "first": "uni0789.hand",
+      "second": "uni0780",
+      "first_part": "flow.part.0789_0780.10.a",
+      "second_part": "flow.part.0789_0780.10.b",
+      "first_x": 280,
+      "first_y": 0,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        288,
+        209
+      ],
+      "end": [
+        188,
+        246
+      ],
+      "contact_bbox": [
+        178,
+        192,
+        290,
+        259
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          178,
+          249
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          288,
+          209
+        ],
+        [
+          255.0,
+          204.4
+        ],
+        [
+          216.0,
+          224.75
+        ],
+        [
+          188,
+          246
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "pair": "0789_0780",
+      "label": "Meemu-Haa",
+      "variant": "11",
+      "first": "uni0789.hand",
+      "second": "uni0780.hand",
+      "first_part": "flow.part.0789_0780.11.a",
+      "second_part": "flow.part.0789_0780.11.b",
+      "first_x": 280,
+      "first_y": 0,
+      "advance": 528,
+      "spacing_delta": 0,
+      "start": [
+        288,
+        209
+      ],
+      "end": [
+        184,
+        273
+      ],
+      "contact_bbox": [
+        173,
+        192,
+        288,
+        285
+      ],
+      "first_terminal_edit": {
+        "center": [
+          24,
+          170
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          -16,
+          39
+        ]
+      },
+      "receiver_edit": {
+        "center": [
+          174,
+          276
+        ],
+        "radii": [
+          90,
+          60
+        ],
+        "delta": [
+          10,
+          -3
+        ]
+      },
+      "first_anchor_source": "uni0789.hand",
+      "receiver_anchor_source": "0.710 ligature component 1",
+      "evidence_status": "original design hypothesis; existing experimental pair",
+      "centerline": [
+        [
+          288,
+          209
+        ],
+        [
+          253.68,
+          209.8
+        ],
+        [
+          213.12,
+          245.0
+        ],
+        [
+          184,
+          273
+        ]
+      ],
+      "neck": 26,
+      "end_widths": [
+        34,
+        32
+      ],
+      "sag": 12,
+      "horizontal_direction": "strictly decreasing"
+    }
+  ],
+  "default_routes": {
+    "main": "guarded calt/liga default on; ss04 also available",
+    "separate": "guarded ss04 optional; default off"
+  },
+  "research_basis": [
+    "research/0.8/Handwritten-Thaana-Joining-Paper.md",
+    "source/flow_v08/RESEARCH-GATE.md"
+  ],
+  "notes": [
+    "The existing four Unicode-pair eligibility rules and control guards are preserved.",
+    "All standalone base-letter and fili outlines remain byte-identical to the 0.710 source.",
+    "New contextual components edit only bounded lower-terminal regions; heads and counters remain source-derived.",
+    "Only the bounded lower terminal of contextual Meemu.hand rises; its head and fili retain their original positions.",
+    "All pair advances, component placements and fili anchors retain the 0.710 fitting.",
+    "Receiver anchor fitting is retained from 0.710, including the normalized Noonu's existing component anchors.",
+    "Both connector endpoints now lie in the lower bodies; centerline x decreases monotonically.",
+    "The new drawing is an original design hypothesis, not a decoded manuscript word or recovered pen motion.",
+    "An actual Pages GUI test remains separate from shaping-engine validation.",
+    "No helper application is required in a host that applies the font's standard OpenType features.",
+    "Completion/proofing/color features remain optional; the font does not rewrite stored Unicode."
+  ]
+}

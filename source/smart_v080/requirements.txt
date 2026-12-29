@@ -1,0 +1,1 @@
+-r ../smart_v071/requirements.txt

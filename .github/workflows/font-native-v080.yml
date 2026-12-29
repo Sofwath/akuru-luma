@@ -1,0 +1,86 @@
+name: Font 0.800 native macOS
+
+on:
+  push:
+    branches: [main, 'codex/**', 'feature/**']
+    paths:
+      - 'fonts/0.8/**'
+      - 'source/smart_v080/**'
+      - 'validation/native_coretext_v080.swift'
+      - '.github/workflows/font-native-v080.yml'
+  pull_request:
+    paths:
+      - 'fonts/0.8/**'
+      - 'source/smart_v080/**'
+      - 'validation/native_coretext_v080.swift'
+      - '.github/workflows/font-native-v080.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: font-native-v080-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  coretext:
+    name: 0.800 Core Text shaping (not Pages GUI)
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the tested commit
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Compile and run the native diagnostic
+        shell: bash
+        run: |
+          mkdir -p build/native-coretext-v080
+          swift --version > build/native-coretext-v080/swift-version.txt
+          sw_vers > build/native-coretext-v080/macos-version.txt
+          swiftc -swift-version 5 -O validation/native_coretext_v080.swift -o "$RUNNER_TEMP/akuru-luma-coretext-v080"
+          "$RUNNER_TEMP/akuru-luma-coretext-v080" \
+            --normal-font fonts/0.7/AkuruLuma07-Regular.ttf \
+            --careful-font fonts/0.7/AkuruLuma07Careful-Regular.ttf \
+            --joined-font fonts/0.8/AkuruLuma080-Regular.ttf \
+            --joined-reference-font fonts/0.8/AkuruLuma080Separate-Regular.ttf \
+            --output-dir build/native-coretext-v080
+
+      - name: Summarize the result and exact font hashes
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          lines = ['## Akuru Luma 0.800 native Core Text', '',
+                   'Actual font shaping on macOS. **Apple Pages GUI was not tested.**', '']
+          report = Path('build/native-coretext-v080/native-coretext-v080.json')
+          if report.exists():
+              data = json.loads(report.read_text())
+              lines += [f"Result: **{'PASS' if data['passed'] else 'FAIL'}**",
+                        f"Assertions: {data['assertion_count']}; failed: {data['failed_assertion_count']}.",
+                        f"Runner: {data['operating_system']} ({data['architecture']}).", '']
+              for role, font in data.get('fonts', {}).items():
+                  lines.append(f"- {role}: `{font['postscript_name']}`, {font['version']}; SHA-256 `{font['file_sha256']}`.")
+              for check in data['assertions']:
+                  if not check['passed']:
+                      lines.append(f"- FAIL `{check['name']}`: {check['detail']}")
+          else:
+              lines.append('No report was produced. Inspect the compilation or setup step.')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:
+              out.write('\n'.join(lines)+'\n')
+          print('\n'.join(lines))
+          PY
+
+      - name: Upload native report and actual Core Text proof
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: akuru-luma-080-native-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/native-coretext-v080/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,1175 @@
+{
+  "version": "0.800",
+  "pass": true,
+  "groups": {
+    "pinned_previous_release": {
+      "pass": 1
+    },
+    "four_pair_scope": {
+      "pass": 1
+    },
+    "sixteen_form_scope": {
+      "pass": 1
+    },
+    "font_identity": {
+      "pass": 6
+    },
+    "font_version": {
+      "pass": 2
+    },
+    "character_mapping_preserved": {
+      "pass": 2
+    },
+    "source_glyphs_retained": {
+      "pass": 2
+    },
+    "unrelated_outline_preserved": {
+      "pass": 1590
+    },
+    "unrelated_advance_preserved": {
+      "pass": 1590
+    },
+    "eligibility_lookup_count_preserved": {
+      "pass": 2
+    },
+    "eligibility_lookup_preserved": {
+      "pass": 72
+    },
+    "sfnt_checksum": {
+      "pass": 2
+    },
+    "profiles_share_drawings_and_positions": {
+      "pass": 5
+    },
+    "default_joins_correct_pair": {
+      "pass": 484
+    },
+    "separate_default_unjoined": {
+      "pass": 484
+    },
+    "default_matches_optional_route": {
+      "pass": 484
+    },
+    "optional_off_keeps_default_join": {
+      "pass": 484
+    },
+    "calt_route": {
+      "pass": 484
+    },
+    "liga_route": {
+      "pass": 484
+    },
+    "all_joining_routes_disabled": {
+      "pass": 484
+    },
+    "no_double_application": {
+      "pass": 484
+    },
+    "focus_keeps_geometry": {
+      "pass": 484
+    },
+    "typed_fili_preserved": {
+      "pass": 484
+    },
+    "no_missing_glyph": {
+      "pass": 484
+    },
+    "webfont_default_parity": {
+      "pass": 484
+    },
+    "webfont_focus_parity": {
+      "pass": 484
+    },
+    "no_join_across_boundary": {
+      "pass": 72
+    },
+    "boundary_guard_preserved": {
+      "pass": 288
+    },
+    "unlisted_pair_unjoined": {
+      "pass": 1517
+    },
+    "completion_remains_optional": {
+      "pass": 5
+    },
+    "optional_completion_coexists_with_joins": {
+      "pass": 320
+    },
+    "unjoined_completion_preserved": {
+      "pass": 320
+    },
+    "pair_outline_changed_from_previous": {
+      "pass": 16
+    },
+    "overlap_composite_flag": {
+      "pass": 16
+    },
+    "contact_moved_below_previous_band": {
+      "pass": 16
+    },
+    "contextual_top_of_head_preserved": {
+      "pass": 32
+    },
+    "two_logical_mark_components": {
+      "pass": 32
+    },
+    "every_fili_class_has_component_anchor": {
+      "pass": 32
+    },
+    "logical_component_anchor_ownership": {
+      "pass": 192
+    },
+    "caret_inside_pair_advance": {
+      "pass": 32
+    },
+    "eligibility_copy_same_outline": {
+      "pass": 16
+    },
+    "eligibility_copy_same_advance": {
+      "pass": 16
+    },
+    "continuous_pair_body": {
+      "pass": 16
+    },
+    "no_artificial_closed_counter": {
+      "pass": 16
+    },
+    "small_size_half_coverage_continuity": {
+      "pass": 32
+    },
+    "no_new_unintended_ink_collision": {
+      "pass": 55704
+    },
+    "byte_identical_rebuild": {
+      "pass": 1
+    },
+    "candidate_stable_during_validation": {
+      "pass": 1
+    },
+    "metadata_hash_matches_font": {
+      "pass": 4
+    }
+  },
+  "total_pass": 68264,
+  "total_fail": 0,
+  "failure_examples": [],
+  "font_sha256": {
+    "AkuruLuma080-Regular.ttf": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+    "AkuruLuma080-Regular.woff2": "770e682a4671ff2546a19a99dd58f9dd689b3bed52e8fbbbd5cbc5936407fe10",
+    "AkuruLuma080Separate-Regular.ttf": "aa9e8efb43b88eb1f37ed4b17dcdac088c02fd359c87d2298a8f8d08d43bbefd",
+    "AkuruLuma080Separate-Regular.woff2": "12b9dc411df14069fd9590b72f4f1b4de327f7da52ef17bdf444b277dd78d0e4"
+  },
+  "previous_font_sha256": "8076d96c9afdae0a4aa9ac8a1c9f89aa8cf101177cf4ec0a484804e7a0cc0eb7",
+  "build_metadata_sha256": "463c9768bf6dae42002e9cff1f3588fbef173a99ba491013ec468b6c9b828775",
+  "engine": "HarfBuzz 15.0.0",
+  "fully_marked_pair_cases": 484,
+  "geometry": [
+    {
+      "glyph": "conn.lig.0789_0782.00",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 78621,
+      "previous_connector_vertical_bounds": [
+        342,
+        393
+      ],
+      "current_connector_vertical_bounds": [
+        202,
+        294
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0782.01",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 78621,
+      "previous_connector_vertical_bounds": [
+        342,
+        393
+      ],
+      "current_connector_vertical_bounds": [
+        202,
+        294
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0782.10",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 81118,
+      "previous_connector_vertical_bounds": [
+        318,
+        377
+      ],
+      "current_connector_vertical_bounds": [
+        192,
+        293
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0782.11",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 81118,
+      "previous_connector_vertical_bounds": [
+        318,
+        377
+      ],
+      "current_connector_vertical_bounds": [
+        192,
+        293
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.00",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 64435,
+      "previous_connector_vertical_bounds": [
+        327,
+        395
+      ],
+      "current_connector_vertical_bounds": [
+        171,
+        234
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.01",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 62816,
+      "previous_connector_vertical_bounds": [
+        312,
+        395
+      ],
+      "current_connector_vertical_bounds": [
+        186,
+        235
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.10",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 65801,
+      "previous_connector_vertical_bounds": [
+        311,
+        362
+      ],
+      "current_connector_vertical_bounds": [
+        171,
+        224
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0787.11",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 64315,
+      "previous_connector_vertical_bounds": [
+        304,
+        356
+      ],
+      "current_connector_vertical_bounds": [
+        184,
+        224
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.00",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 58140,
+      "previous_connector_vertical_bounds": [
+        342,
+        397
+      ],
+      "current_connector_vertical_bounds": [
+        199,
+        247
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.01",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 60023,
+      "previous_connector_vertical_bounds": [
+        339,
+        397
+      ],
+      "current_connector_vertical_bounds": [
+        195,
+        235
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.10",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 60506,
+      "previous_connector_vertical_bounds": [
+        317,
+        386
+      ],
+      "current_connector_vertical_bounds": [
+        191,
+        246
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_078E.11",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 62299,
+      "previous_connector_vertical_bounds": [
+        315,
+        381
+      ],
+      "current_connector_vertical_bounds": [
+        188,
+        235
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.00",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 52700,
+      "previous_connector_vertical_bounds": [
+        315,
+        394
+      ],
+      "current_connector_vertical_bounds": [
+        202,
+        259
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.01",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 49900,
+      "previous_connector_vertical_bounds": [
+        323,
+        396
+      ],
+      "current_connector_vertical_bounds": [
+        202,
+        285
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.10",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 55202,
+      "previous_connector_vertical_bounds": [
+        307,
+        358
+      ],
+      "current_connector_vertical_bounds": [
+        192,
+        259
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    },
+    {
+      "glyph": "conn.lig.0789_0780.11",
+      "body_components": 1,
+      "closed_hole_areas": [],
+      "ink_pixels_at_1000_ppem": 52483,
+      "previous_connector_vertical_bounds": [
+        311,
+        359
+      ],
+      "current_connector_vertical_bounds": [
+        192,
+        285
+      ],
+      "small_size_component_counts": {
+        "20": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "24": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "32": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "48": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "96": {
+          "32": 1,
+          "64": 1,
+          "128": 1
+        }
+      }
+    }
+  ],
+  "collision_review": {
+    "run": true,
+    "previous_sha256": "8076d96c9afdae0a4aa9ac8a1c9f89aa8cf101177cf4ec0a484804e7a0cc0eb7",
+    "candidate_sha256": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+    "internal_shaped_texts": 968,
+    "bounded_neighbour_texts": 6864,
+    "direct_component_mark_cases": 1936,
+    "groups": {
+      "internal/mark_mark": {
+        "comparisons": 968,
+        "previous_overlap": 348,
+        "current_overlap": 348,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 19422,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "internal/mark_body": {
+        "comparisons": 1936,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "before/outer_mark_body": {
+        "comparisons": 3432,
+        "previous_overlap": 64,
+        "current_overlap": 64,
+        "increased_overlap": 5,
+        "maximum_overlap_area": 6880,
+        "maximum_overlap_increase": 1,
+        "new_collision": 0
+      },
+      "before/outer_mark_internal_mark": {
+        "comparisons": 6864,
+        "previous_overlap": 512,
+        "current_overlap": 512,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 10834,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "before/outer_body_ligature": {
+        "comparisons": 3432,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "before/internal_mark_outer_body": {
+        "comparisons": 6864,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "after/outer_mark_body": {
+        "comparisons": 3432,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "after/outer_mark_internal_mark": {
+        "comparisons": 6864,
+        "previous_overlap": 240,
+        "current_overlap": 240,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 12779,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "after/outer_body_ligature": {
+        "comparisons": 3432,
+        "previous_overlap": 187,
+        "current_overlap": 187,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 503,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "after/internal_mark_outer_body": {
+        "comparisons": 6864,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "component/mark0_receiver": {
+        "comparisons": 1936,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "component/mark0_meemu": {
+        "comparisons": 1936,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "component/mark0_connector": {
+        "comparisons": 1936,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "component/mark1_receiver": {
+        "comparisons": 1936,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "component/mark1_meemu": {
+        "comparisons": 1936,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      },
+      "component/mark1_connector": {
+        "comparisons": 1936,
+        "previous_overlap": 0,
+        "current_overlap": 0,
+        "increased_overlap": 0,
+        "maximum_overlap_area": 0,
+        "maximum_overlap_increase": 0,
+        "new_collision": 0
+      }
+    },
+    "new_collision_examples": [],
+    "largest_existing_overlap_increases": [
+      {
+        "category": "before/outer_mark_body",
+        "text": "ޑޫމަނު",
+        "previous_area": 6298,
+        "current_area": 6299,
+        "increase": 1,
+        "previous": [
+          [
+            "uni07AB",
+            519,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0782.00f",
+            0,
+            0,
+            2
+          ]
+        ],
+        "current": [
+          [
+            "uni07AB",
+            519,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0782.00f",
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "category": "before/outer_mark_body",
+        "text": "ޑޫމަނު",
+        "previous_area": 6298,
+        "current_area": 6299,
+        "increase": 1,
+        "previous": [
+          [
+            "uni07AB",
+            519,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0782.01f",
+            0,
+            0,
+            2
+          ]
+        ],
+        "current": [
+          [
+            "uni07AB",
+            519,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0782.01f",
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "category": "before/outer_mark_body",
+        "text": "ޑޫމައު",
+        "previous_area": 6298,
+        "current_area": 6299,
+        "increase": 1,
+        "previous": [
+          [
+            "uni07AB",
+            434,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0787.00f",
+            0,
+            0,
+            2
+          ]
+        ],
+        "current": [
+          [
+            "uni07AB",
+            434,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0787.00f",
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "category": "before/outer_mark_body",
+        "text": "ޑޫމަގު",
+        "previous_area": 6298,
+        "current_area": 6299,
+        "increase": 1,
+        "previous": [
+          [
+            "uni07AB",
+            401,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_078E.00f",
+            0,
+            0,
+            2
+          ]
+        ],
+        "current": [
+          [
+            "uni07AB",
+            401,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_078E.00f",
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "category": "before/outer_mark_body",
+        "text": "ޑޫމަހު",
+        "previous_area": 6298,
+        "current_area": 6299,
+        "increase": 1,
+        "previous": [
+          [
+            "uni07AB",
+            381,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0780.01f",
+            0,
+            0,
+            2
+          ]
+        ],
+        "current": [
+          [
+            "uni07AB",
+            381,
+            310,
+            0
+          ],
+          [
+            "conn.lig.0789_0780.01f",
+            0,
+            0,
+            2
+          ]
+        ]
+      }
+    ],
+    "method": "Actual HarfBuzz placement at 1000-unit scale. Disjoint bounds prove no intersection; overlapping bounds use exact-outline masks at 1000 ppem and alpha >= 128. New intersections fail; increases to pre-existing intersections are reported separately.",
+    "scope_limit": "Neighbour sweep uses a fixed above/below pair-mark pattern and every neighbouring letter/fili on each side. It is not an exhaustive all-three-mark Cartesian product or a proof against every possible word."
+  },
+  "reproducibility": {
+    "run": true,
+    "font_sha256": {
+      "AkuruLuma080-Regular.ttf": "794b079b3e298b4e48e7be33d9c4c1bc61c5242628b9efbbb8732900e51d191e",
+      "AkuruLuma080-Regular.woff2": "770e682a4671ff2546a19a99dd58f9dd689b3bed52e8fbbbd5cbc5936407fe10",
+      "AkuruLuma080Separate-Regular.ttf": "aa9e8efb43b88eb1f37ed4b17dcdac088c02fd359c87d2298a8f8d08d43bbefd",
+      "AkuruLuma080Separate-Regular.woff2": "12b9dc411df14069fd9590b72f4f1b4de327f7da52ef17bdf444b277dd78d0e4"
+    },
+    "byte_identical": true
+  },
+  "seconds": 97.44,
+  "input_policy": "Original Unicode strings passed directly to the shaper. No input text replacement is used. Clipboard, editing and document export require separate application tests.",
+  "limits": [
+    "The four supported pairs are original experiments, not historically authenticated rules.",
+    "Raster measurements use explicit resolution and alpha thresholds.",
+    "This Linux check does not establish Apple Pages GUI behavior or reading quality."
+  ]
+}
