@@ -2,9 +2,9 @@
 
 **[Download the latest approved font](https://github.com/Sofwath/akuru-luma/raw/refs/heads/main/fonts/latest/AkuruLuma-Regular.ttf)** · [Release history](https://github.com/Sofwath/akuru-luma/releases) · [Version and checksum](fonts/latest/)
 
-Install **Akuru Luma 097** for version 0.970. The font supports 58 joining pairs. The 24 additions follow the low curves of the reference handwriting and activate in selected fili contexts. The A4 article marks 153 existing joins in teal and 31 new joins in gold. All 39 letter and 11 fili alternates remain available. Apple Pages remains unverified.
+Install **Akuru Luma 098** for version 0.980. The font supports 67 joining pairs. The 9 additions follow the low curves of the reference handwriting and activate in selected fili contexts. The A4 article marks 124 unchanged joins in teal, 60 redrawn joins in lilac and 11 new joins in gold. All 39 letter and 11 fili alternates remain available. Apple Pages remains unverified.
 
-[Highlighted A4 article](examples/news/v097/Akuru-Luma-097-A4-Highlighted.png) · [Clean page](examples/news/v097/Akuru-Luma-097-A4.png) · [Full comparison](examples/news/v097/Akuru-Luma-096-vs-097.png) · [All 24 changes](examples/news/v097/Akuru-Luma-097-Joins.png) · [Design, build and tests](source/smart_v097/)
+[A4 showcase](examples/news/v098/Akuru-Luma-098-Showcase-A4.png) · [Highlighted A4 article](examples/news/v098/Akuru-Luma-098-A4-Highlighted.png) · [Clean page](examples/news/v098/Akuru-Luma-098-A4.png) · [Full comparison](examples/news/v098/Akuru-Luma-097-vs-098.png) · [All 26 changes](examples/news/v098/Akuru-Luma-098-Joins.png) · [Design, build and tests](source/smart_v098/) · [Review of all 58 previous pairs](examples/news/v098/Akuru-Luma-098-Review.png)
 
 For maintainers, build and test candidates separately. For an approved version, archive the versioned TTF, copy the same bytes to `fonts/latest/AkuruLuma-Regular.ttf`, update VERSION and RELEASE.md there, and run `sha256sum AkuruLuma-Regular.ttf VERSION RELEASE.md > SHA256SUMS` from that directory. Commit together on main. The release workflow checks the hashes and publishes the TTF with a constant asset name. Use a fresh version number for each release.
 
