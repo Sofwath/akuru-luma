@@ -1,0 +1,36 @@
+from plan import plan
+from audit import *
+from itertools import product
+marks=[chr(i) for i in range(0x7a6,0x7b1)]
+def hit(r):
+ boxes=[]
+ for n,cl,adv,x,y in r:
+  z,xx,yy=crop(n);x+=xx;y=yy-y
+  for b,l,t in boxes:
+   x0=max(l,x);x1=min(l+b.shape[1],x+z.shape[1]);y0=max(t,y);y1=min(t+b.shape[0],y+z.shape[0])
+   if x1>x0 and y1>y0 and (z[y0-y:y1-y,x0-x:x1-x]&b[y0-t:y1-t,x0-l:x1-l]).any():return True
+  boxes.append((z,x,y))
+ return False
+for pair in [v[0] for v in plan]+['ކރ','ލޔ','ތނ','ފނ','ގއ','ނއ','މނ','މއ','މގ','މހ']:
+ tested=0;bad=[]
+ for x,y in product(marks,marks):
+  s=pair[0]+x+pair[1]+y;r=run(s)
+  if not joins(r):continue
+  tested+=1
+  if hit(r):bad.append(s)
+ print(pair,tested,'overlaps',len(bad),bad[:8])
+ assert not bad
+text=open('article.txt').read()
+for i in (0,1):
+ r=[v for s in text.splitlines() for v in run(s,i)]
+ print(files[i],joins(r),'joins',sum(t[0].endswith('.pen') for t in r),'pen marks',sum(t[0].endswith('.hand') for t in r),'hand alternates')
+combinations=[p[0]+a+p[1]+b for p,ma,mb,_ in plan for a in ma for b in mb]
+issues=[]
+for a,b in product(combinations,repeat=2):
+ r=run(a+b);assert joins(r)==2
+ total=0;placed=[]
+ for n,c,w,x,y in r:
+  placed.append((n,c,w,x+total,y));total+=w
+ if hit(placed):issues.append((a,b))
+print('Two new adjacent joins:',len(combinations)**2,'overlaps',len(issues),issues[:6])
+assert not issues
