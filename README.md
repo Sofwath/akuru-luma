@@ -2,9 +2,9 @@
 
 **[Download the latest approved font](https://github.com/Sofwath/akuru-luma/raw/refs/heads/main/fonts/latest/AkuruLuma-Regular.ttf)** · [Release history](https://github.com/Sofwath/akuru-luma/releases) · [Version and checksum](fonts/latest/)
 
-Install **Akuru Luma 095** for version 0.950. The font can join 22 letter pairs automatically. Twelve new pairs activate in selected vowel contexts. All 39 letter and 11 fili alternates remain available. Try ކަށް ކަން ކިޔާ ތަކު ތައް ތަރު ފައި ލައި ގެން ނެވެ ފަހަ ލުކަ. Apple Pages remains unverified.
+Install **Akuru Luma 096** for version 0.960. The font supports 34 joining pairs. The 12 additions follow the low curves of the reference handwriting and activate in selected fili contexts. The A4 article marks 124 existing joins in teal and 29 new joins in gold. All 39 letter and 11 fili alternates remain available. Apple Pages remains unverified.
 
-[Highlighted A4 article](examples/news/v095/Akuru-Luma-095-A4-Highlighted.png) · [Clean page](examples/news/v095/Akuru-Luma-095-A4.png) · [Full comparison](examples/news/v095/Akuru-Luma-094-vs-095.png) · [All twelve changes](examples/news/v095/Akuru-Luma-095-Joins.png) · [Design, build and tests](source/smart_v095/)
+[Highlighted A4 article](examples/news/v096/Akuru-Luma-096-A4-Highlighted.png) · [Clean page](examples/news/v096/Akuru-Luma-096-A4.png) · [Full comparison](examples/news/v096/Akuru-Luma-095-vs-096.png) · [All twelve changes](examples/news/v096/Akuru-Luma-096-Joins.png) · [Design, build and tests](source/smart_v096/)
 
 For maintainers, build and test candidates separately. For an approved version, archive the versioned TTF, copy the same bytes to `fonts/latest/AkuruLuma-Regular.ttf`, update VERSION and RELEASE.md there, and run `sha256sum AkuruLuma-Regular.ttf VERSION RELEASE.md > SHA256SUMS` from that directory. Commit together on main. The release workflow checks the hashes and publishes the TTF with a constant asset name. Use a fresh version number for each release.
 
@@ -89,6 +89,3 @@ The previous [0.710 release](RELEASE-0.7.1.md), [0.700 feature build](fonts/0.7/
 Keep [NOTICE.md](NOTICE.md), [LICENSE-Noto.txt](LICENSE-Noto.txt), [research notices](research/0.6/NOTICE.md) and data attributions. Noto-derived outlines use SIL OFL 1.1; aggregate corpus data has additional CC BY / CC BY-SA notices. The reference lettering's original author has not been independently identified. This mixed bundle is not assigned a new blanket license.
 
 No external typeface contours were imported for the new joins. Full source photographs, external manuscripts and raw news articles remain excluded. Earlier research contains small attributed details for analysis. `SHA256SUMS.txt` records publication file hashes.
-
-
-
