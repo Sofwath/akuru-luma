@@ -1,5 +1,5 @@
-Akuru Luma 0.900
+Akuru Luma 0.910
 
-Install AkuruLuma-Regular.ttf and select Akuru Luma 090. Four Meemu joins have revised contacts and spacing. Repeated consonants use more of the existing hand-drawn alternates. Typed fili follow their joined letter. Missing-fili suggestions remain optional.
+Install AkuruLuma-Regular.ttf and select Akuru Luma 091. Haa, Kaafu, Alifu, Meemu and Gaafu have new standalone outlines with tapered endings. Abafili and ibifili have been redrawn. The 0.900 joined shapes and alternate drawings remain available. Missing-fili prediction remains optional.
 
-5,344 HarfBuzz shaping cases and 16 contact checks passed. Apple Pages and Core Text have not been verified. The designs are experimental. See source/smart_v090 for the build and tests.
+5,344 Linux HarfBuzz shaping cases and 16 contact checks passed. Apple Pages and Core Text remain unverified.
