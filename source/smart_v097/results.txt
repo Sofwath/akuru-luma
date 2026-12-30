@@ -1,0 +1,127 @@
+484 marked pairs, 1936 adjacent pairs, 20 boundaries, 2904 repeated consonants passed. Changed repeated cases: 0
+AkuruLuma096-Regular.ttf 4b9634133729ad62bce5577c44efb7abe2aeb7c8bf53a0888b7fac809b88ecb7 35.41 ms median for 356 words, includes Python extraction
+AkuruLuma097-Regular.ttf 76eeee948eb74436b3fafc855d956a471ad5840fb09b3064f290794b4a6e4276 30.25 ms median for 356 words, includes Python extraction
+16,731 marked sequences, 39 alternate forms reached
+429 repeated letter and fili triples passed
+Pair cases 7018 activated 625 blocked at boundaries 3125
+New contacts in specimen Counter({'ގޅ': 3, 'ފލ': 3, 'އމ': 2, 'އވ': 2, 'އދ': 2, 'މށ': 2, 'އގ': 1, 'ކވ': 1, 'މކ': 1, 'ށއ': 1, 'ރކ': 1, 'އލ': 1, 'ތވ': 1, 'ދގ': 1, 'ރމ': 1, 'މލ': 1, 'މތ': 1, 'ވއ': 1, 'އކ': 1, 'ރތ': 1, 'ހކ': 1, 'ނގ': 1, 'ކހ': 1})
+16 contact shapes, minimum overlap 268 pixels at 1000 ppem
+ink.pair0 overlap 581 regions 1
+ink.pair1 overlap 631 regions 1
+ink.pair2 overlap 725 regions 1
+ink.pair3 overlap 992 regions 1
+ink.pair4 overlap 915 regions 1
+ink.pair5 overlap 720 regions 1
+ink.pair6 overlap 394 regions 1
+ink.pair7 overlap 445 regions 1
+ink.pair8 overlap 459 regions 1
+ink.pair9 overlap 343 regions 1
+ink.pair10 overlap 578 regions 1
+ink.pair11 overlap 446 regions 1
+ink.pair12 overlap 425 regions 1
+ink.pair13 overlap 535 regions 1
+ink.pair14 overlap 364 regions 1
+ink.pair15 overlap 416 regions 1
+ink.pair16 overlap 448 regions 1
+ink.pair17 overlap 426 regions 1
+ink.pair18 overlap 468 regions 1
+ink.pair19 overlap 549 regions 1
+ink.pair20 overlap 578 regions 1
+ink.pair21 overlap 415 regions 1
+ink.pair22 overlap 372 regions 1
+ink.pair23 overlap 294 regions 1
+ink.pair24 overlap 385 regions 1
+ink.pair25 overlap 649 regions 1
+ink.pair26 overlap 422 regions 1
+ink.pair27 overlap 426 regions 1
+ink.pair28 overlap 406 regions 1
+ink.pair29 overlap 400 regions 1
+ink.pair30 overlap 435 regions 1
+ink.pair31 overlap 505 regions 1
+ink.pair32 overlap 472 regions 1
+ink.pair33 overlap 524 regions 1
+ink.pair34 overlap 597 regions 1
+ink.pair35 overlap 319 regions 1
+ink.pair36 overlap 556 regions 1
+ink.pair37 overlap 394 regions 1
+ink.pair38 overlap 434 regions 1
+ink.pair39 overlap 557 regions 1
+ink.pair40 overlap 468 regions 1
+ink.pair41 overlap 552 regions 1
+ink.pair42 overlap 391 regions 1
+ink.pair43 overlap 398 regions 1
+ink.pair44 overlap 583 regions 1
+ink.pair45 overlap 647 regions 1
+ink.pair46 overlap 543 regions 1
+ink.pair47 overlap 479 regions 1
+ink.pair48 overlap 526 regions 1
+ink.pair49 overlap 441 regions 1
+ink.pair50 overlap 434 regions 1
+ink.pair51 overlap 429 regions 1
+ink.pair52 overlap 458 regions 1
+ink.pair53 overlap 515 regions 1
+16 contact shapes, minimum overlap 268 pixels at 1000 ppem
+858 letter/mark combinations, overlaps: 0 []
+Article overlaps 0 []
+އވ 2 overlaps 0 []
+ގޅ 2 overlaps 0 []
+ފލ 1 overlaps 0 []
+މކ 1 overlaps 0 []
+އމ 2 overlaps 0 []
+އދ 1 overlaps 0 []
+މށ 1 overlaps 0 []
+އގ 1 overlaps 0 []
+ރކ 1 overlaps 0 []
+ށއ 1 overlaps 0 []
+ކވ 1 overlaps 0 []
+އލ 1 overlaps 0 []
+ދގ 1 overlaps 0 []
+ތވ 1 overlaps 0 []
+މތ 1 overlaps 0 []
+މލ 1 overlaps 0 []
+ރމ 1 overlaps 0 []
+އކ 1 overlaps 0 []
+ކތ 1 overlaps 0 []
+ވއ 1 overlaps 0 []
+ކހ 1 overlaps 0 []
+ނގ 1 overlaps 0 []
+ހކ 1 overlaps 0 []
+ރތ 1 overlaps 0 []
+ކށ 4 overlaps 0 []
+ކނ 3 overlaps 0 []
+ކޔ 3 overlaps 0 []
+ތކ 8 overlaps 0 []
+ތއ 1 overlaps 0 []
+ތރ 4 overlaps 0 []
+ފއ 6 overlaps 0 []
+ލއ 8 overlaps 0 []
+ގނ 2 overlaps 0 []
+ނވ 4 overlaps 0 []
+ފހ 4 overlaps 0 []
+ލކ 2 overlaps 0 []
+ގތ 4 overlaps 0 []
+ހއ 6 overlaps 0 []
+ހނ 2 overlaps 0 []
+ވނ 9 overlaps 0 []
+ށވ 2 overlaps 0 []
+ކދ 1 overlaps 0 []
+ތފ 1 overlaps 0 []
+ފތ 2 overlaps 0 []
+ދއ 4 overlaps 0 []
+ލވ 4 overlaps 0 []
+ތށ 1 overlaps 0 []
+ލނ 2 overlaps 0 []
+ކރ 4 overlaps 0 []
+ލޔ 3 overlaps 0 []
+ތނ 6 overlaps 0 []
+ފނ 3 overlaps 0 []
+ގއ 2 overlaps 0 []
+ނއ 9 overlaps 0 []
+މނ 121 overlaps 0 []
+މއ 121 overlaps 0 []
+މގ 121 overlaps 0 []
+މހ 121 overlaps 0 []
+AkuruLuma096-Regular.ttf 153 joins 225 pen marks 68 hand alternates
+AkuruLuma097-Regular.ttf 184 joins 229 pen marks 46 hand alternates
+Two new adjacent joins: 729 earlier middle joins 62 overlaps 0 []
+Mixed sequences 32292 overlaps 0 []
