@@ -1,0 +1,7 @@
+16 contact shapes, minimum overlap 285 pixels at 1000 ppem
+858 letter/mark combinations, overlaps: 0 []
+Article overlaps 0 []
+484 marked pairs, 1936 adjacent pairs, 20 boundaries, 2904 repeated consonants passed. Changed repeated cases: 605
+AkuruLuma091-Regular.ttf ffe7b91bd1450fc5484ce2e8bce3a5778f9f4728eb3fc9c5eb82a1ecb345f8bb 23.9 ms median for 356 words, includes Python extraction
+AkuruLuma092-Regular.ttf 27acdfb333b43cfcaefed68cd7e6a6dfa35ed2da016645beeb478227bac0cc56 26.31 ms median for 356 words, includes Python extraction
+16,731 marked sequences, 39 alternate forms reached

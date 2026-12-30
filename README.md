@@ -2,9 +2,9 @@
 
 **[Download the latest approved font](https://github.com/Sofwath/akuru-luma/raw/refs/heads/main/fonts/latest/AkuruLuma-Regular.ttf)** · [Release history](https://github.com/Sofwath/akuru-luma/releases) · [Version and checksum](fonts/latest/)
 
-Install **Akuru Luma 091** for 0.910. Five letters and two fili have tapered strokes. The four Meemu joins have longer contacts and adjusted fili positions. Repeated consonants use additional existing alternates. The font works offline. Apple Pages remains unverified.
+Install **Akuru Luma 092** for 0.920. The full alphabet has contextual alternates. Tapered strokes, reshaped dots and counters, and measured pair spacing give the letters more variation. The font works offline. Apple Pages remains unverified.
 
-[Full page](examples/news/v091/Akuru-Luma-091-A4.png) · [0.900 marked page](examples/news/v090/Akuru-Luma-090-A4-Marked.png) · [Comparison](examples/news/v091/Akuru-Luma-091-Comparison.png) · [Build and tests](source/smart_v091/)
+[Full A4 page](examples/news/v092/Akuru-Luma-092-A4.png) · [Matched 0.910 and 0.920 pages](examples/news/v092/Akuru-Luma-091-vs-092.png) · [Words up close](examples/news/v092/Akuru-Luma-092-Comparison.png) · [Build and tests](source/smart_v092/)
 
 For maintainers, build and test candidates separately. For an approved version, archive the versioned TTF, copy the same bytes to `fonts/latest/AkuruLuma-Regular.ttf`, update VERSION and RELEASE.md there, and run `sha256sum AkuruLuma-Regular.ttf VERSION RELEASE.md > SHA256SUMS` from that directory. Commit together on main. The release workflow checks the hashes and publishes the TTF with a constant asset name. Use a fresh version number for each release.
 
