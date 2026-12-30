@@ -1,0 +1,46 @@
+name: Publish approved Akuru Luma font
+on:
+  push:
+    branches: [main]
+    paths: ['fonts/latest/SHA256SUMS']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: akuru-luma-release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify approved binary and publish stable filenames
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd fonts/latest
+          sha256sum -c SHA256SUMS
+          version=$(cat VERSION)
+          [[ "$version" =~ ^[0-9]+[.][0-9]{3}$ ]]
+          tag="v$version"
+          head=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$head" != "$GITHUB_SHA" ]]; then
+            git fetch --quiet https://github.com/"$GITHUB_REPOSITORY".git main
+            git diff --exit-code "$GITHUB_SHA" FETCH_HEAD -- .
+          fi
+          if gh release view "$tag" >/dev/null 2>&1; then
+            [[ "$(gh release view "$tag" --json isDraft -q .isDraft)" == true ]] || {
+              gh release download "$tag" -p AkuruLuma-Regular.ttf -D "$RUNNER_TEMP"
+              cmp AkuruLuma-Regular.ttf "$RUNNER_TEMP/AkuruLuma-Regular.ttf"
+              exit 0
+            }
+          else
+            gh release create "$tag" --draft --target "$GITHUB_SHA" --title "Akuru Luma $version" --notes-file RELEASE.md
+          fi
+          gh release upload "$tag" AkuruLuma-Regular.ttf SHA256SUMS VERSION RELEASE.md ../../LICENSE-Noto.txt ../../NOTICE.md --clobber
+          gh release edit "$tag" --draft=false --latest

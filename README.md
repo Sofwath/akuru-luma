@@ -1,5 +1,15 @@
 # Akuru Luma · handwritten Thaana
 
+**[Download the latest approved font](https://github.com/Sofwath/akuru-luma/raw/refs/heads/main/fonts/latest/AkuruLuma-Regular.ttf)** · [Release history](https://github.com/Sofwath/akuru-luma/releases) · [Version and checksum](fonts/latest/)
+
+Install **Akuru Luma 090** for 0.900. The four Meemu joins have longer contacts and adjusted fili positions. Repeated consonants use additional existing alternates. The font works offline. Apple Pages remains unverified.
+
+[Full page](examples/news/v090/Akuru-Luma-090-A4.png) · [Marked page](examples/news/v090/Akuru-Luma-090-A4-Marked.png) · [Comparison](examples/news/v090/Akuru-Luma-Comparison.png) · [Build and tests](source/smart_v090/)
+
+For maintainers, build and test candidates separately. For an approved version, archive the versioned TTF, copy the same bytes to `fonts/latest/AkuruLuma-Regular.ttf`, update VERSION and RELEASE.md there, and run `sha256sum AkuruLuma-Regular.ttf VERSION RELEASE.md > SHA256SUMS` from that directory. Commit together on main. The release workflow checks the hashes and publishes the TTF with a constant asset name. Use a fresh version number for each release.
+
+## Archived 0.800 documentation
+
 **Version 0.800** redraws the four experimental Meemu joins with lower contacts and coordinated letter terminals. Select **Akuru Luma 080** to request those joins through the font's default OpenType features. The rules are inside the TTF; no helper app, extension or network service is required.
 
 ## Download and use
@@ -72,10 +82,11 @@ Mechanical checks are not a linguistic accuracy score, traditional-authenticity 
 
 ## Earlier versions
 
-The previous [0.710 release](RELEASE-0.7.1.md), [0.700 feature build](fonts/0.7/), [0.6 guide](README-0.6.md) and [0.5 guide](README-0.5.md) remain available. The root Fili Manuscript files are older builds; use the 0.800 download above for the latest lower-contact joins.
+The previous [0.710 release](RELEASE-0.7.1.md), [0.700 feature build](fonts/0.7/), [0.6 guide](README-0.6.md) and [0.5 guide](README-0.5.md) remain available. The root Fili Manuscript files are older builds; use the 0.800 download above for the 0.800 lower-contact joins.
 
 ## Provenance
 
 Keep [NOTICE.md](NOTICE.md), [LICENSE-Noto.txt](LICENSE-Noto.txt), [research notices](research/0.6/NOTICE.md) and data attributions. Noto-derived outlines use SIL OFL 1.1; aggregate corpus data has additional CC BY / CC BY-SA notices. The reference lettering's original author has not been independently identified. This mixed bundle is not assigned a new blanket license.
 
 No external typeface contours were imported for the new joins. Full source photographs, external manuscripts and raw news articles remain excluded. Earlier research contains small attributed details for analysis. `SHA256SUMS.txt` records publication file hashes.
+

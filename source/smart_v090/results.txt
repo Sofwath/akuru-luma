@@ -1,0 +1,4 @@
+484 marked pairs, 1936 adjacent pairs, 20 boundaries, 2904 repeated consonants passed. Changed repeated cases: 1936
+old.ttf c0642bfe2613698daa7a4f0614dcbf06077f595b2c6bda1fc450291eb1336ea7 22.07 ms median for 356 words, includes Python extraction
+AkuruLuma090-Regular.ttf 5282fe6704898f4d7642cb95bc907cb8456425f537121d9d7e9d4ec6386dec14 22.65 ms median for 356 words, includes Python extraction
+16 contact shapes, minimum overlap 285 pixels at 1000 ppem
