@@ -1,0 +1,47 @@
+484 marked pairs, 1936 adjacent pairs, 20 boundaries, 2904 repeated consonants passed. Changed repeated cases: 2904
+AkuruLuma093-Regular.ttf 8d69b001032038e90e49ff062957f68f622c2e27ba045d9197d089570f453d4a 31.7 ms median for 356 words, includes Python extraction
+AkuruLuma094-Regular.ttf f9669ffc589c21684557fa8e4cb66ead9c770299fc0bc77be528219769ef13ea 29.22 ms median for 356 words, includes Python extraction
+16,731 marked sequences, 39 alternate forms reached
+429 repeated letter and fili triples passed
+16 contact shapes, minimum overlap 268 pixels at 1000 ppem
+ink.pair0 overlap 581 regions 1
+ink.pair1 overlap 631 regions 1
+ink.pair2 overlap 725 regions 1
+ink.pair3 overlap 992 regions 1
+ink.pair4 overlap 915 regions 1
+ink.pair5 overlap 720 regions 1
+16 contact shapes, minimum overlap 268 pixels at 1000 ppem
+858 letter/mark combinations, overlaps: 0 []
+Article overlaps 0 []
+ކރ 4 overlaps 0 []
+ލޔ 3 overlaps 0 []
+ތނ 6 overlaps 0 []
+ފނ 3 overlaps 0 []
+ގއ 2 overlaps 0 []
+ނއ 9 overlaps 0 []
+މނ 121 overlaps 0 []
+މއ 121 overlaps 0 []
+މގ 121 overlaps 0 []
+މހ 121 overlaps 0 []
+AkuruLuma093-Regular.ttf 72 joins 0 pen marks 132 hand alternates
+AkuruLuma094-Regular.ttf 72 joins 218 pen marks 132 hand alternates
+0 ['ނއ', 'ކރ', 'މހ', 'މނ', 'މއ', 'މގ', 'ފނ', 'ތނ', 'ލޔ', 'ގއ']
+page 72
+1 ['ނއ', 'ކރ', 'މހ', 'މނ', 'މއ', 'މގ', 'ފނ', 'ތނ', 'ލޔ', 'ގއ']
+page 72
+އަކުރު [('uni07AA.pen', 2, 0, 242, 482), ('uni07AA', 2, 0, 522, 480), ('ink.pair0', 2, 738, 0, 0), ('uni07A6', 0, 0, 86, 469), ('uni0787', 0, 299, 0, 0)]
+ލިޔާ [('uni07A7.pen', 0, 0, 208, 421), ('uni07A8', 0, 0, 319, 24), ('ink.pair1', 0, 733, 0, 0)]
+ތާނަ [('uni07A6.pen', 0, 0, 234, 480), ('uni07A7', 0, 0, 484, 465), ('ink.pair2', 0, 745, 0, 0)]
+ފޮންޓު [('uni07AA', 4, 0, 202, 361), ('uni0793', 4, 431, 0, 0), ('uni07B0.pen', 0, 0, 282, 498), ('uni07AE', 0, 0, 435, 471), ('ink.pair3', 0, 699, 0, 0)]
+ގައި [('uni07A8.pen', 0, 0, 27, 122), ('uni07A6', 0, 0, 429, 479), ('ink.pair4', 0, 709, 0, 0)]
+ނައި [('uni07A8.pen', 0, 0, 27, 122), ('uni07A6', 0, 0, 503, 480), ('ink.pair5', 0, 767, 0, 0)]
+ކރ 4
+ލޔ 3
+ތނ 6
+ފނ 3
+ގއ 2
+ނއ 9
+މނ 121
+މއ 121
+މގ 121
+މހ 121
